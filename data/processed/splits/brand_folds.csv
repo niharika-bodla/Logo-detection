@@ -1,0 +1,826 @@
+image_id,rel_path,label,fake_type,brand,source_id,group_id,brand_fold
+kfr-0000,genLogoOutput/Adidas/000001.jpg,fake,rotate_30,Adidas,Adidas/000001,Adidas/000001,3
+kfr-0001,genLogoOutput/Adidas/000002.jpg,fake,rotate_30,Adidas,Adidas/000002,Adidas/000002,3
+kfr-0002,genLogoOutput/Adidas/000003.jpg,fake,rotate_30,Adidas,Adidas/000003,Adidas/000003,3
+kfr-0003,genLogoOutput/Adidas/000004.jpg,fake,rotate_30,Adidas,Adidas/000004,Adidas/000004,3
+kfr-0004,genLogoOutput/Adidas/000005.jpg,fake,rotate_30,Adidas,Adidas/000005,Adidas/000005,3
+kfr-0005,genLogoOutput/Adidas/scal_000001.jpg,fake,scale_0.8,Adidas,Adidas/000001,Adidas/000001,3
+kfr-0006,genLogoOutput/Adidas/scal_000002.jpg,fake,scale_0.8,Adidas,Adidas/000002,Adidas/000002,3
+kfr-0007,genLogoOutput/Adidas/scal_000003.jpg,fake,scale_0.8,Adidas,Adidas/000003,Adidas/000003,3
+kfr-0008,genLogoOutput/Adidas/scal_000004.jpg,fake,scale_0.8,Adidas,Adidas/000004,Adidas/000004,3
+kfr-0009,genLogoOutput/Adidas/scal_000005.jpg,fake,scale_0.8,Adidas,Adidas/000005,Adidas/000005,3
+kfr-0010,genLogoOutput/Amazon/000001.jpg,fake,rotate_30,Amazon,Amazon/000001,Amazon/000001,0
+kfr-0011,genLogoOutput/Amazon/000002.jpg,fake,rotate_30,Amazon,Amazon/000002,Amazon/000001,0
+kfr-0012,genLogoOutput/Amazon/000003.jpg,fake,rotate_30,Amazon,Amazon/000003,Amazon/000003,0
+kfr-0013,genLogoOutput/Amazon/000004.jpg,fake,rotate_30,Amazon,Amazon/000004,Amazon/000001,0
+kfr-0014,genLogoOutput/Amazon/000005.jpg,fake,rotate_30,Amazon,Amazon/000005,Amazon/000005,0
+kfr-0015,genLogoOutput/Amazon/scal_000001.jpg,fake,scale_0.8,Amazon,Amazon/000001,Amazon/000001,0
+kfr-0016,genLogoOutput/Amazon/scal_000002.jpg,fake,scale_0.8,Amazon,Amazon/000002,Amazon/000001,0
+kfr-0017,genLogoOutput/Amazon/scal_000003.jpg,fake,scale_0.8,Amazon,Amazon/000003,Amazon/000003,0
+kfr-0018,genLogoOutput/Amazon/scal_000004.jpg,fake,scale_0.8,Amazon,Amazon/000004,Amazon/000001,0
+kfr-0019,genLogoOutput/Amazon/scal_000005.jpg,fake,scale_0.8,Amazon,Amazon/000005,Amazon/000005,0
+kfr-0020,genLogoOutput/Android/000001.jpg,fake,rotate_30,Android,Android/000001,Android/000001,2
+kfr-0021,genLogoOutput/Android/000002.jpg,fake,rotate_30,Android,Android/000002,Android/000002,2
+kfr-0022,genLogoOutput/Android/000003.jpg,fake,rotate_30,Android,Android/000003,Android/000003,2
+kfr-0023,genLogoOutput/Android/000004.jpg,fake,rotate_30,Android,Android/000004,Android/000001,2
+kfr-0024,genLogoOutput/Android/000005.jpg,fake,rotate_30,Android,Android/000005,Android/000005,2
+kfr-0025,genLogoOutput/Android/scal_000001.jpg,fake,scale_0.8,Android,Android/000001,Android/000001,2
+kfr-0026,genLogoOutput/Android/scal_000002.jpg,fake,scale_0.8,Android,Android/000002,Android/000002,2
+kfr-0027,genLogoOutput/Android/scal_000003.jpg,fake,scale_0.8,Android,Android/000003,Android/000003,2
+kfr-0028,genLogoOutput/Android/scal_000004.jpg,fake,scale_0.8,Android,Android/000004,Android/000001,2
+kfr-0029,genLogoOutput/Android/scal_000005.jpg,fake,scale_0.8,Android,Android/000005,Android/000005,2
+kfr-0030,genLogoOutput/Apple/000001.jpg,fake,rotate_30,Apple,Apple/000001,Apple/000001,4
+kfr-0031,genLogoOutput/Apple/000002.jpg,fake,rotate_30,Apple,Apple/000002,Apple/000001,4
+kfr-0032,genLogoOutput/Apple/000003.jpg,fake,rotate_30,Apple,Apple/000003,Apple/000003,4
+kfr-0033,genLogoOutput/Apple/000004.jpg,fake,rotate_30,Apple,Apple/000004,Apple/000001,4
+kfr-0034,genLogoOutput/Apple/000005.jpg,fake,rotate_30,Apple,Apple/000005,Apple/000005,4
+kfr-0035,genLogoOutput/Apple/scal_000001.jpg,fake,scale_0.8,Apple,Apple/000001,Apple/000001,4
+kfr-0036,genLogoOutput/Apple/scal_000002.jpg,fake,scale_0.8,Apple,Apple/000002,Apple/000001,4
+kfr-0037,genLogoOutput/Apple/scal_000003.jpg,fake,scale_0.8,Apple,Apple/000003,Apple/000003,4
+kfr-0038,genLogoOutput/Apple/scal_000004.jpg,fake,scale_0.8,Apple,Apple/000004,Apple/000001,4
+kfr-0039,genLogoOutput/Apple/scal_000005.jpg,fake,scale_0.8,Apple,Apple/000005,Apple/000005,4
+kfr-0040,genLogoOutput/Ariel/000001.jpg,fake,rotate_30,Ariel,Ariel/000001,Ariel/000001,3
+kfr-0041,genLogoOutput/Ariel/000002.jpg,fake,rotate_30,Ariel,Ariel/000002,Ariel/000002,3
+kfr-0042,genLogoOutput/Ariel/000005.jpg,fake,rotate_30,Ariel,Ariel/000005,Ariel/000002,3
+kfr-0043,genLogoOutput/Ariel/scal_000001.jpg,fake,scale_0.8,Ariel,Ariel/000001,Ariel/000001,3
+kfr-0044,genLogoOutput/Ariel/scal_000002.jpg,fake,scale_0.8,Ariel,Ariel/000002,Ariel/000002,3
+kfr-0045,genLogoOutput/Ariel/scal_000005.jpg,fake,scale_0.8,Ariel,Ariel/000005,Ariel/000002,3
+kfr-0046,genLogoOutput/Bic/000001.jpg,fake,rotate_30,Bic,Bic/000001,Bic/000001,0
+kfr-0047,genLogoOutput/Bic/000002.jpg,fake,rotate_30,Bic,Bic/000002,Bic/000002,0
+kfr-0048,genLogoOutput/Bic/000003.jpg,fake,rotate_30,Bic,Bic/000003,Bic/000002,0
+kfr-0049,genLogoOutput/Bic/000004.jpg,fake,rotate_30,Bic,Bic/000004,Bic/000004,0
+kfr-0050,genLogoOutput/Bic/000005.jpg,fake,rotate_30,Bic,Bic/000005,Bic/000002,0
+kfr-0051,genLogoOutput/Bic/scal_000001.jpg,fake,scale_0.8,Bic,Bic/000001,Bic/000001,0
+kfr-0052,genLogoOutput/Bic/scal_000002.jpg,fake,scale_0.8,Bic,Bic/000002,Bic/000002,0
+kfr-0053,genLogoOutput/Bic/scal_000003.jpg,fake,scale_0.8,Bic,Bic/000003,Bic/000002,0
+kfr-0054,genLogoOutput/Bic/scal_000004.jpg,fake,scale_0.8,Bic,Bic/000004,Bic/000004,0
+kfr-0055,genLogoOutput/Bic/scal_000005.jpg,fake,scale_0.8,Bic,Bic/000005,Bic/000002,0
+kfr-0056,genLogoOutput/BMW/000001.jpg,fake,rotate_30,BMW,BMW/000001,BMW/000001,1
+kfr-0057,genLogoOutput/BMW/000003.jpg,fake,rotate_30,BMW,BMW/000003,BMW/000003,1
+kfr-0058,genLogoOutput/BMW/000004.jpg,fake,rotate_30,BMW,BMW/000004,BMW/000004,1
+kfr-0059,genLogoOutput/BMW/000005.jpg,fake,rotate_30,BMW,BMW/000005,BMW/000005,1
+kfr-0060,genLogoOutput/BMW/scal_000001.jpg,fake,scale_0.8,BMW,BMW/000001,BMW/000001,1
+kfr-0061,genLogoOutput/BMW/scal_000003.jpg,fake,scale_0.8,BMW,BMW/000003,BMW/000003,1
+kfr-0062,genLogoOutput/BMW/scal_000004.jpg,fake,scale_0.8,BMW,BMW/000004,BMW/000004,1
+kfr-0063,genLogoOutput/BMW/scal_000005.jpg,fake,scale_0.8,BMW,BMW/000005,BMW/000005,1
+kfr-0064,genLogoOutput/Burger King/000002.jpg,fake,rotate_30,Burger King,Burger King/000002,Burger King/000002,4
+kfr-0065,genLogoOutput/Burger King/000003.jpg,fake,rotate_30,Burger King,Burger King/000003,Burger King/000003,4
+kfr-0066,genLogoOutput/Burger King/000004.jpg,fake,rotate_30,Burger King,Burger King/000004,Burger King/000004,4
+kfr-0067,genLogoOutput/Burger King/000005.jpg,fake,rotate_30,Burger King,Burger King/000005,Burger King/000005,4
+kfr-0068,genLogoOutput/Burger King/scal_000002.jpg,fake,scale_0.8,Burger King,Burger King/000002,Burger King/000002,4
+kfr-0069,genLogoOutput/Burger King/scal_000003.jpg,fake,scale_0.8,Burger King,Burger King/000003,Burger King/000003,4
+kfr-0070,genLogoOutput/Burger King/scal_000004.jpg,fake,scale_0.8,Burger King,Burger King/000004,Burger King/000004,4
+kfr-0071,genLogoOutput/Burger King/scal_000005.jpg,fake,scale_0.8,Burger King,Burger King/000005,Burger King/000005,4
+kfr-0072,genLogoOutput/Cadbury/000001.jpg,fake,rotate_30,Cadbury,Cadbury/000001,Cadbury/000001,2
+kfr-0073,genLogoOutput/Cadbury/000002.jpg,fake,rotate_30,Cadbury,Cadbury/000002,Cadbury/000002,2
+kfr-0074,genLogoOutput/Cadbury/000003.jpg,fake,rotate_30,Cadbury,Cadbury/000003,Cadbury/000003,2
+kfr-0075,genLogoOutput/Cadbury/000004.jpg,fake,rotate_30,Cadbury,Cadbury/000004,Cadbury/000004,2
+kfr-0076,genLogoOutput/Cadbury/scal_000001.jpg,fake,scale_0.8,Cadbury,Cadbury/000001,Cadbury/000001,2
+kfr-0077,genLogoOutput/Cadbury/scal_000002.jpg,fake,scale_0.8,Cadbury,Cadbury/000002,Cadbury/000002,2
+kfr-0078,genLogoOutput/Cadbury/scal_000003.jpg,fake,scale_0.8,Cadbury,Cadbury/000003,Cadbury/000003,2
+kfr-0079,genLogoOutput/Cadbury/scal_000004.jpg,fake,scale_0.8,Cadbury,Cadbury/000004,Cadbury/000004,2
+kfr-0080,genLogoOutput/Chevrolet/000001.jpg,fake,rotate_30,Chevrolet,Chevrolet/000001,Chevrolet/000001,4
+kfr-0081,genLogoOutput/Chevrolet/000002.jpg,fake,rotate_30,Chevrolet,Chevrolet/000002,Chevrolet/000002,4
+kfr-0082,genLogoOutput/Chevrolet/000003.jpg,fake,rotate_30,Chevrolet,Chevrolet/000003,Chevrolet/000003,4
+kfr-0083,genLogoOutput/Chevrolet/000004.jpg,fake,rotate_30,Chevrolet,Chevrolet/000004,Chevrolet/000004,4
+kfr-0084,genLogoOutput/Chevrolet/000005.jpg,fake,rotate_30,Chevrolet,Chevrolet/000005,Chevrolet/000005,4
+kfr-0085,genLogoOutput/Chevrolet/scal_000001.jpg,fake,scale_0.8,Chevrolet,Chevrolet/000001,Chevrolet/000001,4
+kfr-0086,genLogoOutput/Chevrolet/scal_000002.jpg,fake,scale_0.8,Chevrolet,Chevrolet/000002,Chevrolet/000002,4
+kfr-0087,genLogoOutput/Chevrolet/scal_000003.jpg,fake,scale_0.8,Chevrolet,Chevrolet/000003,Chevrolet/000003,4
+kfr-0088,genLogoOutput/Chevrolet/scal_000004.jpg,fake,scale_0.8,Chevrolet,Chevrolet/000004,Chevrolet/000004,4
+kfr-0089,genLogoOutput/Chevrolet/scal_000005.jpg,fake,scale_0.8,Chevrolet,Chevrolet/000005,Chevrolet/000005,4
+kfr-0090,genLogoOutput/Chrome/000001.jpg,fake,rotate_30,Chrome,Chrome/000001,Chrome/000001,2
+kfr-0091,genLogoOutput/Chrome/000002.jpg,fake,rotate_30,Chrome,Chrome/000002,Chrome/000002,2
+kfr-0092,genLogoOutput/Chrome/000003.jpg,fake,rotate_30,Chrome,Chrome/000003,Chrome/000003,2
+kfr-0093,genLogoOutput/Chrome/000004.jpg,fake,rotate_30,Chrome,Chrome/000004,Chrome/000004,2
+kfr-0094,genLogoOutput/Chrome/000005.jpg,fake,rotate_30,Chrome,Chrome/000005,Chrome/000005,2
+kfr-0095,genLogoOutput/Chrome/scal_000001.jpg,fake,scale_0.8,Chrome,Chrome/000001,Chrome/000001,2
+kfr-0096,genLogoOutput/Chrome/scal_000002.jpg,fake,scale_0.8,Chrome,Chrome/000002,Chrome/000002,2
+kfr-0097,genLogoOutput/Chrome/scal_000003.jpg,fake,scale_0.8,Chrome,Chrome/000003,Chrome/000003,2
+kfr-0098,genLogoOutput/Chrome/scal_000004.jpg,fake,scale_0.8,Chrome,Chrome/000004,Chrome/000004,2
+kfr-0099,genLogoOutput/Chrome/scal_000005.jpg,fake,scale_0.8,Chrome,Chrome/000005,Chrome/000005,2
+kfr-0100,genLogoOutput/Coca Cola/000001.jpg,fake,rotate_30,Coca Cola,Coca Cola/000001,Coca Cola/000001,2
+kfr-0101,genLogoOutput/Coca Cola/000003.jpg,fake,rotate_30,Coca Cola,Coca Cola/000003,Coca Cola/000003,2
+kfr-0102,genLogoOutput/Coca Cola/000004.jpg,fake,rotate_30,Coca Cola,Coca Cola/000004,Coca Cola/000003,2
+kfr-0103,genLogoOutput/Coca Cola/000005.jpg,fake,rotate_30,Coca Cola,Coca Cola/000005,Coca Cola/000005,2
+kfr-0104,genLogoOutput/Coca Cola/scal_000001.jpg,fake,scale_0.8,Coca Cola,Coca Cola/000001,Coca Cola/000001,2
+kfr-0105,genLogoOutput/Coca Cola/scal_000003.jpg,fake,scale_0.8,Coca Cola,Coca Cola/000003,Coca Cola/000003,2
+kfr-0106,genLogoOutput/Coca Cola/scal_000004.jpg,fake,scale_0.8,Coca Cola,Coca Cola/000004,Coca Cola/000003,2
+kfr-0107,genLogoOutput/Coca Cola/scal_000005.jpg,fake,scale_0.8,Coca Cola,Coca Cola/000005,Coca Cola/000005,2
+kfr-0108,genLogoOutput/Cowbell/000001.jpg,fake,rotate_30,Cowbell,Cowbell/000001,Cowbell/000001,2
+kfr-0109,genLogoOutput/Cowbell/000002.jpg,fake,rotate_30,Cowbell,Cowbell/000002,Cowbell/000002,2
+kfr-0110,genLogoOutput/Cowbell/000003.jpg,fake,rotate_30,Cowbell,Cowbell/000003,Cowbell/000003,2
+kfr-0111,genLogoOutput/Cowbell/scal_000001.jpg,fake,scale_0.8,Cowbell,Cowbell/000001,Cowbell/000001,2
+kfr-0112,genLogoOutput/Cowbell/scal_000002.jpg,fake,scale_0.8,Cowbell,Cowbell/000002,Cowbell/000002,2
+kfr-0113,genLogoOutput/Cowbell/scal_000003.jpg,fake,scale_0.8,Cowbell,Cowbell/000003,Cowbell/000003,2
+kfr-0114,genLogoOutput/Dominos/000001.jpg,fake,rotate_30,Dominos,Dominos/000001,Dominos/000001,1
+kfr-0115,genLogoOutput/Dominos/000002.jpg,fake,rotate_30,Dominos,Dominos/000002,Dominos/000002,1
+kfr-0116,genLogoOutput/Dominos/000003.jpg,fake,rotate_30,Dominos,Dominos/000003,Dominos/000003,1
+kfr-0117,genLogoOutput/Dominos/000004.jpg,fake,rotate_30,Dominos,Dominos/000004,Dominos/000004,1
+kfr-0118,genLogoOutput/Dominos/scal_000001.jpg,fake,scale_0.8,Dominos,Dominos/000001,Dominos/000001,1
+kfr-0119,genLogoOutput/Dominos/scal_000002.jpg,fake,scale_0.8,Dominos,Dominos/000002,Dominos/000002,1
+kfr-0120,genLogoOutput/Dominos/scal_000003.jpg,fake,scale_0.8,Dominos,Dominos/000003,Dominos/000003,1
+kfr-0121,genLogoOutput/Dominos/scal_000004.jpg,fake,scale_0.8,Dominos,Dominos/000004,Dominos/000004,1
+kfr-0122,genLogoOutput/Fila/000001.jpg,fake,rotate_30,Fila,Fila/000001,Fila/000001,0
+kfr-0123,genLogoOutput/Fila/000002.jpg,fake,rotate_30,Fila,Fila/000002,Fila/000002,0
+kfr-0124,genLogoOutput/Fila/000003.jpg,fake,rotate_30,Fila,Fila/000003,Fila/000003,0
+kfr-0125,genLogoOutput/Fila/000004.jpg,fake,rotate_30,Fila,Fila/000004,Fila/000004,0
+kfr-0126,genLogoOutput/Fila/000005.jpg,fake,rotate_30,Fila,Fila/000005,Fila/000005,0
+kfr-0127,genLogoOutput/Fila/scal_000001.jpg,fake,scale_0.8,Fila,Fila/000001,Fila/000001,0
+kfr-0128,genLogoOutput/Fila/scal_000002.jpg,fake,scale_0.8,Fila,Fila/000002,Fila/000002,0
+kfr-0129,genLogoOutput/Fila/scal_000003.jpg,fake,scale_0.8,Fila,Fila/000003,Fila/000003,0
+kfr-0130,genLogoOutput/Fila/scal_000004.jpg,fake,scale_0.8,Fila,Fila/000004,Fila/000004,0
+kfr-0131,genLogoOutput/Fila/scal_000005.jpg,fake,scale_0.8,Fila,Fila/000005,Fila/000005,0
+kfr-0132,genLogoOutput/Gillette/000001.jpg,fake,rotate_30,Gillette,Gillette/000001,Gillette/000001,0
+kfr-0133,genLogoOutput/Gillette/000002.jpg,fake,rotate_30,Gillette,Gillette/000002,Gillette/000002,0
+kfr-0134,genLogoOutput/Gillette/000003.jpg,fake,rotate_30,Gillette,Gillette/000003,Gillette/000003,0
+kfr-0135,genLogoOutput/Gillette/000004.jpg,fake,rotate_30,Gillette,Gillette/000004,Gillette/000004,0
+kfr-0136,genLogoOutput/Gillette/000005.jpg,fake,rotate_30,Gillette,Gillette/000005,Gillette/000005,0
+kfr-0137,genLogoOutput/Gillette/scal_000001.jpg,fake,scale_0.8,Gillette,Gillette/000001,Gillette/000001,0
+kfr-0138,genLogoOutput/Gillette/scal_000002.jpg,fake,scale_0.8,Gillette,Gillette/000002,Gillette/000002,0
+kfr-0139,genLogoOutput/Gillette/scal_000003.jpg,fake,scale_0.8,Gillette,Gillette/000003,Gillette/000003,0
+kfr-0140,genLogoOutput/Gillette/scal_000004.jpg,fake,scale_0.8,Gillette,Gillette/000004,Gillette/000004,0
+kfr-0141,genLogoOutput/Gillette/scal_000005.jpg,fake,scale_0.8,Gillette,Gillette/000005,Gillette/000005,0
+kfr-0142,genLogoOutput/Google/000001.jpg,fake,rotate_30,Google,Google/000001,Google/000001,3
+kfr-0143,genLogoOutput/Google/000002.jpg,fake,rotate_30,Google,Google/000002,Google/000002,3
+kfr-0144,genLogoOutput/Google/000003.jpg,fake,rotate_30,Google,Google/000003,Google/000003,3
+kfr-0145,genLogoOutput/Google/000004.jpg,fake,rotate_30,Google,Google/000004,Google/000004,3
+kfr-0146,genLogoOutput/Google/000005.jpg,fake,rotate_30,Google,Google/000005,Google/000005,3
+kfr-0147,genLogoOutput/Google/scal_000001.jpg,fake,scale_0.8,Google,Google/000001,Google/000001,3
+kfr-0148,genLogoOutput/Google/scal_000002.jpg,fake,scale_0.8,Google,Google/000002,Google/000002,3
+kfr-0149,genLogoOutput/Google/scal_000003.jpg,fake,scale_0.8,Google,Google/000003,Google/000003,3
+kfr-0150,genLogoOutput/Google/scal_000004.jpg,fake,scale_0.8,Google,Google/000004,Google/000004,3
+kfr-0151,genLogoOutput/Google/scal_000005.jpg,fake,scale_0.8,Google,Google/000005,Google/000005,3
+kfr-0152,genLogoOutput/Goya oil/000001.jpg,fake,rotate_30,Goya oil,Goya oil/000001,Goya oil/000001,0
+kfr-0153,genLogoOutput/Goya oil/000002.jpg,fake,rotate_30,Goya oil,Goya oil/000002,Goya oil/000002,0
+kfr-0154,genLogoOutput/Goya oil/000003.jpg,fake,rotate_30,Goya oil,Goya oil/000003,Goya oil/000003,0
+kfr-0155,genLogoOutput/Goya oil/scal_000001.jpg,fake,scale_0.8,Goya oil,Goya oil/000001,Goya oil/000001,0
+kfr-0156,genLogoOutput/Goya oil/scal_000002.jpg,fake,scale_0.8,Goya oil,Goya oil/000002,Goya oil/000002,0
+kfr-0157,genLogoOutput/Goya oil/scal_000003.jpg,fake,scale_0.8,Goya oil,Goya oil/000003,Goya oil/000003,0
+kfr-0158,genLogoOutput/Guinness/000001.jpg,fake,rotate_30,Guinness,Guinness/000001,Guinness/000001,2
+kfr-0159,genLogoOutput/Guinness/000002.jpg,fake,rotate_30,Guinness,Guinness/000002,Guinness/000002,2
+kfr-0160,genLogoOutput/Guinness/000003.jpg,fake,rotate_30,Guinness,Guinness/000003,Guinness/000003,2
+kfr-0161,genLogoOutput/Guinness/000004.jpg,fake,rotate_30,Guinness,Guinness/000004,Guinness/000004,2
+kfr-0162,genLogoOutput/Guinness/000005.jpg,fake,rotate_30,Guinness,Guinness/000005,Guinness/000005,2
+kfr-0163,genLogoOutput/Guinness/scal_000001.jpg,fake,scale_0.8,Guinness,Guinness/000001,Guinness/000001,2
+kfr-0164,genLogoOutput/Guinness/scal_000002.jpg,fake,scale_0.8,Guinness,Guinness/000002,Guinness/000002,2
+kfr-0165,genLogoOutput/Guinness/scal_000003.jpg,fake,scale_0.8,Guinness,Guinness/000003,Guinness/000003,2
+kfr-0166,genLogoOutput/Guinness/scal_000004.jpg,fake,scale_0.8,Guinness,Guinness/000004,Guinness/000004,2
+kfr-0167,genLogoOutput/Guinness/scal_000005.jpg,fake,scale_0.8,Guinness,Guinness/000005,Guinness/000005,2
+kfr-0168,genLogoOutput/Heinz/000001.jpg,fake,rotate_30,Heinz,Heinz/000001,Heinz/000001,1
+kfr-0169,genLogoOutput/Heinz/000002.jpg,fake,rotate_30,Heinz,Heinz/000002,Heinz/000002,1
+kfr-0170,genLogoOutput/Heinz/000003.jpg,fake,rotate_30,Heinz,Heinz/000003,Heinz/000001,1
+kfr-0171,genLogoOutput/Heinz/000004.jpg,fake,rotate_30,Heinz,Heinz/000004,Heinz/000001,1
+kfr-0172,genLogoOutput/Heinz/000005.jpg,fake,rotate_30,Heinz,Heinz/000005,Heinz/000001,1
+kfr-0173,genLogoOutput/Heinz/scal_000001.jpg,fake,scale_0.8,Heinz,Heinz/000001,Heinz/000001,1
+kfr-0174,genLogoOutput/Heinz/scal_000002.jpg,fake,scale_0.8,Heinz,Heinz/000002,Heinz/000002,1
+kfr-0175,genLogoOutput/Heinz/scal_000003.jpg,fake,scale_0.8,Heinz,Heinz/000003,Heinz/000001,1
+kfr-0176,genLogoOutput/Heinz/scal_000004.jpg,fake,scale_0.8,Heinz,Heinz/000004,Heinz/000001,1
+kfr-0177,genLogoOutput/Heinz/scal_000005.jpg,fake,scale_0.8,Heinz,Heinz/000005,Heinz/000001,1
+kfr-0178,genLogoOutput/Honda/000001.jpg,fake,rotate_30,Honda,Honda/000001,Honda/000001,2
+kfr-0179,genLogoOutput/Honda/000002.jpg,fake,rotate_30,Honda,Honda/000002,Honda/000002,2
+kfr-0180,genLogoOutput/Honda/000003.jpg,fake,rotate_30,Honda,Honda/000003,Honda/000003,2
+kfr-0181,genLogoOutput/Honda/000004.jpg,fake,rotate_30,Honda,Honda/000004,Honda/000004,2
+kfr-0182,genLogoOutput/Honda/scal_000001.jpg,fake,scale_0.8,Honda,Honda/000001,Honda/000001,2
+kfr-0183,genLogoOutput/Honda/scal_000002.jpg,fake,scale_0.8,Honda,Honda/000002,Honda/000002,2
+kfr-0184,genLogoOutput/Honda/scal_000003.jpg,fake,scale_0.8,Honda,Honda/000003,Honda/000003,2
+kfr-0185,genLogoOutput/Honda/scal_000004.jpg,fake,scale_0.8,Honda,Honda/000004,Honda/000004,2
+kfr-0186,genLogoOutput/Hp/000001.jpg,fake,rotate_30,Hp,Hp/000001,Hp/000001,0
+kfr-0187,genLogoOutput/Hp/000002.jpg,fake,rotate_30,Hp,Hp/000002,Hp/000002,0
+kfr-0188,genLogoOutput/Hp/000003.jpg,fake,rotate_30,Hp,Hp/000003,Hp/000003,0
+kfr-0189,genLogoOutput/Hp/000004.jpg,fake,rotate_30,Hp,Hp/000004,Hp/000004,0
+kfr-0190,genLogoOutput/Hp/000005.jpg,fake,rotate_30,Hp,Hp/000005,Hp/000003,0
+kfr-0191,genLogoOutput/Hp/scal_000001.jpg,fake,scale_0.8,Hp,Hp/000001,Hp/000001,0
+kfr-0192,genLogoOutput/Hp/scal_000002.jpg,fake,scale_0.8,Hp,Hp/000002,Hp/000002,0
+kfr-0193,genLogoOutput/Hp/scal_000003.jpg,fake,scale_0.8,Hp,Hp/000003,Hp/000003,0
+kfr-0194,genLogoOutput/Hp/scal_000004.jpg,fake,scale_0.8,Hp,Hp/000004,Hp/000004,0
+kfr-0195,genLogoOutput/Hp/scal_000005.jpg,fake,scale_0.8,Hp,Hp/000005,Hp/000003,0
+kfr-0196,genLogoOutput/Huawei/000001.jpg,fake,rotate_30,Huawei,Huawei/000001,Huawei/000001,0
+kfr-0197,genLogoOutput/Huawei/000002.jpg,fake,rotate_30,Huawei,Huawei/000002,Huawei/000002,0
+kfr-0198,genLogoOutput/Huawei/000003.jpg,fake,rotate_30,Huawei,Huawei/000003,Huawei/000002,0
+kfr-0199,genLogoOutput/Huawei/000004.jpg,fake,rotate_30,Huawei,Huawei/000004,Huawei/000004,0
+kfr-0200,genLogoOutput/Huawei/000005.jpg,fake,rotate_30,Huawei,Huawei/000005,Huawei/000001,0
+kfr-0201,genLogoOutput/Huawei/scal_000001.jpg,fake,scale_0.8,Huawei,Huawei/000001,Huawei/000001,0
+kfr-0202,genLogoOutput/Huawei/scal_000002.jpg,fake,scale_0.8,Huawei,Huawei/000002,Huawei/000002,0
+kfr-0203,genLogoOutput/Huawei/scal_000003.jpg,fake,scale_0.8,Huawei,Huawei/000003,Huawei/000002,0
+kfr-0204,genLogoOutput/Huawei/scal_000004.jpg,fake,scale_0.8,Huawei,Huawei/000004,Huawei/000004,0
+kfr-0205,genLogoOutput/Huawei/scal_000005.jpg,fake,scale_0.8,Huawei,Huawei/000005,Huawei/000001,0
+kfr-0206,genLogoOutput/Instagram/000001.jpg,fake,rotate_30,Instagram,Instagram/000001,Instagram/000001,2
+kfr-0207,genLogoOutput/Instagram/000002.jpg,fake,rotate_30,Instagram,Instagram/000002,Instagram/000002,2
+kfr-0208,genLogoOutput/Instagram/000003.jpg,fake,rotate_30,Instagram,Instagram/000003,Instagram/000002,2
+kfr-0209,genLogoOutput/Instagram/000004.jpg,fake,rotate_30,Instagram,Instagram/000004,Instagram/000002,2
+kfr-0210,genLogoOutput/Instagram/000005.jpg,fake,rotate_30,Instagram,Instagram/000005,Instagram/000005,2
+kfr-0211,genLogoOutput/Instagram/scal_000001.jpg,fake,scale_0.8,Instagram,Instagram/000001,Instagram/000001,2
+kfr-0212,genLogoOutput/Instagram/scal_000002.jpg,fake,scale_0.8,Instagram,Instagram/000002,Instagram/000002,2
+kfr-0213,genLogoOutput/Instagram/scal_000003.jpg,fake,scale_0.8,Instagram,Instagram/000003,Instagram/000002,2
+kfr-0214,genLogoOutput/Instagram/scal_000004.jpg,fake,scale_0.8,Instagram,Instagram/000004,Instagram/000002,2
+kfr-0215,genLogoOutput/Instagram/scal_000005.jpg,fake,scale_0.8,Instagram,Instagram/000005,Instagram/000005,2
+kfr-0216,genLogoOutput/Kfc/000001.jpg,fake,rotate_30,Kfc,Kfc/000001,Kfc/000001,3
+kfr-0217,genLogoOutput/Kfc/000002.jpg,fake,rotate_30,Kfc,Kfc/000002,Kfc/000002,3
+kfr-0218,genLogoOutput/Kfc/000003.jpg,fake,rotate_30,Kfc,Kfc/000003,Kfc/000003,3
+kfr-0219,genLogoOutput/Kfc/000004.jpg,fake,rotate_30,Kfc,Kfc/000004,Kfc/000004,3
+kfr-0220,genLogoOutput/Kfc/000005.jpg,fake,rotate_30,Kfc,Kfc/000005,Kfc/000005,3
+kfr-0221,genLogoOutput/Kfc/scal_000001.jpg,fake,scale_0.8,Kfc,Kfc/000001,Kfc/000001,3
+kfr-0222,genLogoOutput/Kfc/scal_000002.jpg,fake,scale_0.8,Kfc,Kfc/000002,Kfc/000002,3
+kfr-0223,genLogoOutput/Kfc/scal_000003.jpg,fake,scale_0.8,Kfc,Kfc/000003,Kfc/000003,3
+kfr-0224,genLogoOutput/Kfc/scal_000004.jpg,fake,scale_0.8,Kfc,Kfc/000004,Kfc/000004,3
+kfr-0225,genLogoOutput/Kfc/scal_000005.jpg,fake,scale_0.8,Kfc,Kfc/000005,Kfc/000005,3
+kfr-0226,genLogoOutput/Krisspy Kreme/000001.jpg,fake,rotate_30,Krisspy Kreme,Krisspy Kreme/000001,Krisspy Kreme/000001,3
+kfr-0227,genLogoOutput/Krisspy Kreme/000002.jpg,fake,rotate_30,Krisspy Kreme,Krisspy Kreme/000002,Krisspy Kreme/000002,3
+kfr-0228,genLogoOutput/Krisspy Kreme/000003.jpg,fake,rotate_30,Krisspy Kreme,Krisspy Kreme/000003,Krisspy Kreme/000003,3
+kfr-0229,genLogoOutput/Krisspy Kreme/000004.jpg,fake,rotate_30,Krisspy Kreme,Krisspy Kreme/000004,Krisspy Kreme/000004,3
+kfr-0230,genLogoOutput/Krisspy Kreme/000005.jpg,fake,rotate_30,Krisspy Kreme,Krisspy Kreme/000005,Krisspy Kreme/000005,3
+kfr-0231,genLogoOutput/Krisspy Kreme/scal_000001.jpg,fake,scale_0.8,Krisspy Kreme,Krisspy Kreme/000001,Krisspy Kreme/000001,3
+kfr-0232,genLogoOutput/Krisspy Kreme/scal_000002.jpg,fake,scale_0.8,Krisspy Kreme,Krisspy Kreme/000002,Krisspy Kreme/000002,3
+kfr-0233,genLogoOutput/Krisspy Kreme/scal_000003.jpg,fake,scale_0.8,Krisspy Kreme,Krisspy Kreme/000003,Krisspy Kreme/000003,3
+kfr-0234,genLogoOutput/Krisspy Kreme/scal_000004.jpg,fake,scale_0.8,Krisspy Kreme,Krisspy Kreme/000004,Krisspy Kreme/000004,3
+kfr-0235,genLogoOutput/Krisspy Kreme/scal_000005.jpg,fake,scale_0.8,Krisspy Kreme,Krisspy Kreme/000005,Krisspy Kreme/000005,3
+kfr-0236,genLogoOutput/Lays/000001.jpg,fake,rotate_30,Lays,Lays/000001,Lays/000001,4
+kfr-0237,genLogoOutput/Lays/000002.jpg,fake,rotate_30,Lays,Lays/000002,Lays/000002,4
+kfr-0238,genLogoOutput/Lays/000003.jpg,fake,rotate_30,Lays,Lays/000003,Lays/000002,4
+kfr-0239,genLogoOutput/Lays/000004.jpg,fake,rotate_30,Lays,Lays/000004,Lays/000001,4
+kfr-0240,genLogoOutput/Lays/000005.jpg,fake,rotate_30,Lays,Lays/000005,Lays/000002,4
+kfr-0241,genLogoOutput/Lays/scal_000001.jpg,fake,scale_0.8,Lays,Lays/000001,Lays/000001,4
+kfr-0242,genLogoOutput/Lays/scal_000002.jpg,fake,scale_0.8,Lays,Lays/000002,Lays/000002,4
+kfr-0243,genLogoOutput/Lays/scal_000003.jpg,fake,scale_0.8,Lays,Lays/000003,Lays/000002,4
+kfr-0244,genLogoOutput/Lays/scal_000004.jpg,fake,scale_0.8,Lays,Lays/000004,Lays/000001,4
+kfr-0245,genLogoOutput/Lays/scal_000005.jpg,fake,scale_0.8,Lays,Lays/000005,Lays/000002,4
+kfr-0246,genLogoOutput/Levis/000001.jpg,fake,rotate_30,Levis,Levis/000001,Levis/000001,1
+kfr-0247,genLogoOutput/Levis/000002.jpg,fake,rotate_30,Levis,Levis/000002,Levis/000002,1
+kfr-0248,genLogoOutput/Levis/000003.jpg,fake,rotate_30,Levis,Levis/000003,Levis/000003,1
+kfr-0249,genLogoOutput/Levis/000004.jpg,fake,rotate_30,Levis,Levis/000004,Levis/000003,1
+kfr-0250,genLogoOutput/Levis/scal_000001.jpg,fake,scale_0.8,Levis,Levis/000001,Levis/000001,1
+kfr-0251,genLogoOutput/Levis/scal_000002.jpg,fake,scale_0.8,Levis,Levis/000002,Levis/000002,1
+kfr-0252,genLogoOutput/Levis/scal_000003.jpg,fake,scale_0.8,Levis,Levis/000003,Levis/000003,1
+kfr-0253,genLogoOutput/Levis/scal_000004.jpg,fake,scale_0.8,Levis,Levis/000004,Levis/000003,1
+kfr-0254,genLogoOutput/Lg/000001.jpg,fake,rotate_30,Lg,Lg/000001,Lg/000001,0
+kfr-0255,genLogoOutput/Lg/000003.jpg,fake,rotate_30,Lg,Lg/000003,Lg/000003,0
+kfr-0256,genLogoOutput/Lg/000004.jpg,fake,rotate_30,Lg,Lg/000004,Lg/000004,0
+kfr-0257,genLogoOutput/Lg/000005.jpg,fake,rotate_30,Lg,Lg/000005,Lg/000005,0
+kfr-0258,genLogoOutput/Lg/scal_000001.jpg,fake,scale_0.8,Lg,Lg/000001,Lg/000001,0
+kfr-0259,genLogoOutput/Lg/scal_000003.jpg,fake,scale_0.8,Lg,Lg/000003,Lg/000003,0
+kfr-0260,genLogoOutput/Lg/scal_000004.jpg,fake,scale_0.8,Lg,Lg/000004,Lg/000004,0
+kfr-0261,genLogoOutput/Lg/scal_000005.jpg,fake,scale_0.8,Lg,Lg/000005,Lg/000005,0
+kfr-0262,genLogoOutput/Lipton/000001.jpg,fake,rotate_30,Lipton,Lipton/000001,Lipton/000001,4
+kfr-0263,genLogoOutput/Lipton/000002.jpg,fake,rotate_30,Lipton,Lipton/000002,Lipton/000002,4
+kfr-0264,genLogoOutput/Lipton/000003.jpg,fake,rotate_30,Lipton,Lipton/000003,Lipton/000003,4
+kfr-0265,genLogoOutput/Lipton/000005.jpg,fake,rotate_30,Lipton,Lipton/000005,Lipton/000005,4
+kfr-0266,genLogoOutput/Lipton/scal_000001.jpg,fake,scale_0.8,Lipton,Lipton/000001,Lipton/000001,4
+kfr-0267,genLogoOutput/Lipton/scal_000002.jpg,fake,scale_0.8,Lipton,Lipton/000002,Lipton/000002,4
+kfr-0268,genLogoOutput/Lipton/scal_000003.jpg,fake,scale_0.8,Lipton,Lipton/000003,Lipton/000003,4
+kfr-0269,genLogoOutput/Lipton/scal_000005.jpg,fake,scale_0.8,Lipton,Lipton/000005,Lipton/000005,4
+kfr-0270,genLogoOutput/Mars/000001.jpg,fake,rotate_30,Mars,Mars/000001,Mars/000001,1
+kfr-0271,genLogoOutput/Mars/000002.jpg,fake,rotate_30,Mars,Mars/000002,Mars/000002,1
+kfr-0272,genLogoOutput/Mars/000004.jpg,fake,rotate_30,Mars,Mars/000004,Mars/000004,1
+kfr-0273,genLogoOutput/Mars/scal_000001.jpg,fake,scale_0.8,Mars,Mars/000001,Mars/000001,1
+kfr-0274,genLogoOutput/Mars/scal_000002.jpg,fake,scale_0.8,Mars,Mars/000002,Mars/000002,1
+kfr-0275,genLogoOutput/Mars/scal_000004.jpg,fake,scale_0.8,Mars,Mars/000004,Mars/000004,1
+kfr-0276,genLogoOutput/Marvel/000001.jpg,fake,rotate_30,Marvel,Marvel/000001,Marvel/000001,1
+kfr-0277,genLogoOutput/Marvel/000002.jpg,fake,rotate_30,Marvel,Marvel/000002,Marvel/000001,1
+kfr-0278,genLogoOutput/Marvel/000003.jpg,fake,rotate_30,Marvel,Marvel/000003,Marvel/000003,1
+kfr-0279,genLogoOutput/Marvel/000004.jpg,fake,rotate_30,Marvel,Marvel/000004,Marvel/000004,1
+kfr-0280,genLogoOutput/Marvel/000005.jpg,fake,rotate_30,Marvel,Marvel/000005,Marvel/000005,1
+kfr-0281,genLogoOutput/Marvel/scal_000001.jpg,fake,scale_0.8,Marvel,Marvel/000001,Marvel/000001,1
+kfr-0282,genLogoOutput/Marvel/scal_000002.jpg,fake,scale_0.8,Marvel,Marvel/000002,Marvel/000001,1
+kfr-0283,genLogoOutput/Marvel/scal_000003.jpg,fake,scale_0.8,Marvel,Marvel/000003,Marvel/000003,1
+kfr-0284,genLogoOutput/Marvel/scal_000004.jpg,fake,scale_0.8,Marvel,Marvel/000004,Marvel/000004,1
+kfr-0285,genLogoOutput/Marvel/scal_000005.jpg,fake,scale_0.8,Marvel,Marvel/000005,Marvel/000005,1
+kfr-0286,genLogoOutput/McDonald/000001.jpg,fake,rotate_30,McDonald,McDonald/000001,McDonald/000001,1
+kfr-0287,genLogoOutput/McDonald/000002.jpg,fake,rotate_30,McDonald,McDonald/000002,McDonald/000002,1
+kfr-0288,genLogoOutput/McDonald/000003.jpg,fake,rotate_30,McDonald,McDonald/000003,McDonald/000003,1
+kfr-0289,genLogoOutput/McDonald/000004.jpg,fake,rotate_30,McDonald,McDonald/000004,McDonald/000004,1
+kfr-0290,genLogoOutput/McDonald/000005.jpg,fake,rotate_30,McDonald,McDonald/000005,McDonald/000003,1
+kfr-0291,genLogoOutput/McDonald/scal_000001.jpg,fake,scale_0.8,McDonald,McDonald/000001,McDonald/000001,1
+kfr-0292,genLogoOutput/McDonald/scal_000002.jpg,fake,scale_0.8,McDonald,McDonald/000002,McDonald/000002,1
+kfr-0293,genLogoOutput/McDonald/scal_000003.jpg,fake,scale_0.8,McDonald,McDonald/000003,McDonald/000003,1
+kfr-0294,genLogoOutput/McDonald/scal_000004.jpg,fake,scale_0.8,McDonald,McDonald/000004,McDonald/000004,1
+kfr-0295,genLogoOutput/McDonald/scal_000005.jpg,fake,scale_0.8,McDonald,McDonald/000005,McDonald/000003,1
+kfr-0296,genLogoOutput/Mercedes Benz/000001.jpg,fake,rotate_30,Mercedes Benz,Mercedes Benz/000001,Mercedes Benz/000001,4
+kfr-0297,genLogoOutput/Mercedes Benz/000002.jpg,fake,rotate_30,Mercedes Benz,Mercedes Benz/000002,Mercedes Benz/000002,4
+kfr-0298,genLogoOutput/Mercedes Benz/000003.jpg,fake,rotate_30,Mercedes Benz,Mercedes Benz/000003,Mercedes Benz/000003,4
+kfr-0299,genLogoOutput/Mercedes Benz/000005.jpg,fake,rotate_30,Mercedes Benz,Mercedes Benz/000005,Mercedes Benz/000005,4
+kfr-0300,genLogoOutput/Mercedes Benz/scal_000001.jpg,fake,scale_0.8,Mercedes Benz,Mercedes Benz/000001,Mercedes Benz/000001,4
+kfr-0301,genLogoOutput/Mercedes Benz/scal_000002.jpg,fake,scale_0.8,Mercedes Benz,Mercedes Benz/000002,Mercedes Benz/000002,4
+kfr-0302,genLogoOutput/Mercedes Benz/scal_000003.jpg,fake,scale_0.8,Mercedes Benz,Mercedes Benz/000003,Mercedes Benz/000003,4
+kfr-0303,genLogoOutput/Mercedes Benz/scal_000005.jpg,fake,scale_0.8,Mercedes Benz,Mercedes Benz/000005,Mercedes Benz/000005,4
+kfr-0304,genLogoOutput/Microsoft/000001.jpg,fake,rotate_30,Microsoft,Microsoft/000001,Microsoft/000001,0
+kfr-0305,genLogoOutput/Microsoft/000002.jpg,fake,rotate_30,Microsoft,Microsoft/000002,Microsoft/000002,0
+kfr-0306,genLogoOutput/Microsoft/000003.jpg,fake,rotate_30,Microsoft,Microsoft/000003,Microsoft/000003,0
+kfr-0307,genLogoOutput/Microsoft/000004.jpg,fake,rotate_30,Microsoft,Microsoft/000004,Microsoft/000004,0
+kfr-0308,genLogoOutput/Microsoft/scal_000001.jpg,fake,scale_0.8,Microsoft,Microsoft/000001,Microsoft/000001,0
+kfr-0309,genLogoOutput/Microsoft/scal_000002.jpg,fake,scale_0.8,Microsoft,Microsoft/000002,Microsoft/000002,0
+kfr-0310,genLogoOutput/Microsoft/scal_000003.jpg,fake,scale_0.8,Microsoft,Microsoft/000003,Microsoft/000003,0
+kfr-0311,genLogoOutput/Microsoft/scal_000004.jpg,fake,scale_0.8,Microsoft,Microsoft/000004,Microsoft/000004,0
+kfr-0312,genLogoOutput/MnM/000001.jpg,fake,rotate_30,MnM,MnM/000001,MnM/000001,2
+kfr-0313,genLogoOutput/MnM/000002.jpg,fake,rotate_30,MnM,MnM/000002,MnM/000002,2
+kfr-0314,genLogoOutput/MnM/000003.jpg,fake,rotate_30,MnM,MnM/000003,MnM/000003,2
+kfr-0315,genLogoOutput/MnM/000004.jpg,fake,rotate_30,MnM,MnM/000004,MnM/000004,2
+kfr-0316,genLogoOutput/MnM/scal_000001.jpg,fake,scale_0.8,MnM,MnM/000001,MnM/000001,2
+kfr-0317,genLogoOutput/MnM/scal_000002.jpg,fake,scale_0.8,MnM,MnM/000002,MnM/000002,2
+kfr-0318,genLogoOutput/MnM/scal_000003.jpg,fake,scale_0.8,MnM,MnM/000003,MnM/000003,2
+kfr-0319,genLogoOutput/MnM/scal_000004.jpg,fake,scale_0.8,MnM,MnM/000004,MnM/000004,2
+kfr-0320,genLogoOutput/Mtn/000001.jpg,fake,rotate_30,Mtn,Mtn/000001,Mtn/000001,3
+kfr-0321,genLogoOutput/Mtn/000002.jpg,fake,rotate_30,Mtn,Mtn/000002,Mtn/000001,3
+kfr-0322,genLogoOutput/Mtn/000004.jpg,fake,rotate_30,Mtn,Mtn/000004,Mtn/000004,3
+kfr-0323,genLogoOutput/Mtn/000005.jpg,fake,rotate_30,Mtn,Mtn/000005,Mtn/000005,3
+kfr-0324,genLogoOutput/Mtn/scal_000001.jpg,fake,scale_0.8,Mtn,Mtn/000001,Mtn/000001,3
+kfr-0325,genLogoOutput/Mtn/scal_000002.jpg,fake,scale_0.8,Mtn,Mtn/000002,Mtn/000001,3
+kfr-0326,genLogoOutput/Mtn/scal_000004.jpg,fake,scale_0.8,Mtn,Mtn/000004,Mtn/000004,3
+kfr-0327,genLogoOutput/Mtn/scal_000005.jpg,fake,scale_0.8,Mtn,Mtn/000005,Mtn/000005,3
+kfr-0328,genLogoOutput/Mtn dew/000001.jpg,fake,rotate_30,Mtn dew,Mtn dew/000001,Mtn dew/000001,1
+kfr-0329,genLogoOutput/Mtn dew/000002.jpg,fake,rotate_30,Mtn dew,Mtn dew/000002,Mtn dew/000002,1
+kfr-0330,genLogoOutput/Mtn dew/000003.jpg,fake,rotate_30,Mtn dew,Mtn dew/000003,Mtn dew/000003,1
+kfr-0331,genLogoOutput/Mtn dew/000004.jpg,fake,rotate_30,Mtn dew,Mtn dew/000004,Mtn dew/000003,1
+kfr-0332,genLogoOutput/Mtn dew/000005.jpg,fake,rotate_30,Mtn dew,Mtn dew/000005,Mtn dew/000002,1
+kfr-0333,genLogoOutput/Mtn dew/scal_000001.jpg,fake,scale_0.8,Mtn dew,Mtn dew/000001,Mtn dew/000001,1
+kfr-0334,genLogoOutput/Mtn dew/scal_000002.jpg,fake,scale_0.8,Mtn dew,Mtn dew/000002,Mtn dew/000002,1
+kfr-0335,genLogoOutput/Mtn dew/scal_000003.jpg,fake,scale_0.8,Mtn dew,Mtn dew/000003,Mtn dew/000003,1
+kfr-0336,genLogoOutput/Mtn dew/scal_000004.jpg,fake,scale_0.8,Mtn dew,Mtn dew/000004,Mtn dew/000003,1
+kfr-0337,genLogoOutput/Mtn dew/scal_000005.jpg,fake,scale_0.8,Mtn dew,Mtn dew/000005,Mtn dew/000002,1
+kfr-0338,genLogoOutput/NASA/000002.jpg,fake,rotate_30,NASA,NASA/000002,NASA/000002,1
+kfr-0339,genLogoOutput/NASA/000004.jpg,fake,rotate_30,NASA,NASA/000004,NASA/000004,1
+kfr-0340,genLogoOutput/NASA/000005.jpg,fake,rotate_30,NASA,NASA/000005,NASA/000005,1
+kfr-0341,genLogoOutput/NASA/scal_000002.jpg,fake,scale_0.8,NASA,NASA/000002,NASA/000002,1
+kfr-0342,genLogoOutput/NASA/scal_000004.jpg,fake,scale_0.8,NASA,NASA/000004,NASA/000004,1
+kfr-0343,genLogoOutput/NASA/scal_000005.jpg,fake,scale_0.8,NASA,NASA/000005,NASA/000005,1
+kfr-0344,genLogoOutput/Nescafe/000001.jpg,fake,rotate_30,Nescafe,Nescafe/000001,Nescafe/000001,3
+kfr-0345,genLogoOutput/Nescafe/000002.jpg,fake,rotate_30,Nescafe,Nescafe/000002,Nescafe/000002,3
+kfr-0346,genLogoOutput/Nescafe/000003.jpg,fake,rotate_30,Nescafe,Nescafe/000003,Nescafe/000001,3
+kfr-0347,genLogoOutput/Nescafe/000004.jpg,fake,rotate_30,Nescafe,Nescafe/000004,Nescafe/000004,3
+kfr-0348,genLogoOutput/Nescafe/000005.jpg,fake,rotate_30,Nescafe,Nescafe/000005,Nescafe/000005,3
+kfr-0349,genLogoOutput/Nescafe/scal_000001.jpg,fake,scale_0.8,Nescafe,Nescafe/000001,Nescafe/000001,3
+kfr-0350,genLogoOutput/Nescafe/scal_000002.jpg,fake,scale_0.8,Nescafe,Nescafe/000002,Nescafe/000002,3
+kfr-0351,genLogoOutput/Nescafe/scal_000003.jpg,fake,scale_0.8,Nescafe,Nescafe/000003,Nescafe/000001,3
+kfr-0352,genLogoOutput/Nescafe/scal_000004.jpg,fake,scale_0.8,Nescafe,Nescafe/000004,Nescafe/000004,3
+kfr-0353,genLogoOutput/Nescafe/scal_000005.jpg,fake,scale_0.8,Nescafe,Nescafe/000005,Nescafe/000005,3
+kfr-0354,genLogoOutput/Nestle/000001.jpg,fake,rotate_30,Nestle,Nestle/000001,Nestle/000001,4
+kfr-0355,genLogoOutput/Nestle/000002.jpg,fake,rotate_30,Nestle,Nestle/000002,Nestle/000002,4
+kfr-0356,genLogoOutput/Nestle/000003.jpg,fake,rotate_30,Nestle,Nestle/000003,Nestle/000003,4
+kfr-0357,genLogoOutput/Nestle/000005.jpg,fake,rotate_30,Nestle,Nestle/000005,Nestle/000001,4
+kfr-0358,genLogoOutput/Nestle/scal_000001.jpg,fake,scale_0.8,Nestle,Nestle/000001,Nestle/000001,4
+kfr-0359,genLogoOutput/Nestle/scal_000002.jpg,fake,scale_0.8,Nestle,Nestle/000002,Nestle/000002,4
+kfr-0360,genLogoOutput/Nestle/scal_000003.jpg,fake,scale_0.8,Nestle,Nestle/000003,Nestle/000003,4
+kfr-0361,genLogoOutput/Nestle/scal_000005.jpg,fake,scale_0.8,Nestle,Nestle/000005,Nestle/000001,4
+kfr-0362,genLogoOutput/Nestle milo/000001.jpg,fake,rotate_30,Nestle milo,Nestle milo/000001,Nestle milo/000001,4
+kfr-0363,genLogoOutput/Nestle milo/000002.jpg,fake,rotate_30,Nestle milo,Nestle milo/000002,Nestle milo/000002,4
+kfr-0364,genLogoOutput/Nestle milo/000003.jpg,fake,rotate_30,Nestle milo,Nestle milo/000003,Nestle milo/000003,4
+kfr-0365,genLogoOutput/Nestle milo/000004.jpg,fake,rotate_30,Nestle milo,Nestle milo/000004,Nestle milo/000004,4
+kfr-0366,genLogoOutput/Nestle milo/000005.jpg,fake,rotate_30,Nestle milo,Nestle milo/000005,Nestle milo/000003,4
+kfr-0367,genLogoOutput/Nestle milo/scal_000001.jpg,fake,scale_0.8,Nestle milo,Nestle milo/000001,Nestle milo/000001,4
+kfr-0368,genLogoOutput/Nestle milo/scal_000002.jpg,fake,scale_0.8,Nestle milo,Nestle milo/000002,Nestle milo/000002,4
+kfr-0369,genLogoOutput/Nestle milo/scal_000003.jpg,fake,scale_0.8,Nestle milo,Nestle milo/000003,Nestle milo/000003,4
+kfr-0370,genLogoOutput/Nestle milo/scal_000004.jpg,fake,scale_0.8,Nestle milo,Nestle milo/000004,Nestle milo/000004,4
+kfr-0371,genLogoOutput/Nestle milo/scal_000005.jpg,fake,scale_0.8,Nestle milo,Nestle milo/000005,Nestle milo/000003,4
+kfr-0372,genLogoOutput/Netflix/000001.jpg,fake,rotate_30,Netflix,Netflix/000001,Netflix/000001,0
+kfr-0373,genLogoOutput/Netflix/000003.jpg,fake,rotate_30,Netflix,Netflix/000003,Netflix/000003,0
+kfr-0374,genLogoOutput/Netflix/000004.jpg,fake,rotate_30,Netflix,Netflix/000004,Netflix/000004,0
+kfr-0375,genLogoOutput/Netflix/000005.jpg,fake,rotate_30,Netflix,Netflix/000005,Netflix/000005,0
+kfr-0376,genLogoOutput/Netflix/scal_000001.jpg,fake,scale_0.8,Netflix,Netflix/000001,Netflix/000001,0
+kfr-0377,genLogoOutput/Netflix/scal_000003.jpg,fake,scale_0.8,Netflix,Netflix/000003,Netflix/000003,0
+kfr-0378,genLogoOutput/Netflix/scal_000004.jpg,fake,scale_0.8,Netflix,Netflix/000004,Netflix/000004,0
+kfr-0379,genLogoOutput/Netflix/scal_000005.jpg,fake,scale_0.8,Netflix,Netflix/000005,Netflix/000005,0
+kfr-0380,genLogoOutput/Nike/000001.jpg,fake,rotate_30,Nike,Nike/000001,Nike/000001,4
+kfr-0381,genLogoOutput/Nike/000002.jpg,fake,rotate_30,Nike,Nike/000002,Nike/000002,4
+kfr-0382,genLogoOutput/Nike/000003.jpg,fake,rotate_30,Nike,Nike/000003,Nike/000001,4
+kfr-0383,genLogoOutput/Nike/000005.jpg,fake,rotate_30,Nike,Nike/000005,Nike/000001,4
+kfr-0384,genLogoOutput/Nike/scal_000001.jpg,fake,scale_0.8,Nike,Nike/000001,Nike/000001,4
+kfr-0385,genLogoOutput/Nike/scal_000002.jpg,fake,scale_0.8,Nike,Nike/000002,Nike/000002,4
+kfr-0386,genLogoOutput/Nike/scal_000003.jpg,fake,scale_0.8,Nike,Nike/000003,Nike/000001,4
+kfr-0387,genLogoOutput/Nike/scal_000005.jpg,fake,scale_0.8,Nike,Nike/000005,Nike/000001,4
+kfr-0388,genLogoOutput/Nutella/000001.jpg,fake,rotate_30,Nutella,Nutella/000001,Nutella/000001,3
+kfr-0389,genLogoOutput/Nutella/000002.jpg,fake,rotate_30,Nutella,Nutella/000002,Nutella/000001,3
+kfr-0390,genLogoOutput/Nutella/000003.jpg,fake,rotate_30,Nutella,Nutella/000003,Nutella/000003,3
+kfr-0391,genLogoOutput/Nutella/000004.jpg,fake,rotate_30,Nutella,Nutella/000004,Nutella/000001,3
+kfr-0392,genLogoOutput/Nutella/scal_000001.jpg,fake,scale_0.8,Nutella,Nutella/000001,Nutella/000001,3
+kfr-0393,genLogoOutput/Nutella/scal_000002.jpg,fake,scale_0.8,Nutella,Nutella/000002,Nutella/000001,3
+kfr-0394,genLogoOutput/Nutella/scal_000003.jpg,fake,scale_0.8,Nutella,Nutella/000003,Nutella/000003,3
+kfr-0395,genLogoOutput/Nutella/scal_000004.jpg,fake,scale_0.8,Nutella,Nutella/000004,Nutella/000001,3
+kfr-0396,genLogoOutput/Oral b/000001.jpg,fake,rotate_30,Oral b,Oral b/000001,Oral b/000001,1
+kfr-0397,genLogoOutput/Oral b/000002.jpg,fake,rotate_30,Oral b,Oral b/000002,Oral b/000002,1
+kfr-0398,genLogoOutput/Oral b/000003.jpg,fake,rotate_30,Oral b,Oral b/000003,Oral b/000002,1
+kfr-0399,genLogoOutput/Oral b/000004.jpg,fake,rotate_30,Oral b,Oral b/000004,Oral b/000004,1
+kfr-0400,genLogoOutput/Oral b/000005.jpg,fake,rotate_30,Oral b,Oral b/000005,Oral b/000001,1
+kfr-0401,genLogoOutput/Oral b/scal_000001.jpg,fake,scale_0.8,Oral b,Oral b/000001,Oral b/000001,1
+kfr-0402,genLogoOutput/Oral b/scal_000002.jpg,fake,scale_0.8,Oral b,Oral b/000002,Oral b/000002,1
+kfr-0403,genLogoOutput/Oral b/scal_000003.jpg,fake,scale_0.8,Oral b,Oral b/000003,Oral b/000002,1
+kfr-0404,genLogoOutput/Oral b/scal_000004.jpg,fake,scale_0.8,Oral b,Oral b/000004,Oral b/000004,1
+kfr-0405,genLogoOutput/Oral b/scal_000005.jpg,fake,scale_0.8,Oral b,Oral b/000005,Oral b/000001,1
+kfr-0406,genLogoOutput/Oreo/000001.jpg,fake,rotate_30,Oreo,Oreo/000001,Oreo/000001,4
+kfr-0407,genLogoOutput/Oreo/000002.jpg,fake,rotate_30,Oreo,Oreo/000002,Oreo/000002,4
+kfr-0408,genLogoOutput/Oreo/000003.jpg,fake,rotate_30,Oreo,Oreo/000003,Oreo/000003,4
+kfr-0409,genLogoOutput/Oreo/scal_000001.jpg,fake,scale_0.8,Oreo,Oreo/000001,Oreo/000001,4
+kfr-0410,genLogoOutput/Oreo/scal_000002.jpg,fake,scale_0.8,Oreo,Oreo/000002,Oreo/000002,4
+kfr-0411,genLogoOutput/Oreo/scal_000003.jpg,fake,scale_0.8,Oreo,Oreo/000003,Oreo/000003,4
+kfr-0412,genLogoOutput/Pay pal/000001.jpg,fake,rotate_30,Pay pal,Pay pal/000001,Pay pal/000001,4
+kfr-0413,genLogoOutput/Pay pal/000002.jpg,fake,rotate_30,Pay pal,Pay pal/000002,Pay pal/000002,4
+kfr-0414,genLogoOutput/Pay pal/000003.jpg,fake,rotate_30,Pay pal,Pay pal/000003,Pay pal/000003,4
+kfr-0415,genLogoOutput/Pay pal/000004.jpg,fake,rotate_30,Pay pal,Pay pal/000004,Pay pal/000004,4
+kfr-0416,genLogoOutput/Pay pal/scal_000001.jpg,fake,scale_0.8,Pay pal,Pay pal/000001,Pay pal/000001,4
+kfr-0417,genLogoOutput/Pay pal/scal_000002.jpg,fake,scale_0.8,Pay pal,Pay pal/000002,Pay pal/000002,4
+kfr-0418,genLogoOutput/Pay pal/scal_000003.jpg,fake,scale_0.8,Pay pal,Pay pal/000003,Pay pal/000003,4
+kfr-0419,genLogoOutput/Pay pal/scal_000004.jpg,fake,scale_0.8,Pay pal,Pay pal/000004,Pay pal/000004,4
+kfr-0420,genLogoOutput/Peak milk/000001.jpg,fake,rotate_30,Peak milk,Peak milk/000001,Peak milk/000001,2
+kfr-0421,genLogoOutput/Peak milk/000002.jpg,fake,rotate_30,Peak milk,Peak milk/000002,Peak milk/000002,2
+kfr-0422,genLogoOutput/Peak milk/000003.jpg,fake,rotate_30,Peak milk,Peak milk/000003,Peak milk/000003,2
+kfr-0423,genLogoOutput/Peak milk/000004.jpg,fake,rotate_30,Peak milk,Peak milk/000004,Peak milk/000004,2
+kfr-0424,genLogoOutput/Peak milk/000005.jpg,fake,rotate_30,Peak milk,Peak milk/000005,Peak milk/000005,2
+kfr-0425,genLogoOutput/Peak milk/scal_000001.jpg,fake,scale_0.8,Peak milk,Peak milk/000001,Peak milk/000001,2
+kfr-0426,genLogoOutput/Peak milk/scal_000002.jpg,fake,scale_0.8,Peak milk,Peak milk/000002,Peak milk/000002,2
+kfr-0427,genLogoOutput/Peak milk/scal_000003.jpg,fake,scale_0.8,Peak milk,Peak milk/000003,Peak milk/000003,2
+kfr-0428,genLogoOutput/Peak milk/scal_000004.jpg,fake,scale_0.8,Peak milk,Peak milk/000004,Peak milk/000004,2
+kfr-0429,genLogoOutput/Peak milk/scal_000005.jpg,fake,scale_0.8,Peak milk,Peak milk/000005,Peak milk/000005,2
+kfr-0430,genLogoOutput/Pepsi/000001.jpg,fake,rotate_30,Pepsi,Pepsi/000001,Pepsi/000001,0
+kfr-0431,genLogoOutput/Pepsi/000002.jpg,fake,rotate_30,Pepsi,Pepsi/000002,Pepsi/000002,0
+kfr-0432,genLogoOutput/Pepsi/000004.jpg,fake,rotate_30,Pepsi,Pepsi/000004,Pepsi/000004,0
+kfr-0433,genLogoOutput/Pepsi/000005.jpg,fake,rotate_30,Pepsi,Pepsi/000005,Pepsi/000005,0
+kfr-0434,genLogoOutput/Pepsi/scal_000001.jpg,fake,scale_0.8,Pepsi,Pepsi/000001,Pepsi/000001,0
+kfr-0435,genLogoOutput/Pepsi/scal_000002.jpg,fake,scale_0.8,Pepsi,Pepsi/000002,Pepsi/000002,0
+kfr-0436,genLogoOutput/Pepsi/scal_000004.jpg,fake,scale_0.8,Pepsi,Pepsi/000004,Pepsi/000004,0
+kfr-0437,genLogoOutput/Pepsi/scal_000005.jpg,fake,scale_0.8,Pepsi,Pepsi/000005,Pepsi/000005,0
+kfr-0438,genLogoOutput/PlayStation/000001.jpg,fake,rotate_30,PlayStation,PlayStation/000001,PlayStation/000001,3
+kfr-0439,genLogoOutput/PlayStation/000002.jpg,fake,rotate_30,PlayStation,PlayStation/000002,PlayStation/000002,3
+kfr-0440,genLogoOutput/PlayStation/000003.jpg,fake,rotate_30,PlayStation,PlayStation/000003,PlayStation/000003,3
+kfr-0441,genLogoOutput/PlayStation/000004.jpg,fake,rotate_30,PlayStation,PlayStation/000004,PlayStation/000004,3
+kfr-0442,genLogoOutput/PlayStation/000005.jpg,fake,rotate_30,PlayStation,PlayStation/000005,PlayStation/000001,3
+kfr-0443,genLogoOutput/PlayStation/scal_000001.jpg,fake,scale_0.8,PlayStation,PlayStation/000001,PlayStation/000001,3
+kfr-0444,genLogoOutput/PlayStation/scal_000002.jpg,fake,scale_0.8,PlayStation,PlayStation/000002,PlayStation/000002,3
+kfr-0445,genLogoOutput/PlayStation/scal_000003.jpg,fake,scale_0.8,PlayStation,PlayStation/000003,PlayStation/000003,3
+kfr-0446,genLogoOutput/PlayStation/scal_000004.jpg,fake,scale_0.8,PlayStation,PlayStation/000004,PlayStation/000004,3
+kfr-0447,genLogoOutput/PlayStation/scal_000005.jpg,fake,scale_0.8,PlayStation,PlayStation/000005,PlayStation/000001,3
+kfr-0448,genLogoOutput/Pringles/000001.jpg,fake,rotate_30,Pringles,Pringles/000001,Pringles/000001,0
+kfr-0449,genLogoOutput/Pringles/000003.jpg,fake,rotate_30,Pringles,Pringles/000003,Pringles/000003,0
+kfr-0450,genLogoOutput/Pringles/000004.jpg,fake,rotate_30,Pringles,Pringles/000004,Pringles/000004,0
+kfr-0451,genLogoOutput/Pringles/000005.jpg,fake,rotate_30,Pringles,Pringles/000005,Pringles/000005,0
+kfr-0452,genLogoOutput/Pringles/scal_000001.jpg,fake,scale_0.8,Pringles,Pringles/000001,Pringles/000001,0
+kfr-0453,genLogoOutput/Pringles/scal_000003.jpg,fake,scale_0.8,Pringles,Pringles/000003,Pringles/000003,0
+kfr-0454,genLogoOutput/Pringles/scal_000004.jpg,fake,scale_0.8,Pringles,Pringles/000004,Pringles/000004,0
+kfr-0455,genLogoOutput/Pringles/scal_000005.jpg,fake,scale_0.8,Pringles,Pringles/000005,Pringles/000005,0
+kfr-0456,genLogoOutput/Puma/000001.jpg,fake,rotate_30,Puma,Puma/000001,Puma/000001,2
+kfr-0457,genLogoOutput/Puma/000002.jpg,fake,rotate_30,Puma,Puma/000002,Puma/000002,2
+kfr-0458,genLogoOutput/Puma/000005.jpg,fake,rotate_30,Puma,Puma/000005,Puma/000005,2
+kfr-0459,genLogoOutput/Puma/scal_000001.jpg,fake,scale_0.8,Puma,Puma/000001,Puma/000001,2
+kfr-0460,genLogoOutput/Puma/scal_000002.jpg,fake,scale_0.8,Puma,Puma/000002,Puma/000002,2
+kfr-0461,genLogoOutput/Puma/scal_000005.jpg,fake,scale_0.8,Puma,Puma/000005,Puma/000005,2
+kfr-0462,genLogoOutput/Reebok/000002.jpg,fake,rotate_30,Reebok,Reebok/000002,Reebok/000002,3
+kfr-0463,genLogoOutput/Reebok/000003.jpg,fake,rotate_30,Reebok,Reebok/000003,Reebok/000003,3
+kfr-0464,genLogoOutput/Reebok/000004.jpg,fake,rotate_30,Reebok,Reebok/000004,Reebok/000004,3
+kfr-0465,genLogoOutput/Reebok/000005.jpg,fake,rotate_30,Reebok,Reebok/000005,Reebok/000005,3
+kfr-0466,genLogoOutput/Reebok/scal_000002.jpg,fake,scale_0.8,Reebok,Reebok/000002,Reebok/000002,3
+kfr-0467,genLogoOutput/Reebok/scal_000003.jpg,fake,scale_0.8,Reebok,Reebok/000003,Reebok/000003,3
+kfr-0468,genLogoOutput/Reebok/scal_000004.jpg,fake,scale_0.8,Reebok,Reebok/000004,Reebok/000004,3
+kfr-0469,genLogoOutput/Reebok/scal_000005.jpg,fake,scale_0.8,Reebok,Reebok/000005,Reebok/000005,3
+kfr-0470,genLogoOutput/Rolex/000001.jpg,fake,rotate_30,Rolex,Rolex/000001,Rolex/000001,2
+kfr-0471,genLogoOutput/Rolex/000002.jpg,fake,rotate_30,Rolex,Rolex/000002,Rolex/000002,2
+kfr-0472,genLogoOutput/Rolex/000003.jpg,fake,rotate_30,Rolex,Rolex/000003,Rolex/000003,2
+kfr-0473,genLogoOutput/Rolex/000004.jpg,fake,rotate_30,Rolex,Rolex/000004,Rolex/000004,2
+kfr-0474,genLogoOutput/Rolex/scal_000001.jpg,fake,scale_0.8,Rolex,Rolex/000001,Rolex/000001,2
+kfr-0475,genLogoOutput/Rolex/scal_000002.jpg,fake,scale_0.8,Rolex,Rolex/000002,Rolex/000002,2
+kfr-0476,genLogoOutput/Rolex/scal_000003.jpg,fake,scale_0.8,Rolex,Rolex/000003,Rolex/000003,2
+kfr-0477,genLogoOutput/Rolex/scal_000004.jpg,fake,scale_0.8,Rolex,Rolex/000004,Rolex/000004,2
+kfr-0478,genLogoOutput/Samsung/000001.jpg,fake,rotate_30,Samsung,Samsung/000001,Samsung/000001,3
+kfr-0479,genLogoOutput/Samsung/000002.jpg,fake,rotate_30,Samsung,Samsung/000002,Samsung/000002,3
+kfr-0480,genLogoOutput/Samsung/000004.jpg,fake,rotate_30,Samsung,Samsung/000004,Samsung/000004,3
+kfr-0481,genLogoOutput/Samsung/000005.jpg,fake,rotate_30,Samsung,Samsung/000005,Samsung/000005,3
+kfr-0482,genLogoOutput/Samsung/scal_000001.jpg,fake,scale_0.8,Samsung,Samsung/000001,Samsung/000001,3
+kfr-0483,genLogoOutput/Samsung/scal_000002.jpg,fake,scale_0.8,Samsung,Samsung/000002,Samsung/000002,3
+kfr-0484,genLogoOutput/Samsung/scal_000004.jpg,fake,scale_0.8,Samsung,Samsung/000004,Samsung/000004,3
+kfr-0485,genLogoOutput/Samsung/scal_000005.jpg,fake,scale_0.8,Samsung,Samsung/000005,Samsung/000005,3
+kfr-0486,genLogoOutput/Sprite/000001.jpg,fake,rotate_30,Sprite,Sprite/000001,Sprite/000001,4
+kfr-0487,genLogoOutput/Sprite/000002.jpg,fake,rotate_30,Sprite,Sprite/000002,Sprite/000002,4
+kfr-0488,genLogoOutput/Sprite/000003.jpg,fake,rotate_30,Sprite,Sprite/000003,Sprite/000003,4
+kfr-0489,genLogoOutput/Sprite/000004.jpg,fake,rotate_30,Sprite,Sprite/000004,Sprite/000004,4
+kfr-0490,genLogoOutput/Sprite/000005.jpg,fake,rotate_30,Sprite,Sprite/000005,Sprite/000003,4
+kfr-0491,genLogoOutput/Sprite/scal_000001.jpg,fake,scale_0.8,Sprite,Sprite/000001,Sprite/000001,4
+kfr-0492,genLogoOutput/Sprite/scal_000002.jpg,fake,scale_0.8,Sprite,Sprite/000002,Sprite/000002,4
+kfr-0493,genLogoOutput/Sprite/scal_000003.jpg,fake,scale_0.8,Sprite,Sprite/000003,Sprite/000003,4
+kfr-0494,genLogoOutput/Sprite/scal_000004.jpg,fake,scale_0.8,Sprite,Sprite/000004,Sprite/000004,4
+kfr-0495,genLogoOutput/Sprite/scal_000005.jpg,fake,scale_0.8,Sprite,Sprite/000005,Sprite/000003,4
+kfr-0496,genLogoOutput/Starbucks/000001.jpg,fake,rotate_30,Starbucks,Starbucks/000001,Starbucks/000001,1
+kfr-0497,genLogoOutput/Starbucks/000002.jpg,fake,rotate_30,Starbucks,Starbucks/000002,Starbucks/000002,1
+kfr-0498,genLogoOutput/Starbucks/000003.jpg,fake,rotate_30,Starbucks,Starbucks/000003,Starbucks/000003,1
+kfr-0499,genLogoOutput/Starbucks/000004.jpg,fake,rotate_30,Starbucks,Starbucks/000004,Starbucks/000002,1
+kfr-0500,genLogoOutput/Starbucks/scal_000001.jpg,fake,scale_0.8,Starbucks,Starbucks/000001,Starbucks/000001,1
+kfr-0501,genLogoOutput/Starbucks/scal_000002.jpg,fake,scale_0.8,Starbucks,Starbucks/000002,Starbucks/000002,1
+kfr-0502,genLogoOutput/Starbucks/scal_000003.jpg,fake,scale_0.8,Starbucks,Starbucks/000003,Starbucks/000003,1
+kfr-0503,genLogoOutput/Starbucks/scal_000004.jpg,fake,scale_0.8,Starbucks,Starbucks/000004,Starbucks/000002,1
+kfr-0504,genLogoOutput/Tesla/000001.jpg,fake,rotate_30,Tesla,Tesla/000001,Tesla/000001,0
+kfr-0505,genLogoOutput/Tesla/000002.jpg,fake,rotate_30,Tesla,Tesla/000002,Tesla/000002,0
+kfr-0506,genLogoOutput/Tesla/000003.jpg,fake,rotate_30,Tesla,Tesla/000003,Tesla/000003,0
+kfr-0507,genLogoOutput/Tesla/000004.jpg,fake,rotate_30,Tesla,Tesla/000004,Tesla/000004,0
+kfr-0508,genLogoOutput/Tesla/000005.jpg,fake,rotate_30,Tesla,Tesla/000005,Tesla/000005,0
+kfr-0509,genLogoOutput/Tesla/scal_000001.jpg,fake,scale_0.8,Tesla,Tesla/000001,Tesla/000001,0
+kfr-0510,genLogoOutput/Tesla/scal_000002.jpg,fake,scale_0.8,Tesla,Tesla/000002,Tesla/000002,0
+kfr-0511,genLogoOutput/Tesla/scal_000003.jpg,fake,scale_0.8,Tesla,Tesla/000003,Tesla/000003,0
+kfr-0512,genLogoOutput/Tesla/scal_000004.jpg,fake,scale_0.8,Tesla,Tesla/000004,Tesla/000004,0
+kfr-0513,genLogoOutput/Tesla/scal_000005.jpg,fake,scale_0.8,Tesla,Tesla/000005,Tesla/000005,0
+kfr-0514,genLogoOutput/Tiktok/000001.jpg,fake,rotate_30,Tiktok,Tiktok/000001,Tiktok/000001,1
+kfr-0515,genLogoOutput/Tiktok/000002.jpg,fake,rotate_30,Tiktok,Tiktok/000002,Tiktok/000002,1
+kfr-0516,genLogoOutput/Tiktok/000004.jpg,fake,rotate_30,Tiktok,Tiktok/000004,Tiktok/000004,1
+kfr-0517,genLogoOutput/Tiktok/000005.jpg,fake,rotate_30,Tiktok,Tiktok/000005,Tiktok/000002,1
+kfr-0518,genLogoOutput/Tiktok/scal_000001.jpg,fake,scale_0.8,Tiktok,Tiktok/000001,Tiktok/000001,1
+kfr-0519,genLogoOutput/Tiktok/scal_000002.jpg,fake,scale_0.8,Tiktok,Tiktok/000002,Tiktok/000002,1
+kfr-0520,genLogoOutput/Tiktok/scal_000004.jpg,fake,scale_0.8,Tiktok,Tiktok/000004,Tiktok/000004,1
+kfr-0521,genLogoOutput/Tiktok/scal_000005.jpg,fake,scale_0.8,Tiktok,Tiktok/000005,Tiktok/000002,1
+kfr-0522,genLogoOutput/Twitter/000001.jpg,fake,rotate_30,Twitter,Twitter/000001,Twitter/000001,2
+kfr-0523,genLogoOutput/Twitter/000002.jpg,fake,rotate_30,Twitter,Twitter/000002,Twitter/000002,2
+kfr-0524,genLogoOutput/Twitter/000003.jpg,fake,rotate_30,Twitter,Twitter/000003,Twitter/000003,2
+kfr-0525,genLogoOutput/Twitter/000004.jpg,fake,rotate_30,Twitter,Twitter/000004,Twitter/000004,2
+kfr-0526,genLogoOutput/Twitter/000005.jpg,fake,rotate_30,Twitter,Twitter/000005,Twitter/000005,2
+kfr-0527,genLogoOutput/Twitter/scal_000001.jpg,fake,scale_0.8,Twitter,Twitter/000001,Twitter/000001,2
+kfr-0528,genLogoOutput/Twitter/scal_000002.jpg,fake,scale_0.8,Twitter,Twitter/000002,Twitter/000002,2
+kfr-0529,genLogoOutput/Twitter/scal_000003.jpg,fake,scale_0.8,Twitter,Twitter/000003,Twitter/000003,2
+kfr-0530,genLogoOutput/Twitter/scal_000004.jpg,fake,scale_0.8,Twitter,Twitter/000004,Twitter/000004,2
+kfr-0531,genLogoOutput/Twitter/scal_000005.jpg,fake,scale_0.8,Twitter,Twitter/000005,Twitter/000005,2
+kfr-0532,genLogoOutput/YouTube/000001.jpg,fake,rotate_30,YouTube,YouTube/000001,YouTube/000001,1
+kfr-0533,genLogoOutput/YouTube/000002.jpg,fake,rotate_30,YouTube,YouTube/000002,YouTube/000002,1
+kfr-0534,genLogoOutput/YouTube/000003.jpg,fake,rotate_30,YouTube,YouTube/000003,YouTube/000003,1
+kfr-0535,genLogoOutput/YouTube/000004.jpg,fake,rotate_30,YouTube,YouTube/000004,YouTube/000004,1
+kfr-0536,genLogoOutput/YouTube/000005.jpg,fake,rotate_30,YouTube,YouTube/000005,YouTube/000003,1
+kfr-0537,genLogoOutput/YouTube/scal_000001.jpg,fake,scale_0.8,YouTube,YouTube/000001,YouTube/000001,1
+kfr-0538,genLogoOutput/YouTube/scal_000002.jpg,fake,scale_0.8,YouTube,YouTube/000002,YouTube/000002,1
+kfr-0539,genLogoOutput/YouTube/scal_000003.jpg,fake,scale_0.8,YouTube,YouTube/000003,YouTube/000003,1
+kfr-0540,genLogoOutput/YouTube/scal_000004.jpg,fake,scale_0.8,YouTube,YouTube/000004,YouTube/000004,1
+kfr-0541,genLogoOutput/YouTube/scal_000005.jpg,fake,scale_0.8,YouTube,YouTube/000005,YouTube/000003,1
+kfr-0542,genLogoOutput/Zara/000001.jpg,fake,rotate_30,Zara,Zara/000001,Zara/000001,3
+kfr-0543,genLogoOutput/Zara/000002.jpg,fake,rotate_30,Zara,Zara/000002,Zara/000002,3
+kfr-0544,genLogoOutput/Zara/000003.jpg,fake,rotate_30,Zara,Zara/000003,Zara/000003,3
+kfr-0545,genLogoOutput/Zara/000005.jpg,fake,rotate_30,Zara,Zara/000005,Zara/000005,3
+kfr-0546,genLogoOutput/Zara/scal_000001.jpg,fake,scale_0.8,Zara,Zara/000001,Zara/000001,3
+kfr-0547,genLogoOutput/Zara/scal_000002.jpg,fake,scale_0.8,Zara,Zara/000002,Zara/000002,3
+kfr-0548,genLogoOutput/Zara/scal_000003.jpg,fake,scale_0.8,Zara,Zara/000003,Zara/000003,3
+kfr-0549,genLogoOutput/Zara/scal_000005.jpg,fake,scale_0.8,Zara,Zara/000005,Zara/000005,3
+kfr-0550,output/Adidas/000001.jpg,real,none,Adidas,Adidas/000001,Adidas/000001,3
+kfr-0551,output/Adidas/000002.jpg,real,none,Adidas,Adidas/000002,Adidas/000002,3
+kfr-0552,output/Adidas/000003.jpg,real,none,Adidas,Adidas/000003,Adidas/000003,3
+kfr-0553,output/Adidas/000004.jpg,real,none,Adidas,Adidas/000004,Adidas/000004,3
+kfr-0554,output/Adidas/000005.jpg,real,none,Adidas,Adidas/000005,Adidas/000005,3
+kfr-0555,output/Amazon/000001.jpg,real,none,Amazon,Amazon/000001,Amazon/000001,0
+kfr-0556,output/Amazon/000002.jpg,real,none,Amazon,Amazon/000002,Amazon/000001,0
+kfr-0557,output/Amazon/000003.jpg,real,none,Amazon,Amazon/000003,Amazon/000003,0
+kfr-0558,output/Amazon/000004.jpg,real,none,Amazon,Amazon/000004,Amazon/000001,0
+kfr-0559,output/Amazon/000005.jpg,real,none,Amazon,Amazon/000005,Amazon/000005,0
+kfr-0560,output/Android/000001.jpg,real,none,Android,Android/000001,Android/000001,2
+kfr-0561,output/Android/000002.jpg,real,none,Android,Android/000002,Android/000002,2
+kfr-0562,output/Android/000003.jpg,real,none,Android,Android/000003,Android/000003,2
+kfr-0563,output/Android/000004.jpg,real,none,Android,Android/000004,Android/000001,2
+kfr-0564,output/Android/000005.jpg,real,none,Android,Android/000005,Android/000005,2
+kfr-0565,output/Apple/000001.jpg,real,none,Apple,Apple/000001,Apple/000001,4
+kfr-0566,output/Apple/000002.jpg,real,none,Apple,Apple/000002,Apple/000001,4
+kfr-0567,output/Apple/000003.jpg,real,none,Apple,Apple/000003,Apple/000003,4
+kfr-0568,output/Apple/000004.jpg,real,none,Apple,Apple/000004,Apple/000001,4
+kfr-0569,output/Apple/000005.jpg,real,none,Apple,Apple/000005,Apple/000005,4
+kfr-0570,output/Ariel/000001.jpg,real,none,Ariel,Ariel/000001,Ariel/000001,3
+kfr-0571,output/Ariel/000002.jpg,real,none,Ariel,Ariel/000002,Ariel/000002,3
+kfr-0572,output/Ariel/000005.jpg,real,none,Ariel,Ariel/000005,Ariel/000002,3
+kfr-0573,output/Bic/000001.jpg,real,none,Bic,Bic/000001,Bic/000001,0
+kfr-0574,output/Bic/000002.jpg,real,none,Bic,Bic/000002,Bic/000002,0
+kfr-0575,output/Bic/000003.jpg,real,none,Bic,Bic/000003,Bic/000002,0
+kfr-0576,output/Bic/000004.jpg,real,none,Bic,Bic/000004,Bic/000004,0
+kfr-0577,output/Bic/000005.jpg,real,none,Bic,Bic/000005,Bic/000002,0
+kfr-0578,output/BMW/000001.jpg,real,none,BMW,BMW/000001,BMW/000001,1
+kfr-0579,output/BMW/000003.jpg,real,none,BMW,BMW/000003,BMW/000003,1
+kfr-0580,output/BMW/000004.jpg,real,none,BMW,BMW/000004,BMW/000004,1
+kfr-0581,output/BMW/000005.jpg,real,none,BMW,BMW/000005,BMW/000005,1
+kfr-0582,output/Burger King/000002.jpg,real,none,Burger King,Burger King/000002,Burger King/000002,4
+kfr-0583,output/Burger King/000003.jpg,real,none,Burger King,Burger King/000003,Burger King/000003,4
+kfr-0584,output/Burger King/000004.jpg,real,none,Burger King,Burger King/000004,Burger King/000004,4
+kfr-0585,output/Burger King/000005.jpg,real,none,Burger King,Burger King/000005,Burger King/000005,4
+kfr-0586,output/Cadbury/000001.jpg,real,none,Cadbury,Cadbury/000001,Cadbury/000001,2
+kfr-0587,output/Cadbury/000002.jpg,real,none,Cadbury,Cadbury/000002,Cadbury/000002,2
+kfr-0588,output/Cadbury/000003.jpg,real,none,Cadbury,Cadbury/000003,Cadbury/000003,2
+kfr-0589,output/Cadbury/000004.jpg,real,none,Cadbury,Cadbury/000004,Cadbury/000004,2
+kfr-0590,output/Chevrolet/000001.jpg,real,none,Chevrolet,Chevrolet/000001,Chevrolet/000001,4
+kfr-0591,output/Chevrolet/000002.jpg,real,none,Chevrolet,Chevrolet/000002,Chevrolet/000002,4
+kfr-0592,output/Chevrolet/000003.jpg,real,none,Chevrolet,Chevrolet/000003,Chevrolet/000003,4
+kfr-0593,output/Chevrolet/000004.jpg,real,none,Chevrolet,Chevrolet/000004,Chevrolet/000004,4
+kfr-0594,output/Chevrolet/000005.jpg,real,none,Chevrolet,Chevrolet/000005,Chevrolet/000005,4
+kfr-0595,output/Chrome/000001.jpg,real,none,Chrome,Chrome/000001,Chrome/000001,2
+kfr-0596,output/Chrome/000002.jpg,real,none,Chrome,Chrome/000002,Chrome/000002,2
+kfr-0597,output/Chrome/000003.jpg,real,none,Chrome,Chrome/000003,Chrome/000003,2
+kfr-0598,output/Chrome/000004.jpg,real,none,Chrome,Chrome/000004,Chrome/000004,2
+kfr-0599,output/Chrome/000005.jpg,real,none,Chrome,Chrome/000005,Chrome/000005,2
+kfr-0600,output/Coca Cola/000001.jpg,real,none,Coca Cola,Coca Cola/000001,Coca Cola/000001,2
+kfr-0601,output/Coca Cola/000003.jpg,real,none,Coca Cola,Coca Cola/000003,Coca Cola/000003,2
+kfr-0602,output/Coca Cola/000004.jpg,real,none,Coca Cola,Coca Cola/000004,Coca Cola/000003,2
+kfr-0603,output/Coca Cola/000005.jpg,real,none,Coca Cola,Coca Cola/000005,Coca Cola/000005,2
+kfr-0604,output/Cowbell/000001.jpg,real,none,Cowbell,Cowbell/000001,Cowbell/000001,2
+kfr-0605,output/Cowbell/000002.jpg,real,none,Cowbell,Cowbell/000002,Cowbell/000002,2
+kfr-0606,output/Cowbell/000003.jpg,real,none,Cowbell,Cowbell/000003,Cowbell/000003,2
+kfr-0607,output/Dominos/000001.jpg,real,none,Dominos,Dominos/000001,Dominos/000001,1
+kfr-0608,output/Dominos/000002.jpg,real,none,Dominos,Dominos/000002,Dominos/000002,1
+kfr-0609,output/Dominos/000003.jpg,real,none,Dominos,Dominos/000003,Dominos/000003,1
+kfr-0610,output/Dominos/000004.jpg,real,none,Dominos,Dominos/000004,Dominos/000004,1
+kfr-0611,output/Fila/000001.jpg,real,none,Fila,Fila/000001,Fila/000001,0
+kfr-0612,output/Fila/000002.jpg,real,none,Fila,Fila/000002,Fila/000002,0
+kfr-0613,output/Fila/000003.jpg,real,none,Fila,Fila/000003,Fila/000003,0
+kfr-0614,output/Fila/000004.jpg,real,none,Fila,Fila/000004,Fila/000004,0
+kfr-0615,output/Fila/000005.jpg,real,none,Fila,Fila/000005,Fila/000005,0
+kfr-0616,output/Gillette/000001.jpg,real,none,Gillette,Gillette/000001,Gillette/000001,0
+kfr-0617,output/Gillette/000002.jpg,real,none,Gillette,Gillette/000002,Gillette/000002,0
+kfr-0618,output/Gillette/000003.jpg,real,none,Gillette,Gillette/000003,Gillette/000003,0
+kfr-0619,output/Gillette/000004.jpg,real,none,Gillette,Gillette/000004,Gillette/000004,0
+kfr-0620,output/Gillette/000005.jpg,real,none,Gillette,Gillette/000005,Gillette/000005,0
+kfr-0621,output/Google/000001.jpg,real,none,Google,Google/000001,Google/000001,3
+kfr-0622,output/Google/000002.jpg,real,none,Google,Google/000002,Google/000002,3
+kfr-0623,output/Google/000003.jpg,real,none,Google,Google/000003,Google/000003,3
+kfr-0624,output/Google/000004.jpg,real,none,Google,Google/000004,Google/000004,3
+kfr-0625,output/Google/000005.jpg,real,none,Google,Google/000005,Google/000005,3
+kfr-0626,output/Goya oil/000001.jpg,real,none,Goya oil,Goya oil/000001,Goya oil/000001,0
+kfr-0627,output/Goya oil/000002.jpg,real,none,Goya oil,Goya oil/000002,Goya oil/000002,0
+kfr-0628,output/Goya oil/000003.jpg,real,none,Goya oil,Goya oil/000003,Goya oil/000003,0
+kfr-0629,output/Guinness/000001.jpg,real,none,Guinness,Guinness/000001,Guinness/000001,2
+kfr-0630,output/Guinness/000002.jpg,real,none,Guinness,Guinness/000002,Guinness/000002,2
+kfr-0631,output/Guinness/000003.jpg,real,none,Guinness,Guinness/000003,Guinness/000003,2
+kfr-0632,output/Guinness/000004.jpg,real,none,Guinness,Guinness/000004,Guinness/000004,2
+kfr-0633,output/Guinness/000005.jpg,real,none,Guinness,Guinness/000005,Guinness/000005,2
+kfr-0634,output/Heinz/000001.jpg,real,none,Heinz,Heinz/000001,Heinz/000001,1
+kfr-0635,output/Heinz/000002.jpg,real,none,Heinz,Heinz/000002,Heinz/000002,1
+kfr-0636,output/Heinz/000003.jpg,real,none,Heinz,Heinz/000003,Heinz/000001,1
+kfr-0637,output/Heinz/000004.jpg,real,none,Heinz,Heinz/000004,Heinz/000001,1
+kfr-0638,output/Heinz/000005.jpg,real,none,Heinz,Heinz/000005,Heinz/000001,1
+kfr-0639,output/Honda/000001.jpg,real,none,Honda,Honda/000001,Honda/000001,2
+kfr-0640,output/Honda/000002.jpg,real,none,Honda,Honda/000002,Honda/000002,2
+kfr-0641,output/Honda/000003.jpg,real,none,Honda,Honda/000003,Honda/000003,2
+kfr-0642,output/Honda/000004.jpg,real,none,Honda,Honda/000004,Honda/000004,2
+kfr-0643,output/Hp/000001.jpg,real,none,Hp,Hp/000001,Hp/000001,0
+kfr-0644,output/Hp/000002.jpg,real,none,Hp,Hp/000002,Hp/000002,0
+kfr-0645,output/Hp/000003.jpg,real,none,Hp,Hp/000003,Hp/000003,0
+kfr-0646,output/Hp/000004.jpg,real,none,Hp,Hp/000004,Hp/000004,0
+kfr-0647,output/Hp/000005.jpg,real,none,Hp,Hp/000005,Hp/000003,0
+kfr-0648,output/Huawei/000001.jpg,real,none,Huawei,Huawei/000001,Huawei/000001,0
+kfr-0649,output/Huawei/000002.jpg,real,none,Huawei,Huawei/000002,Huawei/000002,0
+kfr-0650,output/Huawei/000003.jpg,real,none,Huawei,Huawei/000003,Huawei/000002,0
+kfr-0651,output/Huawei/000004.jpg,real,none,Huawei,Huawei/000004,Huawei/000004,0
+kfr-0652,output/Huawei/000005.jpg,real,none,Huawei,Huawei/000005,Huawei/000001,0
+kfr-0653,output/Instagram/000001.jpg,real,none,Instagram,Instagram/000001,Instagram/000001,2
+kfr-0654,output/Instagram/000002.jpg,real,none,Instagram,Instagram/000002,Instagram/000002,2
+kfr-0655,output/Instagram/000003.jpg,real,none,Instagram,Instagram/000003,Instagram/000002,2
+kfr-0656,output/Instagram/000004.jpg,real,none,Instagram,Instagram/000004,Instagram/000002,2
+kfr-0657,output/Instagram/000005.jpg,real,none,Instagram,Instagram/000005,Instagram/000005,2
+kfr-0658,output/Kfc/000001.jpg,real,none,Kfc,Kfc/000001,Kfc/000001,3
+kfr-0659,output/Kfc/000002.jpg,real,none,Kfc,Kfc/000002,Kfc/000002,3
+kfr-0660,output/Kfc/000003.jpg,real,none,Kfc,Kfc/000003,Kfc/000003,3
+kfr-0661,output/Kfc/000004.jpg,real,none,Kfc,Kfc/000004,Kfc/000004,3
+kfr-0662,output/Kfc/000005.jpg,real,none,Kfc,Kfc/000005,Kfc/000005,3
+kfr-0663,output/Krisspy Kreme/000001.jpg,real,none,Krisspy Kreme,Krisspy Kreme/000001,Krisspy Kreme/000001,3
+kfr-0664,output/Krisspy Kreme/000002.jpg,real,none,Krisspy Kreme,Krisspy Kreme/000002,Krisspy Kreme/000002,3
+kfr-0665,output/Krisspy Kreme/000003.jpg,real,none,Krisspy Kreme,Krisspy Kreme/000003,Krisspy Kreme/000003,3
+kfr-0666,output/Krisspy Kreme/000004.jpg,real,none,Krisspy Kreme,Krisspy Kreme/000004,Krisspy Kreme/000004,3
+kfr-0667,output/Krisspy Kreme/000005.jpg,real,none,Krisspy Kreme,Krisspy Kreme/000005,Krisspy Kreme/000005,3
+kfr-0668,output/Lays/000001.jpg,real,none,Lays,Lays/000001,Lays/000001,4
+kfr-0669,output/Lays/000002.jpg,real,none,Lays,Lays/000002,Lays/000002,4
+kfr-0670,output/Lays/000003.jpg,real,none,Lays,Lays/000003,Lays/000002,4
+kfr-0671,output/Lays/000004.jpg,real,none,Lays,Lays/000004,Lays/000001,4
+kfr-0672,output/Lays/000005.jpg,real,none,Lays,Lays/000005,Lays/000002,4
+kfr-0673,output/Levis/000001.jpg,real,none,Levis,Levis/000001,Levis/000001,1
+kfr-0674,output/Levis/000002.jpg,real,none,Levis,Levis/000002,Levis/000002,1
+kfr-0675,output/Levis/000003.jpg,real,none,Levis,Levis/000003,Levis/000003,1
+kfr-0676,output/Levis/000004.jpg,real,none,Levis,Levis/000004,Levis/000003,1
+kfr-0677,output/Lg/000001.jpg,real,none,Lg,Lg/000001,Lg/000001,0
+kfr-0678,output/Lg/000003.jpg,real,none,Lg,Lg/000003,Lg/000003,0
+kfr-0679,output/Lg/000004.jpg,real,none,Lg,Lg/000004,Lg/000004,0
+kfr-0680,output/Lg/000005.jpg,real,none,Lg,Lg/000005,Lg/000005,0
+kfr-0681,output/Lipton/000001.jpg,real,none,Lipton,Lipton/000001,Lipton/000001,4
+kfr-0682,output/Lipton/000002.jpg,real,none,Lipton,Lipton/000002,Lipton/000002,4
+kfr-0683,output/Lipton/000003.jpg,real,none,Lipton,Lipton/000003,Lipton/000003,4
+kfr-0684,output/Lipton/000005.jpg,real,none,Lipton,Lipton/000005,Lipton/000005,4
+kfr-0685,output/Mars/000001.jpg,real,none,Mars,Mars/000001,Mars/000001,1
+kfr-0686,output/Mars/000002.jpg,real,none,Mars,Mars/000002,Mars/000002,1
+kfr-0687,output/Mars/000004.jpg,real,none,Mars,Mars/000004,Mars/000004,1
+kfr-0688,output/Marvel/000001.jpg,real,none,Marvel,Marvel/000001,Marvel/000001,1
+kfr-0689,output/Marvel/000002.jpg,real,none,Marvel,Marvel/000002,Marvel/000001,1
+kfr-0690,output/Marvel/000003.jpg,real,none,Marvel,Marvel/000003,Marvel/000003,1
+kfr-0691,output/Marvel/000004.jpg,real,none,Marvel,Marvel/000004,Marvel/000004,1
+kfr-0692,output/Marvel/000005.jpg,real,none,Marvel,Marvel/000005,Marvel/000005,1
+kfr-0693,output/McDonald/000001.jpg,real,none,McDonald,McDonald/000001,McDonald/000001,1
+kfr-0694,output/McDonald/000002.jpg,real,none,McDonald,McDonald/000002,McDonald/000002,1
+kfr-0695,output/McDonald/000003.jpg,real,none,McDonald,McDonald/000003,McDonald/000003,1
+kfr-0696,output/McDonald/000004.jpg,real,none,McDonald,McDonald/000004,McDonald/000004,1
+kfr-0697,output/McDonald/000005.jpg,real,none,McDonald,McDonald/000005,McDonald/000003,1
+kfr-0698,output/Mercedes Benz/000001.jpg,real,none,Mercedes Benz,Mercedes Benz/000001,Mercedes Benz/000001,4
+kfr-0699,output/Mercedes Benz/000002.jpg,real,none,Mercedes Benz,Mercedes Benz/000002,Mercedes Benz/000002,4
+kfr-0700,output/Mercedes Benz/000003.jpg,real,none,Mercedes Benz,Mercedes Benz/000003,Mercedes Benz/000003,4
+kfr-0701,output/Mercedes Benz/000005.jpg,real,none,Mercedes Benz,Mercedes Benz/000005,Mercedes Benz/000005,4
+kfr-0702,output/Microsoft/000001.jpg,real,none,Microsoft,Microsoft/000001,Microsoft/000001,0
+kfr-0703,output/Microsoft/000002.jpg,real,none,Microsoft,Microsoft/000002,Microsoft/000002,0
+kfr-0704,output/Microsoft/000003.jpg,real,none,Microsoft,Microsoft/000003,Microsoft/000003,0
+kfr-0705,output/Microsoft/000004.jpg,real,none,Microsoft,Microsoft/000004,Microsoft/000004,0
+kfr-0706,output/MnM/000001.jpg,real,none,MnM,MnM/000001,MnM/000001,2
+kfr-0707,output/MnM/000002.jpg,real,none,MnM,MnM/000002,MnM/000002,2
+kfr-0708,output/MnM/000003.jpg,real,none,MnM,MnM/000003,MnM/000003,2
+kfr-0709,output/MnM/000004.jpg,real,none,MnM,MnM/000004,MnM/000004,2
+kfr-0710,output/Mtn/000001.jpg,real,none,Mtn,Mtn/000001,Mtn/000001,3
+kfr-0711,output/Mtn/000002.jpg,real,none,Mtn,Mtn/000002,Mtn/000001,3
+kfr-0712,output/Mtn/000004.jpg,real,none,Mtn,Mtn/000004,Mtn/000004,3
+kfr-0713,output/Mtn/000005.jpg,real,none,Mtn,Mtn/000005,Mtn/000005,3
+kfr-0714,output/Mtn dew/000001.jpg,real,none,Mtn dew,Mtn dew/000001,Mtn dew/000001,1
+kfr-0715,output/Mtn dew/000002.jpg,real,none,Mtn dew,Mtn dew/000002,Mtn dew/000002,1
+kfr-0716,output/Mtn dew/000003.jpg,real,none,Mtn dew,Mtn dew/000003,Mtn dew/000003,1
+kfr-0717,output/Mtn dew/000004.jpg,real,none,Mtn dew,Mtn dew/000004,Mtn dew/000003,1
+kfr-0718,output/Mtn dew/000005.jpg,real,none,Mtn dew,Mtn dew/000005,Mtn dew/000002,1
+kfr-0719,output/NASA/000002.jpg,real,none,NASA,NASA/000002,NASA/000002,1
+kfr-0720,output/NASA/000004.jpg,real,none,NASA,NASA/000004,NASA/000004,1
+kfr-0721,output/NASA/000005.jpg,real,none,NASA,NASA/000005,NASA/000005,1
+kfr-0722,output/Nescafe/000001.jpg,real,none,Nescafe,Nescafe/000001,Nescafe/000001,3
+kfr-0723,output/Nescafe/000002.jpg,real,none,Nescafe,Nescafe/000002,Nescafe/000002,3
+kfr-0724,output/Nescafe/000003.jpg,real,none,Nescafe,Nescafe/000003,Nescafe/000001,3
+kfr-0725,output/Nescafe/000004.jpg,real,none,Nescafe,Nescafe/000004,Nescafe/000004,3
+kfr-0726,output/Nescafe/000005.jpg,real,none,Nescafe,Nescafe/000005,Nescafe/000005,3
+kfr-0727,output/Nestle/000001.jpg,real,none,Nestle,Nestle/000001,Nestle/000001,4
+kfr-0728,output/Nestle/000002.jpg,real,none,Nestle,Nestle/000002,Nestle/000002,4
+kfr-0729,output/Nestle/000003.jpg,real,none,Nestle,Nestle/000003,Nestle/000003,4
+kfr-0730,output/Nestle/000005.jpg,real,none,Nestle,Nestle/000005,Nestle/000001,4
+kfr-0731,output/Nestle milo/000001.jpg,real,none,Nestle milo,Nestle milo/000001,Nestle milo/000001,4
+kfr-0732,output/Nestle milo/000002.jpg,real,none,Nestle milo,Nestle milo/000002,Nestle milo/000002,4
+kfr-0733,output/Nestle milo/000003.jpg,real,none,Nestle milo,Nestle milo/000003,Nestle milo/000003,4
+kfr-0734,output/Nestle milo/000004.jpg,real,none,Nestle milo,Nestle milo/000004,Nestle milo/000004,4
+kfr-0735,output/Nestle milo/000005.jpg,real,none,Nestle milo,Nestle milo/000005,Nestle milo/000003,4
+kfr-0736,output/Netflix/000001.jpg,real,none,Netflix,Netflix/000001,Netflix/000001,0
+kfr-0737,output/Netflix/000003.jpg,real,none,Netflix,Netflix/000003,Netflix/000003,0
+kfr-0738,output/Netflix/000004.jpg,real,none,Netflix,Netflix/000004,Netflix/000004,0
+kfr-0739,output/Netflix/000005.jpg,real,none,Netflix,Netflix/000005,Netflix/000005,0
+kfr-0740,output/Nike/000001.jpg,real,none,Nike,Nike/000001,Nike/000001,4
+kfr-0741,output/Nike/000002.jpg,real,none,Nike,Nike/000002,Nike/000002,4
+kfr-0742,output/Nike/000003.jpg,real,none,Nike,Nike/000003,Nike/000001,4
+kfr-0743,output/Nike/000005.jpg,real,none,Nike,Nike/000005,Nike/000001,4
+kfr-0744,output/Nutella/000001.jpg,real,none,Nutella,Nutella/000001,Nutella/000001,3
+kfr-0745,output/Nutella/000002.jpg,real,none,Nutella,Nutella/000002,Nutella/000001,3
+kfr-0746,output/Nutella/000003.jpg,real,none,Nutella,Nutella/000003,Nutella/000003,3
+kfr-0747,output/Nutella/000004.jpg,real,none,Nutella,Nutella/000004,Nutella/000001,3
+kfr-0748,output/Oral b/000001.jpg,real,none,Oral b,Oral b/000001,Oral b/000001,1
+kfr-0749,output/Oral b/000002.jpg,real,none,Oral b,Oral b/000002,Oral b/000002,1
+kfr-0750,output/Oral b/000003.jpg,real,none,Oral b,Oral b/000003,Oral b/000002,1
+kfr-0751,output/Oral b/000004.jpg,real,none,Oral b,Oral b/000004,Oral b/000004,1
+kfr-0752,output/Oral b/000005.jpg,real,none,Oral b,Oral b/000005,Oral b/000001,1
+kfr-0753,output/Oreo/000001.jpg,real,none,Oreo,Oreo/000001,Oreo/000001,4
+kfr-0754,output/Oreo/000002.jpg,real,none,Oreo,Oreo/000002,Oreo/000002,4
+kfr-0755,output/Oreo/000003.jpg,real,none,Oreo,Oreo/000003,Oreo/000003,4
+kfr-0756,output/Pay pal/000001.jpg,real,none,Pay pal,Pay pal/000001,Pay pal/000001,4
+kfr-0757,output/Pay pal/000002.jpg,real,none,Pay pal,Pay pal/000002,Pay pal/000002,4
+kfr-0758,output/Pay pal/000003.jpg,real,none,Pay pal,Pay pal/000003,Pay pal/000003,4
+kfr-0759,output/Pay pal/000004.jpg,real,none,Pay pal,Pay pal/000004,Pay pal/000004,4
+kfr-0760,output/Peak milk/000001.jpg,real,none,Peak milk,Peak milk/000001,Peak milk/000001,2
+kfr-0761,output/Peak milk/000002.jpg,real,none,Peak milk,Peak milk/000002,Peak milk/000002,2
+kfr-0762,output/Peak milk/000003.jpg,real,none,Peak milk,Peak milk/000003,Peak milk/000003,2
+kfr-0763,output/Peak milk/000004.jpg,real,none,Peak milk,Peak milk/000004,Peak milk/000004,2
+kfr-0764,output/Peak milk/000005.jpg,real,none,Peak milk,Peak milk/000005,Peak milk/000005,2
+kfr-0765,output/Pepsi/000001.jpg,real,none,Pepsi,Pepsi/000001,Pepsi/000001,0
+kfr-0766,output/Pepsi/000002.jpg,real,none,Pepsi,Pepsi/000002,Pepsi/000002,0
+kfr-0767,output/Pepsi/000004.jpg,real,none,Pepsi,Pepsi/000004,Pepsi/000004,0
+kfr-0768,output/Pepsi/000005.jpg,real,none,Pepsi,Pepsi/000005,Pepsi/000005,0
+kfr-0769,output/PlayStation/000001.jpg,real,none,PlayStation,PlayStation/000001,PlayStation/000001,3
+kfr-0770,output/PlayStation/000002.jpg,real,none,PlayStation,PlayStation/000002,PlayStation/000002,3
+kfr-0771,output/PlayStation/000003.jpg,real,none,PlayStation,PlayStation/000003,PlayStation/000003,3
+kfr-0772,output/PlayStation/000004.jpg,real,none,PlayStation,PlayStation/000004,PlayStation/000004,3
+kfr-0773,output/PlayStation/000005.jpg,real,none,PlayStation,PlayStation/000005,PlayStation/000001,3
+kfr-0774,output/Pringles/000001.jpg,real,none,Pringles,Pringles/000001,Pringles/000001,0
+kfr-0775,output/Pringles/000003.jpg,real,none,Pringles,Pringles/000003,Pringles/000003,0
+kfr-0776,output/Pringles/000004.jpg,real,none,Pringles,Pringles/000004,Pringles/000004,0
+kfr-0777,output/Pringles/000005.jpg,real,none,Pringles,Pringles/000005,Pringles/000005,0
+kfr-0778,output/Puma/000001.jpg,real,none,Puma,Puma/000001,Puma/000001,2
+kfr-0779,output/Puma/000002.jpg,real,none,Puma,Puma/000002,Puma/000002,2
+kfr-0780,output/Puma/000005.jpg,real,none,Puma,Puma/000005,Puma/000005,2
+kfr-0781,output/Reebok/000002.jpg,real,none,Reebok,Reebok/000002,Reebok/000002,3
+kfr-0782,output/Reebok/000003.jpg,real,none,Reebok,Reebok/000003,Reebok/000003,3
+kfr-0783,output/Reebok/000004.jpg,real,none,Reebok,Reebok/000004,Reebok/000004,3
+kfr-0784,output/Reebok/000005.jpg,real,none,Reebok,Reebok/000005,Reebok/000005,3
+kfr-0785,output/Rolex/000001.jpg,real,none,Rolex,Rolex/000001,Rolex/000001,2
+kfr-0786,output/Rolex/000002.jpg,real,none,Rolex,Rolex/000002,Rolex/000002,2
+kfr-0787,output/Rolex/000003.jpg,real,none,Rolex,Rolex/000003,Rolex/000003,2
+kfr-0788,output/Rolex/000004.jpg,real,none,Rolex,Rolex/000004,Rolex/000004,2
+kfr-0789,output/Samsung/000001.jpg,real,none,Samsung,Samsung/000001,Samsung/000001,3
+kfr-0790,output/Samsung/000002.jpg,real,none,Samsung,Samsung/000002,Samsung/000002,3
+kfr-0791,output/Samsung/000004.jpg,real,none,Samsung,Samsung/000004,Samsung/000004,3
+kfr-0792,output/Samsung/000005.jpg,real,none,Samsung,Samsung/000005,Samsung/000005,3
+kfr-0793,output/Sprite/000001.jpg,real,none,Sprite,Sprite/000001,Sprite/000001,4
+kfr-0794,output/Sprite/000002.jpg,real,none,Sprite,Sprite/000002,Sprite/000002,4
+kfr-0795,output/Sprite/000003.jpg,real,none,Sprite,Sprite/000003,Sprite/000003,4
+kfr-0796,output/Sprite/000004.jpg,real,none,Sprite,Sprite/000004,Sprite/000004,4
+kfr-0797,output/Sprite/000005.jpg,real,none,Sprite,Sprite/000005,Sprite/000003,4
+kfr-0798,output/Starbucks/000001.jpg,real,none,Starbucks,Starbucks/000001,Starbucks/000001,1
+kfr-0799,output/Starbucks/000002.jpg,real,none,Starbucks,Starbucks/000002,Starbucks/000002,1
+kfr-0800,output/Starbucks/000003.jpg,real,none,Starbucks,Starbucks/000003,Starbucks/000003,1
+kfr-0801,output/Starbucks/000004.jpg,real,none,Starbucks,Starbucks/000004,Starbucks/000002,1
+kfr-0802,output/Tesla/000001.jpg,real,none,Tesla,Tesla/000001,Tesla/000001,0
+kfr-0803,output/Tesla/000002.jpg,real,none,Tesla,Tesla/000002,Tesla/000002,0
+kfr-0804,output/Tesla/000003.jpg,real,none,Tesla,Tesla/000003,Tesla/000003,0
+kfr-0805,output/Tesla/000004.jpg,real,none,Tesla,Tesla/000004,Tesla/000004,0
+kfr-0806,output/Tesla/000005.jpg,real,none,Tesla,Tesla/000005,Tesla/000005,0
+kfr-0807,output/Tiktok/000001.jpg,real,none,Tiktok,Tiktok/000001,Tiktok/000001,1
+kfr-0808,output/Tiktok/000002.jpg,real,none,Tiktok,Tiktok/000002,Tiktok/000002,1
+kfr-0809,output/Tiktok/000004.jpg,real,none,Tiktok,Tiktok/000004,Tiktok/000004,1
+kfr-0810,output/Tiktok/000005.jpg,real,none,Tiktok,Tiktok/000005,Tiktok/000002,1
+kfr-0811,output/Twitter/000001.jpg,real,none,Twitter,Twitter/000001,Twitter/000001,2
+kfr-0812,output/Twitter/000002.jpg,real,none,Twitter,Twitter/000002,Twitter/000002,2
+kfr-0813,output/Twitter/000003.jpg,real,none,Twitter,Twitter/000003,Twitter/000003,2
+kfr-0814,output/Twitter/000004.jpg,real,none,Twitter,Twitter/000004,Twitter/000004,2
+kfr-0815,output/Twitter/000005.jpg,real,none,Twitter,Twitter/000005,Twitter/000005,2
+kfr-0816,output/YouTube/000001.jpg,real,none,YouTube,YouTube/000001,YouTube/000001,1
+kfr-0817,output/YouTube/000002.jpg,real,none,YouTube,YouTube/000002,YouTube/000002,1
+kfr-0818,output/YouTube/000003.jpg,real,none,YouTube,YouTube/000003,YouTube/000003,1
+kfr-0819,output/YouTube/000004.jpg,real,none,YouTube,YouTube/000004,YouTube/000004,1
+kfr-0820,output/YouTube/000005.jpg,real,none,YouTube,YouTube/000005,YouTube/000003,1
+kfr-0821,output/Zara/000001.jpg,real,none,Zara,Zara/000001,Zara/000001,3
+kfr-0822,output/Zara/000002.jpg,real,none,Zara,Zara/000002,Zara/000002,3
+kfr-0823,output/Zara/000003.jpg,real,none,Zara,Zara/000003,Zara/000003,3
+kfr-0824,output/Zara/000005.jpg,real,none,Zara,Zara/000005,Zara/000005,3

@@ -1,0 +1,19 @@
+[project]
+name = "logoguard-ai"
+version = "1.0.0"
+description = "Fake or Real Logo Detection using Machine Learning - research prototype"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 200
+target-version = "py311"
+extend-exclude = ["frontend", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B008", "B023"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

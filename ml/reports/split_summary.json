@@ -1,0 +1,141 @@
+{
+  "seed": 42,
+  "fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "unit_of_assignment": "group_id (derivation group merged with near-duplicate genuine sources)",
+  "main": {
+    "test": {
+      "images": 123,
+      "real": 41,
+      "fake": 82,
+      "by_fake_type": {
+        "none": 41,
+        "rotate_30": 41,
+        "scale_0.8": 41
+      },
+      "groups": 33,
+      "brands": 26
+    },
+    "train": {
+      "images": 579,
+      "real": 193,
+      "fake": 386,
+      "by_fake_type": {
+        "none": 193,
+        "rotate_30": 193,
+        "scale_0.8": 193
+      },
+      "groups": 164,
+      "brands": 59
+    },
+    "val": {
+      "images": 123,
+      "real": 41,
+      "fake": 82,
+      "by_fake_type": {
+        "none": 41,
+        "rotate_30": 41,
+        "scale_0.8": 41
+      },
+      "groups": 38,
+      "brands": 29
+    }
+  },
+  "main_leakage_checks": {
+    "groups_spanning_partitions": 0,
+    "derivation_sources_spanning_partitions": 0,
+    "exact_hashes_spanning_partitions": 0,
+    "genuine_near_duplicate_pairs_across_partitions": 0,
+    "passed": true
+  },
+  "test_brands_also_in_train": 24,
+  "brand_folds": {
+    "0": {
+      "images": 174,
+      "real": 58,
+      "fake": 116,
+      "by_fake_type": {
+        "none": 58,
+        "rotate_30": 58,
+        "scale_0.8": 58
+      },
+      "groups": 51,
+      "brands": 13
+    },
+    "1": {
+      "images": 168,
+      "real": 56,
+      "fake": 112,
+      "by_fake_type": {
+        "none": 56,
+        "rotate_30": 56,
+        "scale_0.8": 56
+      },
+      "groups": 43,
+      "brands": 13
+    },
+    "2": {
+      "images": 168,
+      "real": 56,
+      "fake": 112,
+      "by_fake_type": {
+        "none": 56,
+        "rotate_30": 56,
+        "scale_0.8": 56
+      },
+      "groups": 52,
+      "brands": 13
+    },
+    "3": {
+      "images": 159,
+      "real": 53,
+      "fake": 106,
+      "by_fake_type": {
+        "none": 53,
+        "rotate_30": 53,
+        "scale_0.8": 53
+      },
+      "groups": 47,
+      "brands": 12
+    },
+    "4": {
+      "images": 156,
+      "real": 52,
+      "fake": 104,
+      "by_fake_type": {
+        "none": 52,
+        "rotate_30": 52,
+        "scale_0.8": 52
+      },
+      "groups": 42,
+      "brands": 12
+    }
+  },
+  "brand_fold_leakage_checks": {
+    "groups_spanning_partitions": 0,
+    "derivation_sources_spanning_partitions": 0,
+    "exact_hashes_spanning_partitions": 0,
+    "genuine_near_duplicate_pairs_across_partitions": 0,
+    "passed": true
+  },
+  "group_size_by_split": {
+    "test": {
+      "3": 28,
+      "6": 2,
+      "9": 3
+    },
+    "train": {
+      "3": 141,
+      "6": 18,
+      "9": 4,
+      "12": 1
+    },
+    "val": {
+      "3": 35,
+      "6": 3
+    }
+  }
+}

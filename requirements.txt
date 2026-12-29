@@ -1,0 +1,19 @@
+# Python 3.11+. Pinned versions verified together on Windows 11 / CPU (2026-12).
+# Install CPU PyTorch FIRST (Linux PyPI wheels default to CUDA and are ~2 GB):
+#   pip install torch==2.16.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.6
+pandas==3.1.2
+# OpenCV 4.x: OpenCV 5 moved cv2.HOGDescriptor out of the main module.
+opencv-python-headless==4.14.0.94
+scikit-learn==1.9.1
+scipy==1.17.1
+pillow==13.0.0
+matplotlib==3.11.2
+joblib==1.6.0
+torch==2.16.0
+torchvision==0.29.2
+fastapi==0.170.1
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+pydantic==2.14.4
+httpx==0.29.0

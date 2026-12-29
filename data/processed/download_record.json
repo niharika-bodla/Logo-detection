@@ -1,0 +1,8 @@
+{
+  "dataset": "prosperchuks/fakereal-logo-detection-dataset",
+  "source": "https://www.kaggle.com/api/v1/datasets/download/prosperchuks/fakereal-logo-detection-dataset",
+  "archive_sha256": "b0ac95e57ebf8fc8e8b528acc373fddc0609c96bc39f335d7736853229bd35d5",
+  "archive_members": 827,
+  "retrieved_utc": "2026-12-29T05:39:09+00:00",
+  "license_per_listing": "CC0: Public Domain (Kaggle listing; logos remain trademarks of their owners)"
+}

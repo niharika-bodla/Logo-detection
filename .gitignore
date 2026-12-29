@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets — never commit credentials
+.env
+kaggle.json
+access_token
+
+# Datasets: download/import locally, never redistribute (see data/SOURCES.md)
+data/external/
+data/raw/
+data/references/*
+!data/references/README.md
+
+# Generated model artifacts (rebuild with scripts/run_all.py)
+ml/models/
+# Generated sample thumbnails contain trademark logos — keep local
+ml/reports/figures/samples*.png
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+*.log
+*.tsbuildinfo
