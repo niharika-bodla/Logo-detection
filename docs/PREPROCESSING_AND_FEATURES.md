@@ -83,7 +83,8 @@ Hu (1962) derived seven combinations invariant to translation, scale and rotatio
   layer. Stage 1 trains only the classifier with the backbone frozen; stage 2 fine-tunes
   the last three feature blocks at a lower learning rate.
 * **Calibration.** Temperature scaling (Guo et al., 2017): \(p = \mathrm{softmax}(z/T)\) with
-  \(T\) chosen on validation logits by minimising cross-entropy.
+  \(T\) chosen on validation logits by minimising cross-entropy (bounded search over
+  \(\log T\) with \(T \in [0.05, 20]\); an optimum on the boundary is flagged in the report).
 * **Grad-CAM** (Selvaraju et al., 2017): with feature maps \(A^k\) of the last convolutional
   block and class score \(y^c\), weights \(\alpha_k^c = \frac{1}{Z}\sum_{i,j}\partial y^c/\partial A^k_{ij}\)
   and map \(L^c = \mathrm{ReLU}(\sum_k \alpha_k^c A^k)\), upsampled to the input size.

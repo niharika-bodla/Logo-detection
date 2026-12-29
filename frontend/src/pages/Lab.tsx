@@ -73,8 +73,8 @@ export default function Lab() {
             </ul>
           </Card>
           <div className="grid gap-6 lg:grid-cols-3">
-            <Card title="Hue histogram" subtitle="12 bins, as used by the model (bar colour = bin hue)">
-              <ColumnBars data={data.color_histograms.hue.map((v, i) => ({ name: `${i * 15}°`, value: v, color: hueColor(i, 12) }))} label="share of pixels" />
+            <Card title="Hue histogram" subtitle="12 bins of 30°, as used by the model (bar colour = bin hue). White, grey and black pixels have hue 0, so they land in the first bin.">
+              <ColumnBars data={data.color_histograms.hue.map((v, i) => ({ name: `${i * 30}°`, value: v, color: hueColor(i, 12) }))} label="share of pixels" />
             </Card>
             <Card title="Saturation & value" subtitle="8 bins each">
               <ColumnBars data={data.color_histograms.saturation.map((v, i) => ({ name: `S${i}`, value: v }))} label="saturation share" height={120} />

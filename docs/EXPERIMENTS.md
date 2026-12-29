@@ -57,7 +57,7 @@ thresholds are fitted on training (or validation, for thresholds) data only.
 | Batch | 32, shuffled with a seeded generator | same |
 | Early stopping | validation loss, patience 6, best checkpoint restored | same, per stage |
 | Augmentation | brightness/contrast jitter ±15 % (train only) | same |
-| Calibration | temperature scaling on validation logits (grid 0.5–5.0) | same |
+| Calibration | temperature scaling: T minimising validation NLL (bounded search on log T in [0.05, 20]) | same |
 
 Frozen layers stay in eval mode so their BatchNorm statistics are not overwritten.
 Training runs on CPU (`torch.use_deterministic_algorithms(True, warn_only=True)`).

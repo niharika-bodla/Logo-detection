@@ -164,45 +164,26 @@ def logits_of(model, loader) -> tuple[torch.Tensor, torch.Tensor]:
     return torch.cat(out), torch.cat(ys)
 
 
-def fit_temperature(logits: torch.Tensor, y: torch.Tensor) -> float:
-    grid = np.round(np.arange(0.5, 5.001, 0.05), 2)
-    return float(min(grid, key=lambda t: F.cross_entropy(logits / t, y).item()))
+def fit_temperature(logits: torch.Tensor, y: torch.Tensor) -> tuple[float, bool]:
+    """T minimising validation NLL; bounded search on log T in [0.05, 20] (NLL is convex
+    in 1/T). Returns (T, hit_bound) so a degenerate optimum is visible in the report."""
+    from scipy.optimize import minimize_scalar
+
+    lo, hi = np.log(0.05), np.log(20.0)
+    res = minimize_scalar(lambda lt: F.cross_entropy(logits / float(np.exp(lt)), y).item(), bounds=(lo, hi), method="bounded")
+    return round(float(np.exp(res.x)), 4), bool(min(res.x - lo, hi - res.x) < 1e-3)
 
 
-def train_model(model_id: str, frames: dict, args) -> dict | None:
-    seed_everything()
-    size = INPUT_SIZE[model_id]
-    if model_id == "mobilenet_v3_small_transfer":
-        try:
-            model = build("mobilenet_v3_small", pretrained=True)
-        except Exception as exc:  # offline / blocked download: never fake a transfer model
-            print(f"pretrained weights unavailable ({exc}); {model_id} NOT TRAINED", flush=True)
-            return {"model_id": model_id, "status": "not_trained", "reason": f"pretrained weights unavailable: {type(exc).__name__}"}
-        stages = [("head", [model.classifier], args.lr_head, args.epochs_head), ("finetune", [model.features[-3:], model.classifier], args.lr_finetune, args.epochs_finetune)]
-    else:
-        model = build("scratch_cnn")
-        stages = [("scratch", [model], args.lr_scratch, args.epochs_scratch)]
-    t0 = time.perf_counter()
-    ds = {k: LogoDataset(f, size, augment=(k == "train")) for k, f in frames.items()}
-    g = torch.Generator().manual_seed(config.SEED)
-    train_dl = torch.utils.data.DataLoader(ds["train"], batch_size=args.batch_size, shuffle=True, generator=g)
-    val_dl = torch.utils.data.DataLoader(ds["val"], batch_size=64)
-    test_dl = torch.utils.data.DataLoader(ds["test"], batch_size=64)
-    counts = torch.bincount(ds["train"].y, minlength=2).float()
-    loss_fn = nn.CrossEntropyLoss(weight=counts.sum() / (2 * counts))
-    history: list[dict] = []
-    for stage, trainable, lr, epochs in stages:
-        fit_stage(model, stage, trainable, train_dl, val_dl, loss_fn, lr, epochs, args.patience, history)
-    train_s = time.perf_counter() - t0
+def finalize(model_id: str, model: nn.Module, frames: dict, *, size: int, arch: str, history: list, training: dict, train_s: float, trained_utc: str) -> dict:
+    """Calibrate on validation, save the checkpoint, score validation and test, write the report."""
     for p in model.parameters():
         p.requires_grad_(False)
-    val_logits, yv = logits_of(model, val_dl)
-    test_logits, yt = logits_of(model, test_dl)
-    temperature = fit_temperature(val_logits, yv)
+    val_logits, yv = logits_of(model, torch.utils.data.DataLoader(LogoDataset(frames["val"], size), batch_size=64))
+    test_logits, yt = logits_of(model, torch.utils.data.DataLoader(LogoDataset(frames["test"], size), batch_size=64))
+    temperature, at_bound = fit_temperature(val_logits, yv)
     p_val = F.softmax(val_logits / temperature, 1)[:, 1].numpy()
     p_test = F.softmax(test_logits / temperature, 1)[:, 1].numpy()
     p_val_raw = F.softmax(val_logits, 1)[:, 1].numpy()
-    arch = "scratch_cnn" if model_id == "scratch_cnn" else "mobilenet_v3_small"
     artifact = config.MODELS_DIR / f"cnn_{model_id}.pt"
     torch.save({"state_dict": model.state_dict(), "arch": arch, "model_id": model_id, "input_size": size, "temperature": temperature,
                 "mean": MEAN.flatten().tolist(), "std": STD.flatten().tolist(), "classes": list(config.CLASSES)}, artifact)
@@ -219,7 +200,8 @@ def train_model(model_id: str, frames: dict, args) -> dict | None:
         "display_name": DISPLAY[model_id],
         "family": "transfer" if arch == "mobilenet_v3_small" else "cnn",
         "status": "trained",
-        "trained_utc": ev.now_utc(),
+        "trained_utc": trained_utc,
+        "evaluated_utc": ev.now_utc(),
         "version": f"{model_id}-{time.strftime('%Y%m%d')}-{sha[:8]}",
         "artifact": artifact.name,
         "artifact_sha256": sha,
@@ -227,19 +209,11 @@ def train_model(model_id: str, frames: dict, args) -> dict | None:
         "input": f"letterboxed {size}px RGB, ImageNet mean/std normalisation",
         "architecture": arch,
         "pretrained": "torchvision MobileNet_V3_Small_Weights.IMAGENET1K_V1" if arch != "scratch_cnn" else None,
-        "training": {
-            "stages": [{"name": s, "trainable": [type(m).__name__ for m in tm], "lr": lr, "max_epochs": e} for s, tm, lr, e in stages],
-            "optimizer": "AdamW(weight_decay=1e-4) + cosine annealing per stage",
-            "loss": "cross-entropy with inverse-frequency class weights " + str([round(float(w), 3) for w in loss_fn.weight]),
-            "batch_size": args.batch_size,
-            "early_stopping": f"validation loss, patience {args.patience}; best checkpoint restored",
-            "augmentation": "train only: ColorJitter(brightness=0.15, contrast=0.15); no geometric transforms (they define the fake class)",
-            "device": "cpu",
-            "seed": config.SEED,
-        },
+        "training": training,
         "history": history,
         "temperature": temperature,
-        "calibration": "temperature scaling fitted on validation logits (grid 0.5-5.0)",
+        "temperature_at_search_bound": at_bound,
+        "calibration": "temperature scaling: T minimising validation NLL (bounded search on log T in [0.05, 20])",
         "confidence_is_calibrated": True,
         "validation_brier_before_temperature": round(float(np.mean((p_val_raw - yv_np) ** 2)), 4),
         "train_time_s": round(train_s, 1),
@@ -252,13 +226,63 @@ def train_model(model_id: str, frames: dict, args) -> dict | None:
     preds = pd.concat([f[["image_id", "group_id"]].assign(split=s, y_true=y, p_fake=p) for f, s, y, p in ((frames["val"], "val", yv_np, p_val), (frames["test"], "test", yt_np, p_test))])
     ev.save_model_report(report, preds)
     print(f"{model_id}: val_f1={report['validation']['macro_f1']:.4f} test_f1={report['test']['macro_f1']:.4f} "
-          f"test_acc={report['test']['accuracy']:.4f} T={temperature} tau={report['abstention']['tau']} ({train_s:.0f}s)", flush=True)
+          f"test_acc={report['test']['accuracy']:.4f} T={temperature}{' (at bound)' if at_bound else ''} tau={report['abstention']['tau']} ({train_s:.0f}s)", flush=True)
     return report
+
+
+def train_model(model_id: str, frames: dict, args) -> dict | None:
+    seed_everything()
+    size = INPUT_SIZE[model_id]
+    if model_id == "mobilenet_v3_small_transfer":
+        try:
+            model = build("mobilenet_v3_small", pretrained=True)
+        except Exception as exc:  # offline / blocked download: never fake a transfer model
+            print(f"pretrained weights unavailable ({exc}); {model_id} NOT TRAINED", flush=True)
+            return {"model_id": model_id, "status": "not_trained", "reason": f"pretrained weights unavailable: {type(exc).__name__}"}
+        stages = [("head", [model.classifier], args.lr_head, args.epochs_head), ("finetune", [model.features[-3:], model.classifier], args.lr_finetune, args.epochs_finetune)]
+    else:
+        model = build("scratch_cnn")
+        stages = [("scratch", [model], args.lr_scratch, args.epochs_scratch)]
+    trained_utc = ev.now_utc()
+    t0 = time.perf_counter()
+    train_ds = LogoDataset(frames["train"], size, augment=True)
+    g = torch.Generator().manual_seed(config.SEED)
+    train_dl = torch.utils.data.DataLoader(train_ds, batch_size=args.batch_size, shuffle=True, generator=g)
+    val_dl = torch.utils.data.DataLoader(LogoDataset(frames["val"], size), batch_size=64)
+    counts = torch.bincount(train_ds.y, minlength=2).float()
+    loss_fn = nn.CrossEntropyLoss(weight=counts.sum() / (2 * counts))
+    history: list[dict] = []
+    for stage, trainable, lr, epochs in stages:
+        fit_stage(model, stage, trainable, train_dl, val_dl, loss_fn, lr, epochs, args.patience, history)
+    training = {
+        "stages": [{"name": s, "trainable": [type(m).__name__ for m in tm], "lr": lr, "max_epochs": e} for s, tm, lr, e in stages],
+        "optimizer": "AdamW(weight_decay=1e-4) + cosine annealing per stage",
+        "loss": "cross-entropy with inverse-frequency class weights " + str([round(float(w), 3) for w in loss_fn.weight]),
+        "batch_size": args.batch_size,
+        "early_stopping": f"validation loss, patience {args.patience}; best checkpoint restored",
+        "augmentation": "train only: ColorJitter(brightness=0.15, contrast=0.15); no geometric transforms (they define the fake class)",
+        "device": "cpu",
+        "seed": config.SEED,
+    }
+    arch = "scratch_cnn" if model_id == "scratch_cnn" else "mobilenet_v3_small"
+    return finalize(model_id, model, frames, size=size, arch=arch, history=history, training=training, train_s=time.perf_counter() - t0, trained_utc=trained_utc)
+
+
+def reevaluate(model_id: str, frames: dict) -> dict:
+    """Re-calibrate and re-score a saved checkpoint without retraining (keeps its history)."""
+    old = json.loads((ev.MODEL_REPORTS / f"{model_id}.json").read_text())
+    ckpt = torch.load(config.MODELS_DIR / f"cnn_{model_id}.pt", map_location="cpu", weights_only=True)
+    model = build(ckpt["arch"])
+    model.load_state_dict(ckpt["state_dict"])
+    model.eval()
+    return finalize(model_id, model, frames, size=ckpt["input_size"], arch=ckpt["arch"], history=old["history"], training=old["training"],
+                    train_s=old["train_time_s"], trained_utc=old["trained_utc"])
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--models", nargs="*", default=["scratch_cnn", "mobilenet_v3_small_transfer"])
+    ap.add_argument("--evaluate-only", action="store_true", help="re-calibrate and re-score saved checkpoints; no training")
     ap.add_argument("--epochs-scratch", type=int, default=40)
     ap.add_argument("--epochs-head", type=int, default=10)
     ap.add_argument("--epochs-finetune", type=int, default=20)
@@ -277,7 +301,7 @@ def main() -> None:
     status = {}
     for model_id in args.models:
         print(f"== {model_id} ==", flush=True)
-        r = train_model(model_id, frames, args)
+        r = reevaluate(model_id, frames) if args.evaluate_only else train_model(model_id, frames, args)
         status[model_id] = r["status"] if r else "failed"
         if r and r["status"] != "trained":
             (config.REPORTS_DIR / f"{model_id}_status.json").write_text(json.dumps(r, indent=2))
