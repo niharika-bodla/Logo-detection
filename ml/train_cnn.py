@@ -83,6 +83,24 @@ def gradcam_layer(model: nn.Module) -> nn.Module:
     return model.features[-1]
 
 
+class Embedder:
+    """Frozen ImageNet MobileNetV3-Small features (576-d, L2-normalised) for the input gate.
+    Never fine-tuned: it measures how unlike training logos an input is, not fakeness."""
+
+    def __init__(self, state_dict: dict | None = None):
+        m = models.mobilenet_v3_small(weights=None if state_dict else models.MobileNet_V3_Small_Weights.IMAGENET1K_V1)
+        self.net = nn.Sequential(m.features, m.avgpool, nn.Flatten()).eval()
+        if state_dict:
+            self.net.load_state_dict(state_dict)
+        for p in self.net.parameters():
+            p.requires_grad_(False)
+
+    @torch.no_grad()
+    def __call__(self, canvases_224: list[np.ndarray]) -> np.ndarray:
+        out = [F.normalize(self.net(torch.stack([to_input(c) for c in canvases_224[i : i + 64]])), dim=1) for i in range(0, len(canvases_224), 64)]
+        return torch.cat(out).numpy()
+
+
 class LogoDataset(torch.utils.data.Dataset):
     def __init__(self, frame: pd.DataFrame, size: int, augment: bool = False):
         self.images = [prepare((config.DATASET_DIR / p).read_bytes(), size=size)[1] for p in frame["rel_path"]]

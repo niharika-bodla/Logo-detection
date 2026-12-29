@@ -53,6 +53,13 @@ nearest training images. The threshold is the 99th percentile of the same distan
 train/validation images measured against training images **of other brands**, so logos of
 unseen brands are still accepted (`ml/reports/input_gate.json`).
 
+**Second OOD score (pretrained features).** Handcrafted HOG/colour statistics of natural-photo
+crops resemble logos, so a second score uses the same 5-NN rule on L2-normalised 576-d embeddings
+of a *frozen* ImageNet MobileNetV3-Small (global-average-pooled last feature map, 224 px input;
+deep nearest neighbours, Sun et al., 2022), with the same unseen-brand 99th-percentile threshold.
+An input is OUT_OF_DISTRIBUTION if either distance exceeds its threshold. The backbone weights
+are saved as `ml/models/gate_embedder.pt` (SHA-256 verified) so serving works offline.
+
 ## 4. Handcrafted features (387 values)
 
 | Family | Values | Definition |

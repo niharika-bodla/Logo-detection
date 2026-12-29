@@ -17,7 +17,7 @@ export type Analysis = {
   inconclusive_reasons: Reason[];
   quality_warnings: Reason[];
   input: { filename?: string; format: string; width: number; height: number; had_alpha: boolean; exif_rotated: boolean; bytes: number };
-  ood: { score: number | null; threshold: number; in_distribution: boolean };
+  ood: { score: number | null; threshold: number; deep_score?: number | null; deep_threshold?: number | null; in_distribution: boolean };
   model: { id: string; name: string; version: string; family: string; dataset: string; is_default: boolean };
   diagnostics: Record<string, number | null>;
   diagnostics_reference: Record<"real" | "fake", Record<string, Range>>;

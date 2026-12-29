@@ -112,5 +112,22 @@
     }
   },
   "artifact": "ood_knn.joblib",
-  "artifact_sha256": "bd35c81644fd4bcad5d6308b1d48227098d7dbfdc88a86cb759f09bd6cd0ca41"
+  "artifact_sha256": "83dd545812d43c9f2cc42ee09959b834624f2218877cecad5b1cac895f4b6b92",
+  "deep": {
+    "k": 5,
+    "threshold": 0.8832831978797913,
+    "calibration_scores_summary": {
+      "p50": 0.668,
+      "p95": 0.809,
+      "p99": 0.883,
+      "max": 0.904
+    },
+    "test_flagged": {
+      "flagged_out_of_distribution": 0,
+      "n": 123
+    },
+    "artifact": "gate_embedder.pt",
+    "artifact_sha256": "2d4f358d586f867b0068063806f114b1eb34b05dcf7fe3757833b1a7b9c31b2e",
+    "method": "mean Euclidean distance to 5 nearest training images (L2-normalised frozen ImageNet MobileNetV3-Small embeddings, 224 px)"
+  }
 }

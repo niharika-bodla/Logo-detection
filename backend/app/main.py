@@ -242,9 +242,13 @@ def metadata():
         "verdicts": {"REAL_LIKE": "Resembles the dataset's genuine images.", "FAKE_LIKE": "Resembles the dataset's synthetic manipulations.", "INCONCLUSIVE": "Manual verification required."},
         "uncertainty_rules": {
             "hard_input_blocks": sorted(HARD_BLOCKS),
-            "out_of_distribution": "INCONCLUSIVE when the kNN feature distance to training logos exceeds the threshold calibrated on unseen-brand distances (99th percentile).",
+            "out_of_distribution": (
+                "INCONCLUSIVE when the kNN distance to training logos (handcrafted features, and frozen ImageNet features when available) "
+                "exceeds its threshold calibrated on unseen-brand distances (99th percentile)."
+            ),
             "low_confidence": "INCONCLUSIVE when max(p_real, p_fake) is below the model's validation-chosen threshold tau.",
             "ood_threshold": None if reg.gate is None else round(reg.gate.threshold, 3),
+            "ood_deep_threshold": None if reg.gate is None or reg.gate.deep_threshold is None else round(reg.gate.deep_threshold, 4),
         },
         "default_model": reg.default_id,
         "available_models": [

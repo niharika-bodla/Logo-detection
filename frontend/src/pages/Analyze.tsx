@@ -171,7 +171,12 @@ function Result({ result: r, picked }: { result: Analysis; picked: Picked }) {
                 ["P(real) / P(fake)", p ? `${num(p.real, 4)} / ${num(p.fake, 4)}` : "—"],
                 ["Confidence vs threshold τ", `${num(r.confidence, 3)} vs ${r.abstention_threshold}`],
                 ["Calibration", r.confidence_is_calibrated ? r.calibration_method : `${r.calibration_method} — not calibrated`],
-                ["Out-of-distribution score", r.ood.score === null ? "not computed" : `${r.ood.score} (threshold ${r.ood.threshold}) — ${r.ood.in_distribution ? "in distribution" : "OUT of distribution"}`],
+                [
+                  "Out-of-distribution check",
+                  r.ood.score === null
+                    ? "not computed"
+                    : `${r.ood.in_distribution ? "in distribution" : "OUT of distribution"} — handcrafted ${r.ood.score} / ${r.ood.threshold}${r.ood.deep_score != null ? `; pretrained-feature ${r.ood.deep_score} / ${r.ood.deep_threshold}` : ""}`,
+                ],
                 ["Input", `${r.input.format.toUpperCase()} ${r.input.width}×${r.input.height}, ${(r.input.bytes / 1024).toFixed(1)} KB`],
               ]}
             />

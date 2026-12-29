@@ -153,10 +153,39 @@ def figure(results: dict, path):
     viz.save(fig, path)
 
 
+def unseen_design_probe(registry: Registry, model_ids: list[str]) -> dict:
+    """A logo design no model has seen (docs/images/fictional_logo_*.png, drawn for this
+    project), upright and with the generator's 30-degree black-corner rotation, at its native
+    256 px and at the dataset's 70 px. Anecdotal (4 images) but reproducible."""
+    out = {}
+    for name in ("upright", "rotated30_black"):
+        img = cv2.imread(str(config.ROOT / "docs" / "images" / f"fictional_logo_{name}.png"))
+        for size in (256, 70):
+            data = cv2.imencode(".png", img if size == 256 else cv2.resize(img, (size, size), interpolation=cv2.INTER_AREA))[1].tobytes()
+            out[f"{name}@{size}px"] = {
+                m: {"verdict": (r := analyze(data, registry, m, explain=False))["verdict"], "p_fake": None if not r["probabilities"] else r["probabilities"]["fake"]}
+                for m in model_ids
+            }
+    return {"expected": {"upright": "REAL_LIKE", "rotated30_black": "FAKE_LIKE"}, "results": out}
+
+
 def main() -> None:
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--probe-only", action="store_true", help="only (re)compute the unseen-design probe in robustness.json")
+    args = ap.parse_args()
     registry = Registry()
     if not registry.ready:
         raise SystemExit("No serving model / input gate available.")
+    if args.probe_only:
+        path = config.REPORTS_DIR / "robustness.json"
+        results = json.loads(path.read_text())
+        results["unseen_design_probe"] = unseen_design_probe(registry, list(results["models"]))
+        path.write_text(json.dumps(results, indent=2))
+        for k, v in results["unseen_design_probe"]["results"].items():
+            print(k, {m: (x["verdict"], x["p_fake"]) for m, x in v.items()})
+        return
     comparison = json.loads((config.REPORTS_DIR / "model_comparison.json").read_text())
     rows = comparison["table"]
     pick = [registry.default_id]
@@ -170,6 +199,7 @@ def main() -> None:
         "note": "SYNTHETIC robustness experiment on test-split images and generated/sample distractors; not a measure of real counterfeit detection.",
         "display_names": {m: registry.reports[m]["display_name"] for m in pick},
         "models": {m: evaluate_model(registry, m, test) for m in pick},
+        "unseen_design_probe": unseen_design_probe(registry, pick),
     }
     (config.REPORTS_DIR / "robustness.json").write_text(json.dumps(results, indent=2))
     figure(results, config.FIGURES_DIR / "robustness.png")

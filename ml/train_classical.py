@@ -114,6 +114,21 @@ def group_permutation_importance(model, X, y, n_repeats: int = 10) -> dict:
     return {"baseline_validation_roc_auc": round(float(base), 4), "groups": out, "n_repeats": n_repeats, "data": "validation split"}
 
 
+def _other_brand_knn(ref: np.ndarray, ref_brands: np.ndarray, q: np.ndarray, q_brands: np.ndarray) -> np.ndarray:
+    """Mean distance from each query to its 5 nearest reference images of OTHER brands."""
+    d = euclidean_distances(q, ref)
+    d[q_brands[:, None] == ref_brands[None, :]] = np.inf
+    return np.sort(d, axis=1)[:, :OOD_K].mean(1)
+
+
+def _knn(ref: np.ndarray, q: np.ndarray) -> np.ndarray:
+    return np.sort(euclidean_distances(q, ref), axis=1)[:, :OOD_K].mean(1)
+
+
+def _summary(scores: np.ndarray) -> dict:
+    return {k: round(float(v), 3) for k, v in zip(("p50", "p95", "p99", "max"), np.percentile(scores, [50, 95, 99, 100]))}
+
+
 def fit_ood(train: pd.DataFrame, Xtr: np.ndarray, others: pd.DataFrame, Xo: np.ndarray, canvases_train: list) -> dict:
     """kNN distance in standardized feature space. Threshold = 99th percentile of the
     distance from each train/val image to its 5 nearest TRAINING images of OTHER brands,
@@ -122,9 +137,7 @@ def fit_ood(train: pd.DataFrame, Xtr: np.ndarray, others: pd.DataFrame, Xo: np.n
     ref = scaler.transform(Xtr).astype(np.float32)
     q = np.vstack([ref, scaler.transform(Xo).astype(np.float32)])
     q_brand = np.concatenate([train["brand"].to_numpy(), others["brand"].to_numpy()])
-    d = euclidean_distances(q, ref)
-    d[q_brand[:, None] == train["brand"].to_numpy()[None, :]] = np.inf
-    scores = np.sort(d, axis=1)[:, :OOD_K].mean(1)
+    scores = _other_brand_knn(ref, train["brand"].to_numpy(), q, q_brand)
     lap = np.array([laplacian_variance(to_gray(c)) for c in canvases_train])
     labels = train["label"].to_numpy()
     diag = pd.DataFrame([diagnostics(c) for c in canvases_train])
@@ -137,19 +150,79 @@ def fit_ood(train: pd.DataFrame, Xtr: np.ndarray, others: pd.DataFrame, Xo: np.n
         "reference": ref,
         "k": OOD_K,
         "threshold": float(np.percentile(scores, 99)),
-        "calibration_scores_summary": {k: round(float(v), 3) for k, v in zip(("p50", "p95", "p99", "max"), np.percentile(scores, [50, 95, 99, 100]))},
+        "calibration_scores_summary": _summary(scores),
         "blur_floor": float(0.5 * lap.min()),
         "reference_stats": stats,
         "method": "mean Euclidean distance to 5 nearest training images (standardized handcrafted features)",
     }
 
 
+def fit_deep_gate(tr: pd.DataFrame, va: pd.DataFrame, te: pd.DataFrame) -> dict:
+    """Second OOD score: kNN on L2-normalised frozen ImageNet MobileNetV3-Small embeddings
+    (deep nearest neighbours, Sun et al. 2022), calibrated exactly like the handcrafted one.
+    Handcrafted HOG/colour statistics cannot separate natural photos from logos; ImageNet
+    features can. The backbone is saved locally so serving needs no network."""
+    import torch
+
+    from ml.train_cnn import Embedder
+
+    emb = Embedder()
+    E = {k: emb([prepare((config.DATASET_DIR / p).read_bytes(), size=224)[1] for p in f.rel_path]) for k, f in (("train", tr), ("val", va), ("test", te))}
+    q = np.vstack([E["train"], E["val"]])
+    q_brand = np.concatenate([tr["brand"].to_numpy(), va["brand"].to_numpy()])
+    scores = _other_brand_knn(E["train"], tr["brand"].to_numpy(), q, q_brand)
+    threshold = float(np.percentile(scores, 99))
+    artifact = config.MODELS_DIR / "gate_embedder.pt"
+    torch.save(emb.net.state_dict(), artifact)
+    test_scores = _knn(E["train"], E["test"])
+    return {
+        "reference": E["train"].astype(np.float32),
+        "k": OOD_K,
+        "threshold": threshold,
+        "calibration_scores_summary": _summary(scores),
+        "test_flagged": {"flagged_out_of_distribution": int((test_scores > threshold).sum()), "n": int(len(test_scores))},
+        "artifact": artifact.name,
+        "artifact_sha256": hashlib.sha256(artifact.read_bytes()).hexdigest(),
+        "method": "mean Euclidean distance to 5 nearest training images (L2-normalised frozen ImageNet MobileNetV3-Small embeddings, 224 px)",
+    }
+
+
+def fit_gate(tr: pd.DataFrame, va: pd.DataFrame, te: pd.DataFrame, X: dict) -> None:
+    canvases = [prepare((config.DATASET_DIR / p).read_bytes())[1] for p in tr.rel_path]
+    ood = fit_ood(tr, X["train"], va, X["val"], canvases)
+    hand_test = _knn(ood["reference"], ood["scaler"].transform(X["test"]).astype(np.float32))
+    try:
+        deep = fit_deep_gate(tr, va, te)
+    except Exception as exc:  # no torch / weights unavailable: keep the handcrafted gate only
+        print(f"deep gate unavailable ({type(exc).__name__}); handcrafted gate only")
+        deep = None
+    if deep:
+        ood["deep"] = {k: deep[k] for k in ("reference", "k", "threshold")}
+    joblib.dump(ood, config.MODELS_DIR / "ood_knn.joblib")
+    summary = {k: v for k, v in ood.items() if k not in ("scaler", "reference", "deep")} | {
+        "in_distribution_check": {"test": {"flagged_out_of_distribution": int((hand_test > ood["threshold"]).sum()), "n": int(len(hand_test))}},
+        "artifact": "ood_knn.joblib",
+        "artifact_sha256": hashlib.sha256((config.MODELS_DIR / "ood_knn.joblib").read_bytes()).hexdigest(),
+    }
+    if deep:
+        summary["deep"] = {k: v for k, v in deep.items() if k != "reference"}
+    (config.REPORTS_DIR / "input_gate.json").write_text(json.dumps(summary, indent=2))
+    print(f"handcrafted OOD threshold {ood['threshold']:.3f}, test flagged {summary['in_distribution_check']['test']}; blur floor {ood['blur_floor']:.2f}")
+    if deep:
+        print(f"deep OOD threshold {deep['threshold']:.4f}, test flagged {deep['test_flagged']}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--models", nargs="*", default=list(SPECS))
+    ap.add_argument("--gate-only", action="store_true", help="refit only the input gate (no classifier training)")
     args = ap.parse_args()
     split = load_split()
     tr, va, te = (split[split.split == s].reset_index(drop=True) for s in ("train", "val", "test"))
+    if args.gate_only:
+        config.MODELS_DIR.mkdir(parents=True, exist_ok=True)
+        fit_gate(tr, va, te, {name: featurize(f) for name, f in (("train", tr), ("val", va), ("test", te))})
+        return
     ytr, yva, yte = ((f.label == "fake").astype(int).to_numpy() for f in (tr, va, te))
     t0 = time.perf_counter()
     feats = {dn: {name: featurize(f, dn) for name, f in (("train", tr), ("val", va), ("test", te))} for dn in (False, True)}
@@ -231,24 +304,7 @@ def main() -> None:
         ]
         (ev.MODEL_REPORTS / f"{best_id}.json").write_text(json.dumps(reports[best_id], indent=2, default=float))
 
-    canvases = [prepare((config.DATASET_DIR / p).read_bytes())[1] for p in tr.rel_path]
-    ood = fit_ood(tr, feats[False]["train"], va, feats[False]["val"], canvases)
-    joblib.dump(ood, config.MODELS_DIR / "ood_knn.joblib")
-    ood_scores = {}
-    scaler, ref = ood["scaler"], ood["reference"]
-    for name, X in (("test", feats[False]["test"]),):
-        q = scaler.transform(X).astype(np.float32)
-        d = euclidean_distances(q, ref)
-        s = np.sort(d, 1)[:, :OOD_K].mean(1)
-        ood_scores[name] = {"flagged_out_of_distribution": int((s > ood["threshold"]).sum()), "n": int(len(s))}
-    summary = {k: v for k, v in ood.items() if k not in ("scaler", "reference")} | {
-        "in_distribution_check": ood_scores,
-        "artifact": "ood_knn.joblib",
-        "artifact_sha256": hashlib.sha256((config.MODELS_DIR / "ood_knn.joblib").read_bytes()).hexdigest(),
-    }
-    (config.REPORTS_DIR / "input_gate.json").write_text(json.dumps(summary, indent=2))
-    print(f"OOD threshold {ood['threshold']:.3f}; test images flagged OOD: {ood_scores['test']}; blur floor {ood['blur_floor']:.2f}")
-
+    fit_gate(tr, va, te, feats[False])
 
 if __name__ == "__main__":
     main()

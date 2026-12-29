@@ -218,3 +218,14 @@ def test_real_model_on_real_test_image():
     assert r["model"]["version"] == report["version"]
     assert r["probabilities"] is not None and r["explanation"]["available"]
     assert r["abstention_threshold"] == report["abstention"]["tau"]
+
+
+@pytest.mark.skipif(not (REAL_DATA and REAL_MODELS), reason="trained artifacts not present")
+def test_real_gate_rejects_natural_photo():
+    from sklearn.datasets import load_sample_images
+
+    photo = np.ascontiguousarray(load_sample_images().images[0][100:300, 150:350])
+    r = analyze(png_bytes(photo), Registry(), explain=False)
+    assert r["verdict"] == "INCONCLUSIVE"
+    assert "OUT_OF_DISTRIBUTION" in {b["code"] for b in r["inconclusive_reasons"]}
+    assert r["ood"]["deep_score"] > r["ood"]["deep_threshold"]

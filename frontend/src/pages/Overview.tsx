@@ -13,7 +13,7 @@ const FLOW = [
 ];
 
 const LAYERS = [
-  ["1 · Input suitability", "Heuristic quality checks and a kNN distance to the training logos. Blocks blank, tiny, extreme-aspect, over-blurred and unlike-the-data inputs. Not a trained logo detector."],
+  ["1 · Input suitability", "Heuristic quality checks plus kNN distances to the training logos in handcrafted and frozen ImageNet-feature space. Blocks blank, tiny, extreme-aspect, over-blurred and unlike-the-data inputs such as natural photos. Not a trained logo detector."],
   ["2 · Real-like vs fake-like", "Supervised classifiers trained on the dataset’s own Genuine/Fake labels: handcrafted OpenCV features + scikit-learn, a scratch CNN and MobileNetV3 transfer learning."],
   ["3 · Reference comparison (optional)", "SSIM, ORB + RANSAC alignment and colour-histogram similarity against registered reference images with documented origin."],
   ["4 · Uncertainty & abstention", "Validation-calibrated probabilities with a validation-chosen confidence threshold; uncertain or unsupported inputs become INCONCLUSIVE."],

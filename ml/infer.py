@@ -106,10 +106,27 @@ class InputGate:
         b = joblib.load(_verified(models_dir / meta["artifact"], meta["artifact_sha256"]))
         self.scaler, self.ref, self.k = b["scaler"], b["reference"], b["k"]
         self.threshold, self.blur_floor, self.reference_stats = b["threshold"], b["blur_floor"], b["reference_stats"]
+        self.embedder = self.deep_threshold = None
+        if "deep" in b and "deep" in meta:  # optional second score on frozen ImageNet features
+            import torch
+
+            from ml.train_cnn import Embedder
+
+            weights = _verified(models_dir / meta["deep"]["artifact"], meta["deep"]["artifact_sha256"])
+            self.embedder = Embedder(torch.load(weights, map_location="cpu", weights_only=True))
+            self.deep_ref, self.deep_threshold = b["deep"]["reference"], b["deep"]["threshold"]
+            self.lock = threading.Lock()
 
     def score(self, canvas: np.ndarray) -> float:
         q = self.scaler.transform(extract(canvas)[None]).astype(np.float32)
         return float(np.sort(euclidean_distances(q, self.ref)[0])[: self.k].mean())
+
+    def deep_score(self, rgb: np.ndarray) -> float | None:
+        if self.embedder is None:
+            return None
+        with self.lock:
+            z = self.embedder([letterbox(rgb, 224)])
+        return float(np.sort(euclidean_distances(z, self.deep_ref)[0])[: self.k].mean())
 
 
 class Registry:
@@ -166,8 +183,18 @@ def analyze(data: bytes, registry: Registry, model_id: str | None = None, explai
     blocks, warnings = input_checks(dec, canvas, gate.blur_floor)
     hard = any(b["code"] in HARD_BLOCKS for b in blocks)
     ood_score = None if hard else gate.score(canvas)
+    deep_score = None if hard else gate.deep_score(dec.rgb)
+    far = []
     if ood_score is not None and ood_score > gate.threshold:
-        blocks.append({"code": "OUT_OF_DISTRIBUTION", "message": f"Image is unlike the training logos (feature distance {ood_score:.1f} > threshold {gate.threshold:.1f})."})
+        far.append(f"handcrafted-feature distance {ood_score:.1f} > {gate.threshold:.1f}")
+    if deep_score is not None and deep_score > gate.deep_threshold:
+        far.append(f"pretrained-feature distance {deep_score:.3f} > {gate.deep_threshold:.3f}")
+    if far:
+        blocks.append({"code": "OUT_OF_DISTRIBUTION", "message": "Image is unlike the training logos (" + "; ".join(far) + ")."})
+    diag = diagnostics(canvas)
+    sharp_ref = [gate.reference_stats[c]["sharpness_log_laplacian_var"]["p95"] for c in config.CLASSES]
+    if diag["sharpness_log_laplacian_var"] > max(sharp_ref) + 0.5:  # training logos are 70 px images upscaled to the canvas
+        warnings.append({"code": "SHARPER_THAN_TRAINING", "message": "Much sharper than the 70 px training logos (resolution shift); verdicts on high-resolution inputs are less reliable."})
     timings["normalize_and_gate"] = _ms(t)
 
     predictor = registry.get(model_id)
@@ -187,12 +214,17 @@ def analyze(data: bytes, registry: Registry, model_id: str | None = None, explai
         "inconclusive_reasons": blocks,
         "quality_warnings": warnings,
         "input": {"format": dec.fmt, "width": dec.width, "height": dec.height, "had_alpha": dec.had_alpha, "exif_rotated": dec.exif_rotated, "bytes": len(data)},
-        "ood": {"score": None if ood_score is None else round(ood_score, 3), "threshold": round(gate.threshold, 3), "in_distribution": ood_score is not None and ood_score <= gate.threshold},
+        "ood": {
+            "score": None if ood_score is None else round(ood_score, 3), "threshold": round(gate.threshold, 3),
+            "deep_score": None if deep_score is None else round(deep_score, 4),
+            "deep_threshold": None if gate.deep_threshold is None else round(gate.deep_threshold, 4),
+            "in_distribution": ood_score is not None and not far,
+        },
         "model": {
             "id": report["model_id"], "name": report["display_name"], "version": report["version"],
             "family": report["family"], "dataset": report["dataset_id"], "is_default": report["model_id"] == registry.default_id,
         },
-        "diagnostics": diagnostics(canvas),
+        "diagnostics": diag,
         "diagnostics_reference": gate.reference_stats,
         "explanation": {"available": False, "method": None, "note": "Model was not run."},
         "reference_comparison": None,

@@ -38,7 +38,7 @@ figure{display:inline-block;margin:8px 16px 8px 0}img{max-width:224px;image-rend
     ["Probabilities reliable", r.probabilities_reliable ? "yes" : "no (see reasons)"],
     ["Confidence / abstention threshold", `${r.confidence ?? "n/a"} / ${r.abstention_threshold}`],
     ["Calibration", `${r.calibration_method}${r.confidence_is_calibrated ? "" : " (NOT calibrated)"}`],
-    ["Out-of-distribution score / threshold", `${r.ood.score ?? "n/a"} / ${r.ood.threshold}`],
+    ["Out-of-distribution (handcrafted / pretrained-feature distance vs threshold)", `${r.ood.score ?? "n/a"} / ${r.ood.threshold}; ${r.ood.deep_score ?? "n/a"} / ${r.ood.deep_threshold ?? "n/a"}`],
   ])}</table>
 <h2>Inconclusive reasons</h2>${reasons(r.inconclusive_reasons)}
 <h2>Quality warnings</h2>${reasons(r.quality_warnings)}

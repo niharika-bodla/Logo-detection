@@ -21,7 +21,7 @@ flowchart LR
   subgraph Training
     S --> C[ml/train_classical.py<br/>OpenCV features + sklearn]
     S --> N[ml/train_cnn.py<br/>scratch CNN + MobileNetV3]
-    C --> G[input gate<br/>kNN OOD + blur floor]
+    C --> G[input gate<br/>handcrafted + pretrained-feature kNN OOD, blur floor]
     C & N --> E[ml/evaluate.py<br/>compare, select, McNemar]
     E --> R[ml/robustness.py]
     S --> X[ml/experiments.py<br/>unseen brands / manipulations / ablation]
@@ -53,7 +53,7 @@ sequenceDiagram
   API->>P: decode_image(bytes): magic bytes, pixel limit, EXIF, alpha→white
   P-->>API: RGB array (in memory only)
   API->>P: letterbox(128) + input_checks
-  API->>G: kNN distance to training features
+  API->>G: kNN distances to training logos (handcrafted + frozen ImageNet features)
   alt hard block (blank / tiny / extreme aspect / too blurry)
     API-->>U: INCONCLUSIVE, model not run
   else
