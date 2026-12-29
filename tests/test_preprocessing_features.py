@@ -82,14 +82,18 @@ def test_feature_vector_shape_names_and_determinism():
     canvas = letterbox(rgb)
     v1, v2 = extract(canvas), extract(canvas.copy())
     assert v1.shape == (len(FEATURE_NAMES),) and np.isfinite(v1).all()
-    assert np.array_equal(v1, v2)
+    # SIMD reductions may differ in the last float32 bits with buffer alignment (seen on
+    # Linux CI), so features are compared to tolerance; pixels are compared exactly below.
+    np.testing.assert_allclose(v1, v2, rtol=1e-5, atol=1e-6)
     assert sum(len(c) for c in GROUPS.values()) == len(FEATURE_NAMES)
 
 
 def test_training_and_serving_preprocessing_are_identical():
     data = png_bytes(synthetic_logo(np.random.default_rng(2)))
     _, canvas = prepare(data)
-    assert np.array_equal(extract(canvas), extract(letterbox(decode_image(data).rgb)))
+    serving_canvas = letterbox(decode_image(data).rgb)
+    assert canvas.dtype == np.uint8 and np.array_equal(canvas, serving_canvas)  # identical model input pixels
+    np.testing.assert_allclose(extract(canvas), extract(serving_canvas), rtol=1e-5, atol=1e-6)
 
 
 def test_rotation_with_black_fill_darkens_corners():
