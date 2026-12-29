@@ -45,7 +45,7 @@ summary and the main limitations. **Analyze Logo** opens the core workflow.
 | Calibrated P(fake) bar | The marker is the probability of "fake"; the amber band is the abstention zone (confidence below τ). |
 | Research label | The model's argmax label, shown even when the verdict is inconclusive. |
 | Why this is inconclusive | Reason codes: `LOW_CONFIDENCE`, `OUT_OF_DISTRIBUTION`, `BLANK_IMAGE`, `TOO_SMALL`, `EXTREME_ASPECT_RATIO`, `TOO_BLURRY`. |
-| Input notes | Transparency flattened, padding, EXIF rotation, low resolution. |
+| Input notes | Transparency flattened, padding, EXIF rotation, low resolution, or much sharper than the 70 px training logos (resolution shift). |
 | Processing phases | Server-measured time of decode, normalise + gate, inference, interpretation. |
 | Explanation | Grad-CAM heatmap (model attention, not proof) or global feature-family importance. |
 | Measured image diagnostics | This image's edge density, sharpness, colourfulness, shape and corner values next to the training distribution. Dark corners trigger a warning because rotated fakes have black corners. |

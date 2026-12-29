@@ -158,7 +158,8 @@ calibration error.
 
 **28. What does INCONCLUSIVE mean technically?**
 One of: the input failed a quality check (blank, tiny, extreme aspect, too blurry); it is
-out of distribution (kNN feature distance above the 99th-percentile threshold); or the
+out of distribution (the kNN distance to training logos in handcrafted-feature space or in
+frozen ImageNet-feature space is above its 99th-percentile unseen-brand threshold); or the
 calibrated confidence is below τ, chosen on validation as the smallest threshold giving
 ≥ 95 % selective accuracy. We report coverage and selective accuracy on test.
 

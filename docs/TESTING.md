@@ -66,4 +66,17 @@ mobile width (375 px) layout. Playwright is not installed, so UI flows are not p
 
 ## Latest run
 
-See the section appended below (filled from the actual run on the reference machine).
+2026-12-29 on the reference machine (Windows 11, Intel i5-1145G7, CPU only; Python 3.11.9,
+Node 24.22.2), with the trained artifacts present:
+
+| Check | Command | Result |
+|---|---|---|
+| Lint | `ruff check .` | passed |
+| Unit, pipeline and API tests | `pytest -q` | 50 passed (13 s) |
+| Frontend | `npm run lint`, `npm run typecheck`, `npm run build` | passed (Vite warns that the bundle chunk exceeds 500 kB; not an error) |
+| End-to-end smoke test on the live server | `python scripts/smoke_test.py` | 8/8 checks passed (serving `scratch_cnn-20261229-57897dfb`) |
+| Manual UI pass (headless Chromium) | gstack browse | all pages load; screenshots in `docs/images/manual_*.png` |
+
+CI (GitHub Actions, Ubuntu) runs the lint, test and build steps on every pull request. One early
+push build failed because a test compared float32 feature vectors bit-for-bit, which differs
+across platforms; it now compares with a tolerance (`rtol=1e-5`).
