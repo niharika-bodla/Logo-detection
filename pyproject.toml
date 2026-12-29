@@ -11,9 +11,12 @@ extend-exclude = ["frontend", "data"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP"]
-ignore = ["B008", "B023"]
+ignore = ["B008", "B023", "B905"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = [".", "tests"]
 filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["ml", "backend", "conftest"]

@@ -19,7 +19,7 @@ import sys
 import tempfile
 import urllib.request
 import zipfile
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -79,7 +79,7 @@ def main() -> None:
         "source": str(args.from_zip) if args.from_zip else URL,
         "archive_sha256": digest,
         "archive_members": len(names),
-        "retrieved_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "retrieved_utc": datetime.now(UTC).isoformat(timespec="seconds"),
         "license_per_listing": "CC0: Public Domain (Kaggle listing; logos remain trademarks of their owners)",
     }
     out = ROOT / "data" / "processed" / "download_record.json"

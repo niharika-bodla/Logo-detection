@@ -15,7 +15,7 @@ import os
 import platform
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import numpy as np
 import pandas as pd
@@ -26,6 +26,8 @@ from ml import config
 MODEL_REPORTS = config.REPORTS_DIR / "models"
 PREDICTIONS = config.REPORTS_DIR / "predictions"
 ABSTAIN_TARGET_ACCURACY, ABSTAIN_MIN_CONF = 0.95, 0.60
+ALL_MODELS = ("dummy_majority", "dummy_stratified", "logistic_regression", "svm_rbf", "random_forest",
+              "hist_gradient_boosting", "scratch_cnn", "mobilenet_v3_small_transfer")
 SELECTION_OBJECTIVE = (
     "Highest validation macro-F1 (non-dummy models); ties within 0.005 broken by lower validation "
     "false-real rate, then lower median latency."
@@ -240,7 +242,7 @@ def latency_ms(fn, inputs, repeats: int = 1) -> dict:
 
 
 def now_utc() -> str:
-    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+    return datetime.now(UTC).isoformat(timespec="seconds")
 
 
 def save_model_report(report: dict, predictions: pd.DataFrame) -> None:
@@ -351,6 +353,54 @@ def comparison_table(reports: dict[str, dict]) -> list[dict]:
     return sorted(rows, key=lambda x: -x["val_macro_f1"])
 
 
+def results_figures(reports: dict[str, dict], comparison: dict) -> None:
+    from ml import viz
+
+    plt = viz.plt
+    rows = comparison["table"][::-1]
+    fig, ax = plt.subplots(figsize=(7, 0.42 * len(rows) + 0.8))
+    for i, r in enumerate(rows):
+        ci = r["test_macro_f1_ci95"]
+        color = viz.SERIES[0] if r["model_id"] == comparison["selected_model"] else "#b8c2cf"
+        ax.barh(i, r["test_macro_f1"], height=0.55, color=color)
+        if ci:
+            ax.errorbar(r["test_macro_f1"], i, xerr=[[r["test_macro_f1"] - ci[0]], [ci[1] - r["test_macro_f1"]]], color="#334155", capsize=3, linewidth=1)
+        ax.text(0.01, i, f"{r['test_macro_f1']:.3f}", va="center", color="white" if r["test_macro_f1"] > 0.15 else viz.INK2, fontsize=8)
+    ax.set_yticks(range(len(rows)), [r["display_name"] for r in rows])
+    ax.set_xlim(0, 1)
+    ax.set_xlabel("test macro-F1 (95% group-bootstrap CI); served model highlighted")
+    ax.set_title("Model comparison on the held-out test split")
+    ax.grid(axis="y", visible=False)
+    viz.save(fig, config.FIGURES_DIR / "results_macro_f1.png")
+
+    best = {}
+    for r in comparison["table"]:
+        if not r["model_id"].startswith("dummy"):
+            best.setdefault(r["family"], r["model_id"])
+    fig, ax = plt.subplots(figsize=(4.6, 4.2))
+    ax.plot([0, 1], [0, 1], color=viz.AXIS, linewidth=1)
+    for mid, c in zip(best.values(), viz.SERIES):
+        t = reports[mid]["test"]
+        ax.plot([p["x"] for p in t["roc_curve"]], [p["y"] for p in t["roc_curve"]], color=c, label=f"{reports[mid]['display_name']} (AUC {t['roc_auc']:.3f})")
+    ax.set_xlabel("false-positive rate (real flagged fake)")
+    ax.set_ylabel("true-positive rate (fakes caught)")
+    ax.set_title("Test ROC, best model per family")
+    ax.legend(loc="lower right", fontsize=7)
+    viz.save(fig, config.FIGURES_DIR / "results_roc.png")
+
+    sel = reports[comparison["selected_model"]]
+    bins = sel["test"]["reliability"]["bins"]
+    fig, ax = plt.subplots(figsize=(4.6, 4.2))
+    ax.plot([0, 1], [0, 1], color=viz.AXIS, linewidth=1)
+    ax.plot([b["mean_predicted_fake"] for b in bins], [b["fraction_fake"] for b in bins], color=viz.SERIES[0], marker="o", markersize=5)
+    for b in bins:
+        ax.annotate(str(b["count"]), (b["mean_predicted_fake"], b["fraction_fake"]), textcoords="offset points", xytext=(4, -10), fontsize=7, color=viz.INK2)
+    ax.set_xlabel("mean predicted P(fake) in bin")
+    ax.set_ylabel("observed fraction fake")
+    ax.set_title(f"Reliability (test), {sel['display_name']}\nECE {sel['test']['reliability']['ece']}, labels = images per bin", fontsize=9)
+    viz.save(fig, config.FIGURES_DIR / "results_reliability.png")
+
+
 def main() -> None:
     from ml import robustness
 
@@ -375,11 +425,12 @@ def main() -> None:
         "selected_model": selected,
         "table": comparison_table(reports),
         "hypothesis_test": hypothesis,
-        "not_trained": [m for m in ("dummy_majority", "dummy_stratified", "logistic_regression", "svm_rbf", "random_forest", "hist_gradient_boosting", "scratch_cnn", "mobilenet_v3_small_transfer") if m not in reports],
+        "not_trained": [m for m in ALL_MODELS if m not in reports],
     }
     (config.REPORTS_DIR / "model_comparison.json").write_text(json.dumps(comparison, indent=2, default=float))
     serving = {"selected_model": selected, "selection_objective": SELECTION_OBJECTIVE, "artifact": reports[selected]["artifact"], "generated_utc": comparison["generated_utc"]}
     (config.MODELS_DIR / "serving.json").write_text(json.dumps(serving, indent=2))
+    results_figures(reports, comparison)
     print(f"selected serving model: {selected}")
     for row in comparison["table"]:
         print(f"  {row['model_id']:30s} val_f1={row['val_macro_f1']:.4f} test_f1={row['test_macro_f1']:.4f} test_acc={row['test_accuracy']:.4f} false_real={row['test_false_real']['count']}")
