@@ -47,7 +47,7 @@ max(P) < τ = 0.6 (chosen on validation: smallest tau in [0.6, 0.99] with valida
 Transfer learning vs best engineered-feature model: `mobilenet_v3_small_transfer` macro-F1 0.8889 vs `hist_gradient_boosting` 0.9259; difference CI [-0.1193, 0.0459], exact McNemar p = 0.480682.
 
 The test split mostly contains brands seen in training (24 of 26); unseen-brand results are in
-`docs/RESULTS.md` §4. The test set is small, so differences of a few images are within noise.
+`docs/RESULTS.md` §4. For the best classical model (hist_gradient_boosting), macro-F1 on 5 brand-disjoint folds is 0.8682 ± 0.032 versus 0.9259 on the seen-brand test split (the CNNs were not re-trained per fold). The test set is small, so differences of a few images are within noise.
 
 ## Robustness (SYNTHETIC set — not evidence of counterfeit detection)
 
@@ -88,6 +88,7 @@ The test split mostly contains brands seen in training (24 of 26); unseen-brand 
   "no rotation/rescaling artifact found".
 * 63 global brands only; other scripts, regions and small businesses are out of distribution.
 * Calibration holds on in-distribution data only: confident errors (P ≈ 0 or 1) are possible under shift.
+* A classical model trained on one manipulation type detects the other poorly: 0% (rotate_30 → scale_0.8) and 22% (scale_0.8 → rotate_30) unseen-type detection (RESULTS.md §4). Other manipulations (recolouring, redrawn lettering, real counterfeits) were never tested.
 * **Unseen designs:** on a fictional logo drawn for this project, the 30°-rotated (black-corner) version was labelled REAL_LIKE at both 256 px and 70 px (expected FAKE_LIKE; 4 images, anecdotal; see RESULTS.md §6). Benchmark scores mostly reflect brands seen in training; compare models on new designs.
 * Grad-CAM shows model attention, not proof of forgery.
 

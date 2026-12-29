@@ -1,7 +1,17 @@
 # Experiments
 
-Reproduce everything: `python scripts/run_all.py` (≈ 45–60 min on a 4-core laptop CPU;
-`--skip-cnn` for the classical track only). Results: `docs/RESULTS.md` (generated).
+Reproduce everything: `python scripts/run_all.py` (`--skip-cnn` for the classical track only).
+Results: `docs/RESULTS.md` (generated).
+
+Measured stage times on the reference laptop (Intel i5-1145G7, 4 cores, CPU only):
+
+| Stage | Time |
+|---|---|
+| Download, manifest, audit, split | not timed (short: 825 images of 56–70 px) |
+| Classical models (features, grid search, calibration, denoising ablation, input gate) | ≈ 16 min |
+| Scratch CNN / MobileNetV3-Small | ≈ 44 min / ≈ 8 min |
+| Evaluation, model selection, robustness set (3 models) | ≈ 12 min |
+| Generalisation experiments (`ml.experiments`, HGB) | ≈ 100 min while sharing the CPU with other jobs, serial calibration (now parallel; not re-timed) |
 
 ## Research question and hypothesis
 

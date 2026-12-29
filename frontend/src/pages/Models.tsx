@@ -216,7 +216,7 @@ function Experiments({ ex }: { ex: Json }) {
         </Card>
       )}
       {e && (
-        <div className="grid gap-6 lg:grid-cols-2">
+        <div className="grid gap-6 2xl:grid-cols-2">
           <Card title="Unseen brands (5 brand-disjoint folds)" subtitle={`${e.model_family} · main seen-brand test macro-F1 ${e.main_split_reference.test_macro_f1}`}>
             <KeyValues rows={Object.entries(e.brand_heldout_5fold.summary as Record<string, { mean: number; std: number }>).map(([k, v]) => [k.replace(/_/g, " "), `${v.mean} ± ${v.std}`])} />
           </Card>

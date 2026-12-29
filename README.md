@@ -25,7 +25,9 @@ confidence, honest abstention (INCONCLUSIVE) and explanations.
 ## Requirements
 
 * Python **3.11** (3.11.9 tested), Node.js **20.19+ or 22+** (24 tested), ~3 GB free disk.
-* CPU is enough (no GPU needed). Full training ≈ 45–60 min on a 4-core laptop.
+* CPU is enough (no GPU needed). Allow about 3 hours for the full pipeline on a 4-core laptop
+  (stage times measured on an Intel i5-1145G7 are in `docs/EXPERIMENTS.md`); `--skip-cnn`
+  skips the two CNNs.
 
 ## Setup — Windows (PowerShell)
 

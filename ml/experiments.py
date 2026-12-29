@@ -34,7 +34,7 @@ def best_classical() -> tuple[dict, object]:
 
 def calibrated(est, X, y, groups):
     cv = list(StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=config.SEED).split(X, y, groups))
-    return CalibratedClassifierCV(clone(est), method="sigmoid", cv=cv).fit(X, y)
+    return CalibratedClassifierCV(clone(est), method="sigmoid", cv=cv, n_jobs=-1).fit(X, y)
 
 
 def _summary(rows: list[dict], keys: list[str]) -> dict:

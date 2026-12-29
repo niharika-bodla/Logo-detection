@@ -152,7 +152,9 @@ def main():
                   " / ".join(pct(x["by_fake_type"].get(k)) for k in ("none", "rotate_30", "scale_0.8"))] for x in b["folds"]]))
         sm = b["summary"]
         w(f"\nMean ± std: macro-F1 {sm['macro_f1']['mean']} ± {sm['macro_f1']['std']}, balanced accuracy {sm['balanced_accuracy']['mean']} ± "
-          f"{sm['balanced_accuracy']['std']}, ROC-AUC {sm['roc_auc']['mean']} ± {sm['roc_auc']['std']} (main seen-brand test macro-F1: {ex['main_split_reference']['test_macro_f1']}).\n")
+          f"{sm['balanced_accuracy']['std']}, ROC-AUC {sm['roc_auc']['mean']} ± {sm['roc_auc']['std']} (main seen-brand test macro-F1: {ex['main_split_reference']['test_macro_f1']}).")
+        acc = {t: sum(x["by_fake_type"][t] for x in b["folds"]) / len(b["folds"]) for t in ("none", "rotate_30", "scale_0.8")}
+        w(f"Mean accuracy on unseen brands by image type: genuine {pct(acc['none'])}, rotated {pct(acc['rotate_30'])}, rescaled {pct(acc['scale_0.8'])}.\n")
         w("### Unseen manipulation type\n")
         w(table(["Setting", "Train n", "Test n", "Unseen-type detection", "Genuine specificity", "Macro-F1", "ROC-AUC"],
                 [[k.replace("__", " → "), v["n_train"], v["n_test"], pct(v["unseen_manipulation_detection_rate"]), pct(v["genuine_specificity"]), v["macro_f1"], f(v["roc_auc"])]
@@ -221,10 +223,10 @@ def main():
             w(f"![{name}](../ml/reports/figures/{name})\n")
     (config.ROOT / "docs" / "RESULTS.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("wrote docs/RESULTS.md")
-    write_model_card(cmp, sel, gate, rob, audit, splits)
+    write_model_card(cmp, sel, gate, rob, audit, splits, ex)
 
 
-def write_model_card(cmp, sel, gate, rob, audit, splits):
+def write_model_card(cmp, sel, gate, rob, audit, splits, ex):
     t, ci, s = sel["test"], sel["test_bootstrap_ci"], sel["test_selective"]
     sub = sel["test_subgroups"]["by_fake_type"]
     arch = {
@@ -251,6 +253,15 @@ def write_model_card(cmp, sel, gate, rob, audit, splits):
     deep_rule = f" or pretrained-feature distance > {gate['deep']['threshold']:.3f}" if gate.get("deep") else ""
     m, bt = splits["main"], splits["main"]["test"]["by_fake_type"]
     meta_bacc = audit["shortcut_probes_group_cv"]["metadata_width_height_bytes/logistic_regression"]["balanced_accuracy"]["mean"]
+    gen_note = manip_note = ""
+    if ex:
+        bs = ex["brand_heldout_5fold"]["summary"]["macro_f1"]
+        gen_note = (f" For the best classical model ({ex['model_family']}), macro-F1 on 5 brand-disjoint folds is {bs['mean']} ± {bs['std']} "
+                    f"versus {ex['main_split_reference']['test_macro_f1']} on the seen-brand test split (the CNNs were not re-trained per fold).")
+        rates = " and ".join(f"{pct(v['unseen_manipulation_detection_rate'], 0)} ({k.split('__')[0][6:]} → {k.split('__')[1][5:]})"
+                             for k, v in ex["manipulation_heldout"].items())
+        manip_note = (f"\n* A classical model trained on one manipulation type detects the other poorly: {rates} unseen-type detection "
+                      "(RESULTS.md §4). Other manipulations (recolouring, redrawn lettering, real counterfeits) were never tested.")
     probe_note = ""
     probe = (rob or {}).get("unseen_design_probe")
     if probe and sel["model_id"] in next(iter(probe["results"].values())):
@@ -310,7 +321,7 @@ max(P) < τ = {sel['abstention']['tau']} (chosen on validation: {sel['abstention
 {hyp}
 
 The test split mostly contains brands seen in training ({splits['test_brands_also_in_train']} of {m['test']['brands']}); unseen-brand results are in
-`docs/RESULTS.md` §4. The test set is small, so differences of a few images are within noise.
+`docs/RESULTS.md` §4.{gen_note} The test set is small, so differences of a few images are within noise.
 
 ## Robustness (SYNTHETIC set — not evidence of counterfeit detection)
 
@@ -326,7 +337,7 @@ The test split mostly contains brands seen in training ({splits['test_brands_als
 * Plain text or other simple logo-like drawings pass the input gate and are usually judged REAL_LIKE, which means only
   "no rotation/rescaling artifact found".
 * {audit['n_brands']} global brands only; other scripts, regions and small businesses are out of distribution.
-* Calibration holds on in-distribution data only: confident errors (P ≈ 0 or 1) are possible under shift.{probe_note}
+* Calibration holds on in-distribution data only: confident errors (P ≈ 0 or 1) are possible under shift.{manip_note}{probe_note}
 * Grad-CAM shows model attention, not proof of forgery.
 
 ## Ethical considerations

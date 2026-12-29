@@ -84,9 +84,43 @@ Does a transfer-learning CNN outperform the best engineered-feature scikit-learn
 * Discordant pairs: A right/B wrong = 7, B right/A wrong = 11; exact McNemar p = 0.480682.
 * Conclusion: the CI includes 0 and/or McNemar p ≥ 0.05: no statistically supported difference on this small test set.
 
-## 4. Generalisation experiments
+## 4. Generalisation experiments (best classical configuration: `hist_gradient_boosting`, denoise=True)
 
-Not run yet: `python -m ml.experiments`.
+### Unseen brands (5 brand-disjoint folds)
+
+| Fold | n | Accuracy | Balanced acc. | Macro-F1 | ROC-AUC | False-real rate | Genuine / rotated / rescaled acc. |
+|---|---|---|---|---|---|---|---|
+| 0 | 174 | 0.8621 | 0.819 | 0.8354 | 0.936 | 5.2% | 69.0% / 94.8% / 94.8% |
+| 1 | 168 | 0.8631 | 0.8438 | 0.8453 | 0.957 | 9.8% | 78.6% / 91.1% / 89.3% |
+| 2 | 168 | 0.875 | 0.8214 | 0.8459 | 0.941 | 1.8% | 66.1% / 100.0% / 96.4% |
+| 3 | 159 | 0.9182 | 0.9104 | 0.9084 | 0.969 | 6.6% | 88.7% / 94.3% / 92.5% |
+| 4 | 156 | 0.9167 | 0.9038 | 0.9058 | 0.974 | 5.8% | 86.5% / 96.2% / 92.3% |
+
+Mean ± std: macro-F1 0.8682 ± 0.032, balanced accuracy 0.8597 ± 0.0397, ROC-AUC 0.9555 ± 0.0151 (main seen-brand test macro-F1: 0.9259).
+Mean accuracy on unseen brands by image type: genuine 77.8%, rotated 95.3%, rescaled 93.1%.
+
+### Unseen manipulation type
+
+| Setting | Train n | Test n | Unseen-type detection | Genuine specificity | Macro-F1 | ROC-AUC |
+|---|---|---|---|---|---|---|
+| train_rotate_30 → test_scale_0.8 | 386 | 82 | 0.0% | 100.0% | 0.3333 | 0.528 |
+| train_scale_0.8 → test_rotate_30 | 386 | 82 | 21.9% | 87.8% | 0.4939 | 0.707 |
+
+### Feature-family ablation (validation)
+
+| Configuration | Features | Val macro-F1 | Val ROC-AUC | Val balanced acc. |
+|---|---|---|---|---|
+| all_features | 387 | 0.9268 | 0.983 | 0.9268 |
+| only_color | 35 | 0.7144 | 0.884 | 0.7073 |
+| only_edge | 5 | 0.7482 | 0.824 | 0.7317 |
+| only_hog | 324 | 0.6132 | 0.795 | 0.6098 |
+| only_shape | 13 | 0.5199 | 0.669 | 0.5427 |
+| only_texture | 10 | 0.7826 | 0.883 | 0.7744 |
+| without_color | 352 | 0.8771 | 0.964 | 0.8659 |
+| without_edge | 382 | 0.8771 | 0.953 | 0.8659 |
+| without_hog | 63 | 0.8874 | 0.963 | 0.878 |
+| without_shape | 374 | 0.9259 | 0.984 | 0.9207 |
+| without_texture | 377 | 0.9249 | 0.983 | 0.9146 |
 
 ### Denoising ablation
 
