@@ -59,7 +59,8 @@ export default function App() {
         Skip to content
       </a>
       <div className="min-h-screen lg:grid lg:grid-cols-[248px_minmax(0,1fr)]">
-        <aside className="no-print bg-navy-900 text-slate-200 lg:sticky lg:top-0 lg:h-screen">
+        <aside className="no-print bg-navy-900 text-slate-200">
+          <div className="lg:sticky lg:top-0">
           <div className="flex items-center gap-3 px-5 py-4">
             <svg viewBox="0 0 32 32" className="h-8 w-8 shrink-0" aria-hidden>
               <rect width="32" height="32" rx="7" fill="#12284a" />
@@ -88,6 +89,7 @@ export default function App() {
           <div className="hidden px-5 py-4 text-xs text-slate-400 lg:block">
             <StatusLine health={health.data} offline={!!health.error} />
             <p className="mt-3 leading-relaxed">Research prototype · Malla Reddy University · Data Science Batch 04</p>
+          </div>
           </div>
         </aside>
         <div className="min-w-0">

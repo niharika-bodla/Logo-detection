@@ -189,6 +189,19 @@ def test_unknown_route_is_json_404(client):
     assert r.status_code == 404 and r.json()["error"]["code"] == "HTTP_ERROR"
 
 
+@pytest.mark.skipif(not REAL_DATA, reason="real dataset not downloaded")
+def test_dataset_samples_cover_all_types_and_serve_images(client):
+    r = client.get("/api/v1/datasets/samples?split=test&per_type=2")
+    assert r.status_code == 200, r.text
+    samples = r.json()["samples"]
+    assert len(samples) == 6 and {s["fake_type"] for s in samples} == {"none", "rotate_30", "scale_0.8"}
+    assert all(s["split"] == "test" for s in samples)
+    img = client.get(samples[0]["url"])
+    assert img.status_code == 200 and img.content[:3] == b"\xff\xd8\xff"
+    assert client.get("/api/v1/datasets/samples/kfr-9999/image").status_code == 404
+    assert client.get("/api/v1/datasets/samples/not-an-id/image").status_code == 404
+
+
 # ------------------------------------------------------------------ real trained artifacts
 
 

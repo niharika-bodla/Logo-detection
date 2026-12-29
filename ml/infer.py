@@ -220,4 +220,6 @@ def analyze(data: bytes, registry: Registry, model_id: str | None = None, explai
         t = time.perf_counter()
         result["explanation"] = predictor.explain(dec.rgb, idx)
         timings["interpretation"] = _ms(t)
+    else:
+        result["explanation"] = {"available": False, "method": None, "note": "Explanation not requested."}
     return result

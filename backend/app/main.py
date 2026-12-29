@@ -85,7 +85,13 @@ def fail(status: int, code: str, message: str) -> HTTPException:
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    app.state.registry = Registry()
+    reg = Registry()
+    if reg.ready:
+        try:  # verify the artifact checksum and warm the default model at startup
+            reg.get()
+        except ArtifactError:
+            pass  # requests will fail closed with 503 MODEL_UNAVAILABLE
+    app.state.registry = reg
     yield
 
 
@@ -333,7 +339,8 @@ def dataset_samples(split: str = "test", per_type: int = 4):
 
     df = pd.read_csv(split_path)
     df = df[df.split == split] if split in ("train", "val", "test") else df
-    picks = df.groupby("fake_type", group_keys=False).apply(lambda g: g.sample(min(len(g), max(1, min(per_type, 12))), random_state=config.SEED))
+    n = min(max(1, min(per_type, 12)), int(df.groupby("fake_type").size().min()))
+    picks = df.groupby("fake_type").sample(n=n, random_state=config.SEED)
     return {
         "note": "Sample data from the Kaggle Fake/Real Logo dataset (CC0 listing). Test-split samples were never used for training or tuning.",
         "samples": [
