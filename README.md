@@ -79,7 +79,7 @@ and run `python scripts/download_datasets.py --from-zip path/to/archive.zip`.
 
 ```bash
 python scripts/run_all.py              # audit -> split -> classical -> CNN -> evaluate -> experiments -> docs/RESULTS.md
-python scripts/run_all.py --skip-cnn   # classical track only (~15 min)
+python scripts/run_all.py --skip-cnn   # skips the two CNNs (the experiments step still runs and is the slowest)
 ```
 
 Step by step (same commands on every OS):
