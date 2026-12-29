@@ -1,0 +1,814 @@
+{
+  "model_id": "dummy_majority",
+  "display_name": "Dummy (majority class)",
+  "family": "classical",
+  "status": "trained",
+  "trained_utc": "2026-12-29T06:15:03+00:00",
+  "version": "dummy_majority-20261229-95ce0cfa",
+  "artifact": "classical_dummy_majority.joblib",
+  "artifact_sha256": "95ce0cfa44b18de2164bc5f195dc79f012db1cb132525a9a5bf26821ed625b86",
+  "dataset_id": "kaggle:prosperchuks/fakereal-logo-detection-dataset@v5",
+  "input": "letterboxed 128px RGB canvas -> 387 handcrafted features",
+  "feature_groups": {
+    "color": 35,
+    "edge": 5,
+    "hog": 324,
+    "shape": 13,
+    "texture": 10
+  },
+  "use_denoise": false,
+  "best_params": {},
+  "cv_train_only": {
+    "f1_macro": {
+      "mean": 0.4,
+      "std": 0.0
+    },
+    "balanced_accuracy": {
+      "mean": 0.5,
+      "std": 0.0
+    },
+    "accuracy": {
+      "mean": 0.6667,
+      "std": 0.0
+    },
+    "roc_auc": {
+      "mean": 0.5,
+      "std": 0.0
+    },
+    "folds": 5,
+    "splitter": "StratifiedGroupKFold(group_id)"
+  },
+  "calibration": "none (baseline)",
+  "confidence_is_calibrated": false,
+  "train_time_s": 0.04,
+  "latency_ms": {
+    "median": 3.627,
+    "p95": 4.835,
+    "n": 30
+  },
+  "model_size_kb": 4.7,
+  "n_parameters": null,
+  "peak_rss_mb": 0.0,
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26340-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "cpu_count": 8,
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "opencv": "4.14.0"
+  },
+  "abstention": {
+    "tau": 0.9,
+    "target_reached": false,
+    "rule": "smallest tau in [0.6, 0.99] with validation selective accuracy >= 0.95"
+  },
+  "validation": {
+    "n": 123,
+    "decision_threshold_p_fake": 0.5,
+    "accuracy": 0.6667,
+    "balanced_accuracy": 0.5,
+    "per_class": {
+      "real": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 41
+      },
+      "fake": {
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 82
+      }
+    },
+    "macro_precision": 0.3333,
+    "macro_recall": 0.5,
+    "macro_f1": 0.4,
+    "weighted_f1": 0.5333,
+    "confusion_matrix": {
+      "labels": [
+        "real",
+        "fake"
+      ],
+      "rows_true_cols_pred": [
+        [
+          0,
+          41
+        ],
+        [
+          0,
+          82
+        ]
+      ]
+    },
+    "false_real": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "false_fake": {
+      "count": 41,
+      "rate": 1.0
+    },
+    "brier": 0.3333,
+    "reliability": {
+      "bins": [
+        {
+          "bin": 9,
+          "mean_predicted_fake": 1.0,
+          "fraction_fake": 0.6667,
+          "count": 123
+        }
+      ],
+      "ece": 0.3333,
+      "n_bins": 10
+    },
+    "roc_auc": 0.5,
+    "pr_auc": 0.6667,
+    "roc_curve": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "threshold": 1.0
+      },
+      {
+        "x": 1.0,
+        "y": 1.0,
+        "threshold": 1.0
+      }
+    ],
+    "pr_curve": [
+      {
+        "x": 0.0,
+        "y": 1.0,
+        "threshold": 1.0
+      },
+      {
+        "x": 1.0,
+        "y": 0.6667,
+        "threshold": null
+      }
+    ]
+  },
+  "validation_selective": {
+    "tau": 0.9,
+    "coverage": 1.0,
+    "n_inconclusive": 0,
+    "selective_accuracy": 0.6667,
+    "accuracy_without_abstention": 0.6667,
+    "false_real_after_abstention": 0,
+    "risk_coverage_curve": [
+      {
+        "tau": 0.5,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.525,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.55,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.575,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.6,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.625,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.65,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.675,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.7,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.725,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.75,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.775,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.8,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.825,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.85,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.875,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.9,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.925,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.95,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.975,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 1.0,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      }
+    ]
+  },
+  "test": {
+    "n": 123,
+    "decision_threshold_p_fake": 0.5,
+    "accuracy": 0.6667,
+    "balanced_accuracy": 0.5,
+    "per_class": {
+      "real": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 41
+      },
+      "fake": {
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 82
+      }
+    },
+    "macro_precision": 0.3333,
+    "macro_recall": 0.5,
+    "macro_f1": 0.4,
+    "weighted_f1": 0.5333,
+    "confusion_matrix": {
+      "labels": [
+        "real",
+        "fake"
+      ],
+      "rows_true_cols_pred": [
+        [
+          0,
+          41
+        ],
+        [
+          0,
+          82
+        ]
+      ]
+    },
+    "false_real": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "false_fake": {
+      "count": 41,
+      "rate": 1.0
+    },
+    "brier": 0.3333,
+    "reliability": {
+      "bins": [
+        {
+          "bin": 9,
+          "mean_predicted_fake": 1.0,
+          "fraction_fake": 0.6667,
+          "count": 123
+        }
+      ],
+      "ece": 0.3333,
+      "n_bins": 10
+    },
+    "roc_auc": 0.5,
+    "pr_auc": 0.6667,
+    "roc_curve": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "threshold": 1.0
+      },
+      {
+        "x": 1.0,
+        "y": 1.0,
+        "threshold": 1.0
+      }
+    ],
+    "pr_curve": [
+      {
+        "x": 0.0,
+        "y": 1.0,
+        "threshold": 1.0
+      },
+      {
+        "x": 1.0,
+        "y": 0.6667,
+        "threshold": null
+      }
+    ]
+  },
+  "test_bootstrap_ci": {
+    "accuracy": {
+      "low": 0.6667,
+      "high": 0.6667
+    },
+    "balanced_accuracy": {
+      "low": 0.5,
+      "high": 0.5
+    },
+    "macro_f1": {
+      "low": 0.4,
+      "high": 0.4
+    },
+    "false_real_rate": {
+      "low": 0.0,
+      "high": 0.0
+    },
+    "roc_auc": {
+      "low": 0.5,
+      "high": 0.5
+    },
+    "n_boot": 1000,
+    "n_groups": 33,
+    "method": "percentile, group resampling"
+  },
+  "test_selective": {
+    "tau": 0.9,
+    "coverage": 1.0,
+    "n_inconclusive": 0,
+    "selective_accuracy": 0.6667,
+    "accuracy_without_abstention": 0.6667,
+    "false_real_after_abstention": 0,
+    "risk_coverage_curve": [
+      {
+        "tau": 0.5,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.525,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.55,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.575,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.6,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.625,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.65,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.675,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.7,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.725,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.75,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.775,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.8,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.825,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.85,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.875,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.9,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.925,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.95,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 0.975,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      },
+      {
+        "tau": 1.0,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6667
+      }
+    ]
+  },
+  "test_subgroups": {
+    "by_fake_type": {
+      "none": {
+        "n": 41,
+        "accuracy": 0.0,
+        "meaning": "specificity (real kept real)"
+      },
+      "rotate_30": {
+        "n": 41,
+        "accuracy": 1.0,
+        "meaning": "detection rate (fake flagged fake)"
+      },
+      "scale_0.8": {
+        "n": 41,
+        "accuracy": 1.0,
+        "meaning": "detection rate (fake flagged fake)"
+      }
+    },
+    "brands_with_errors": [
+      {
+        "brand": "Amazon",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Apple",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "BMW",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Bic",
+        "n": 9,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Cadbury",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Chevrolet",
+        "n": 9,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Chrome",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Cowbell",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Dominos",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Gillette",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Google",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Honda",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Krisspy Kreme",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Lays",
+        "n": 9,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Lipton",
+        "n": 6,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "MnM",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Mtn",
+        "n": 9,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Mtn dew",
+        "n": 6,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Nutella",
+        "n": 9,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Peak milk",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Pepsi",
+        "n": 6,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Puma",
+        "n": 6,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Reebok",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Rolex",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Samsung",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Tesla",
+        "n": 6,
+        "accuracy": 0.6667
+      }
+    ],
+    "n_brands": 26
+  },
+  "validation_subgroups": {
+    "by_fake_type": {
+      "none": {
+        "n": 41,
+        "accuracy": 0.0,
+        "meaning": "specificity (real kept real)"
+      },
+      "rotate_30": {
+        "n": 41,
+        "accuracy": 1.0,
+        "meaning": "detection rate (fake flagged fake)"
+      },
+      "scale_0.8": {
+        "n": 41,
+        "accuracy": 1.0,
+        "meaning": "detection rate (fake flagged fake)"
+      }
+    },
+    "brands_with_errors": [
+      {
+        "brand": "Adidas",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Android",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Ariel",
+        "n": 9,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "BMW",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Bic",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Cadbury",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Chrome",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Coca Cola",
+        "n": 12,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Fila",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Gillette",
+        "n": 9,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Goya oil",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Heinz",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Levis",
+        "n": 6,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Lg",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "McDonald",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Microsoft",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Mtn",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Mtn dew",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Netflix",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Nutella",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Oral b",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Peak milk",
+        "n": 6,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Pepsi",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "PlayStation",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Pringles",
+        "n": 6,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Reebok",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Rolex",
+        "n": 3,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Samsung",
+        "n": 6,
+        "accuracy": 0.6667
+      },
+      {
+        "brand": "Tesla",
+        "n": 6,
+        "accuracy": 0.6667
+      }
+    ],
+    "n_brands": 29
+  }
+}

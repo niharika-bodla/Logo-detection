@@ -1,0 +1,133 @@
+{
+  "k": 5,
+  "threshold": 25.60759925842285,
+  "calibration_scores_summary": {
+    "p50": 18.397,
+    "p95": 24.073,
+    "p99": 25.608,
+    "max": 27.39
+  },
+  "blur_floor": 3.4122619163244963,
+  "reference_stats": {
+    "real": {
+      "edge_density": {
+        "p5": 0.0292,
+        "p50": 0.0753,
+        "p95": 0.174
+      },
+      "sharpness_log_laplacian_var": {
+        "p5": 4.774,
+        "p50": 6.255,
+        "p95": 7.2366
+      },
+      "colorfulness": {
+        "p5": 0.0,
+        "p50": 61.74,
+        "p95": 136.502
+      },
+      "dominant_hue_degrees": {
+        "p5": 3.2,
+        "p50": 200.0,
+        "p95": 350.0
+      },
+      "foreground_ratio": {
+        "p5": 0.0924,
+        "p50": 0.2296,
+        "p95": 0.5431
+      },
+      "n_contours": {
+        "p5": 1.0,
+        "p50": 3.0,
+        "p95": 17.0
+      },
+      "solidity": {
+        "p5": 0.3639,
+        "p50": 0.7978,
+        "p95": 0.9924
+      },
+      "circularity": {
+        "p5": 0.0643,
+        "p50": 0.3228,
+        "p95": 0.8561
+      },
+      "corner_darkness": {
+        "p5": 0.0,
+        "p50": 243.0,
+        "p95": 255.0
+      }
+    },
+    "fake": {
+      "edge_density": {
+        "p5": 0.0294,
+        "p50": 0.0803,
+        "p95": 0.1689
+      },
+      "sharpness_log_laplacian_var": {
+        "p5": 4.2135,
+        "p50": 5.719,
+        "p95": 6.804
+      },
+      "colorfulness": {
+        "p5": 0.0,
+        "p50": 56.4,
+        "p95": 126.515
+      },
+      "dominant_hue_degrees": {
+        "p5": 2.0,
+        "p50": 202.0,
+        "p95": 350.0
+      },
+      "foreground_ratio": {
+        "p5": 0.1021,
+        "p50": 0.3162,
+        "p95": 0.7527
+      },
+      "n_contours": {
+        "p5": 1.0,
+        "p50": 2.0,
+        "p95": 15.0
+      },
+      "solidity": {
+        "p5": 0.3977,
+        "p50": 0.8959,
+        "p95": 0.9931
+      },
+      "circularity": {
+        "p5": 0.0749,
+        "p50": 0.437,
+        "p95": 0.862
+      },
+      "corner_darkness": {
+        "p5": 0.0,
+        "p50": 0.3,
+        "p95": 255.0
+      }
+    }
+  },
+  "method": "mean Euclidean distance to 5 nearest training images (standardized handcrafted features)",
+  "in_distribution_check": {
+    "test": {
+      "flagged_out_of_distribution": 2,
+      "n": 123
+    }
+  },
+  "artifact": "ood_knn.joblib",
+  "artifact_sha256": "83dd545812d43c9f2cc42ee09959b834624f2218877cecad5b1cac895f4b6b92",
+  "deep": {
+    "k": 5,
+    "threshold": 0.8832831978797913,
+    "calibration_scores_summary": {
+      "p50": 0.668,
+      "p95": 0.809,
+      "p99": 0.883,
+      "max": 0.904
+    },
+    "test_flagged": {
+      "flagged_out_of_distribution": 0,
+      "n": 123
+    },
+    "artifact": "gate_embedder.pt",
+    "artifact_sha256": "2d4f358d586f867b0068063806f114b1eb34b05dcf7fe3757833b1a7b9c31b2e",
+    "method": "mean Euclidean distance to 5 nearest training images (L2-normalised frozen ImageNet MobileNetV3-Small embeddings, 224 px)"
+  }
+}

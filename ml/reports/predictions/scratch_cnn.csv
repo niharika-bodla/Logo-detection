@@ -1,0 +1,247 @@
+image_id,group_id,split,y_true,p_fake
+kfr-0001,Adidas/000002,val,1,1.0
+kfr-0006,Adidas/000002,val,1,1.0
+kfr-0024,Android/000005,val,1,1.0
+kfr-0029,Android/000005,val,1,1.0
+kfr-0040,Ariel/000001,val,1,1.0
+kfr-0041,Ariel/000002,val,1,1.0
+kfr-0042,Ariel/000002,val,1,1.0
+kfr-0043,Ariel/000001,val,1,1.0
+kfr-0044,Ariel/000002,val,1,1.0
+kfr-0045,Ariel/000002,val,1,1.0
+kfr-0049,Bic/000004,val,1,0.99999976
+kfr-0054,Bic/000004,val,1,0.99999535
+kfr-0056,BMW/000001,val,1,0.94460446
+kfr-0060,BMW/000001,val,1,0.77315116
+kfr-0075,Cadbury/000004,val,1,1.0
+kfr-0079,Cadbury/000004,val,1,0.99999917
+kfr-0093,Chrome/000004,val,1,1.0
+kfr-0098,Chrome/000004,val,1,0.9999889
+kfr-0100,Coca Cola/000001,val,1,0.99998915
+kfr-0101,Coca Cola/000003,val,1,1.0
+kfr-0102,Coca Cola/000003,val,1,1.0
+kfr-0103,Coca Cola/000005,val,1,1.0
+kfr-0104,Coca Cola/000001,val,1,0.99998546
+kfr-0105,Coca Cola/000003,val,1,0.9999995
+kfr-0106,Coca Cola/000003,val,1,1.0
+kfr-0107,Coca Cola/000005,val,1,0.99932945
+kfr-0123,Fila/000002,val,1,1.0
+kfr-0128,Fila/000002,val,1,1.0
+kfr-0132,Gillette/000001,val,1,1.0
+kfr-0135,Gillette/000004,val,1,1.0
+kfr-0136,Gillette/000005,val,1,0.999995
+kfr-0137,Gillette/000001,val,1,0.9998173
+kfr-0140,Gillette/000004,val,1,0.9997733
+kfr-0141,Gillette/000005,val,1,0.9999987
+kfr-0154,Goya oil/000003,val,1,1.0
+kfr-0157,Goya oil/000003,val,1,1.0
+kfr-0169,Heinz/000002,val,1,1.0
+kfr-0174,Heinz/000002,val,1,0.9993112
+kfr-0248,Levis/000003,val,1,1.0
+kfr-0249,Levis/000003,val,1,1.0
+kfr-0252,Levis/000003,val,1,1.0
+kfr-0253,Levis/000003,val,1,1.0
+kfr-0257,Lg/000005,val,1,1.0
+kfr-0261,Lg/000005,val,1,1.0
+kfr-0287,McDonald/000002,val,1,1.0
+kfr-0292,McDonald/000002,val,1,1.0
+kfr-0304,Microsoft/000001,val,1,0.48654374
+kfr-0308,Microsoft/000001,val,1,0.9995765
+kfr-0323,Mtn/000005,val,1,1.0
+kfr-0327,Mtn/000005,val,1,0.76354355
+kfr-0328,Mtn dew/000001,val,1,0.9479904
+kfr-0333,Mtn dew/000001,val,1,0.9999573
+kfr-0375,Netflix/000005,val,1,0.9999534
+kfr-0379,Netflix/000005,val,1,0.9156867
+kfr-0390,Nutella/000003,val,1,1.0
+kfr-0394,Nutella/000003,val,1,1.0
+kfr-0399,Oral b/000004,val,1,1.0
+kfr-0404,Oral b/000004,val,1,0.9999627
+kfr-0421,Peak milk/000002,val,1,1.0
+kfr-0424,Peak milk/000005,val,1,0.9999999
+kfr-0426,Peak milk/000002,val,1,1.0
+kfr-0429,Peak milk/000005,val,1,1.0
+kfr-0433,Pepsi/000005,val,1,1.0
+kfr-0437,Pepsi/000005,val,1,1.0
+kfr-0440,PlayStation/000003,val,1,0.9661601
+kfr-0445,PlayStation/000003,val,1,0.31736815
+kfr-0448,Pringles/000001,val,1,0.9999857
+kfr-0450,Pringles/000004,val,1,0.9988543
+kfr-0452,Pringles/000001,val,1,0.9999517
+kfr-0454,Pringles/000004,val,1,0.99896455
+kfr-0464,Reebok/000004,val,1,1.0
+kfr-0468,Reebok/000004,val,1,1.0
+kfr-0470,Rolex/000001,val,1,1.0
+kfr-0474,Rolex/000001,val,1,0.99999976
+kfr-0478,Samsung/000001,val,1,1.0
+kfr-0479,Samsung/000002,val,1,1.0
+kfr-0482,Samsung/000001,val,1,0.9981982
+kfr-0483,Samsung/000002,val,1,0.9999995
+kfr-0506,Tesla/000003,val,1,1.0
+kfr-0508,Tesla/000005,val,1,0.99999416
+kfr-0511,Tesla/000003,val,1,1.0
+kfr-0513,Tesla/000005,val,1,1.0
+kfr-0551,Adidas/000002,val,0,0.08059883
+kfr-0564,Android/000005,val,0,6.320023e-08
+kfr-0570,Ariel/000001,val,0,3.0452367e-07
+kfr-0571,Ariel/000002,val,0,1.03661225e-10
+kfr-0572,Ariel/000002,val,0,1.2131414e-10
+kfr-0576,Bic/000004,val,0,1.7869773e-07
+kfr-0578,BMW/000001,val,0,8.0499153e-25
+kfr-0589,Cadbury/000004,val,0,2.4762614e-06
+kfr-0598,Chrome/000004,val,0,0.000987744
+kfr-0600,Coca Cola/000001,val,0,2.439204e-12
+kfr-0601,Coca Cola/000003,val,0,3.234028e-16
+kfr-0602,Coca Cola/000003,val,0,4.061662e-15
+kfr-0603,Coca Cola/000005,val,0,1.5391642e-16
+kfr-0612,Fila/000002,val,0,1.1016942e-08
+kfr-0616,Gillette/000001,val,0,1.2001615e-09
+kfr-0619,Gillette/000004,val,0,1.6474598e-20
+kfr-0620,Gillette/000005,val,0,5.6143783e-14
+kfr-0628,Goya oil/000003,val,0,1.0103742e-07
+kfr-0635,Heinz/000002,val,0,0.00042233753
+kfr-0675,Levis/000003,val,0,4.373588e-08
+kfr-0676,Levis/000003,val,0,2.8305466e-08
+kfr-0680,Lg/000005,val,0,7.3739464e-08
+kfr-0694,McDonald/000002,val,0,5.528448e-07
+kfr-0702,Microsoft/000001,val,0,1.4654336e-14
+kfr-0713,Mtn/000005,val,0,1.869107e-09
+kfr-0714,Mtn dew/000001,val,0,6.31586e-14
+kfr-0739,Netflix/000005,val,0,7.2173567e-10
+kfr-0746,Nutella/000003,val,0,3.0023333e-08
+kfr-0751,Oral b/000004,val,0,4.037097e-17
+kfr-0761,Peak milk/000002,val,0,0.00239411
+kfr-0764,Peak milk/000005,val,0,0.00010246699
+kfr-0768,Pepsi/000005,val,0,6.426839e-08
+kfr-0771,PlayStation/000003,val,0,0.0063575734
+kfr-0774,Pringles/000001,val,0,1.5312173e-16
+kfr-0776,Pringles/000004,val,0,3.3704335e-09
+kfr-0783,Reebok/000004,val,0,1.704912e-05
+kfr-0785,Rolex/000001,val,0,8.445195e-09
+kfr-0789,Samsung/000001,val,0,2.1165633e-08
+kfr-0790,Samsung/000002,val,0,6.541583e-07
+kfr-0804,Tesla/000003,val,0,0.76932305
+kfr-0806,Tesla/000005,val,0,4.8897495e-05
+kfr-0012,Amazon/000003,test,1,1.0
+kfr-0017,Amazon/000003,test,1,1.0
+kfr-0034,Apple/000005,test,1,1.0
+kfr-0039,Apple/000005,test,1,1.0
+kfr-0047,Bic/000002,test,1,1.0
+kfr-0048,Bic/000002,test,1,1.0
+kfr-0050,Bic/000002,test,1,1.0
+kfr-0052,Bic/000002,test,1,1.0
+kfr-0053,Bic/000002,test,1,0.9999951
+kfr-0055,Bic/000002,test,1,1.0
+kfr-0058,BMW/000004,test,1,1.0
+kfr-0062,BMW/000004,test,1,1.0
+kfr-0074,Cadbury/000003,test,1,0.29774475
+kfr-0078,Cadbury/000003,test,1,0.99753284
+kfr-0082,Chevrolet/000003,test,1,1.0
+kfr-0083,Chevrolet/000004,test,1,1.0
+kfr-0084,Chevrolet/000005,test,1,1.0
+kfr-0087,Chevrolet/000003,test,1,0.99855
+kfr-0088,Chevrolet/000004,test,1,0.99916875
+kfr-0089,Chevrolet/000005,test,1,0.012551857
+kfr-0094,Chrome/000005,test,1,1.0
+kfr-0099,Chrome/000005,test,1,0.88238573
+kfr-0110,Cowbell/000003,test,1,9.2949835e-05
+kfr-0113,Cowbell/000003,test,1,0.9980013
+kfr-0115,Dominos/000002,test,1,0.999982
+kfr-0119,Dominos/000002,test,1,1.0
+kfr-0133,Gillette/000002,test,1,0.9991454
+kfr-0138,Gillette/000002,test,1,0.9999578
+kfr-0144,Google/000003,test,1,0.9997671
+kfr-0149,Google/000003,test,1,0.46606058
+kfr-0178,Honda/000001,test,1,1.0
+kfr-0182,Honda/000001,test,1,0.97904885
+kfr-0227,Krisspy Kreme/000002,test,1,0.99998784
+kfr-0232,Krisspy Kreme/000002,test,1,0.85930794
+kfr-0237,Lays/000002,test,1,1.0
+kfr-0238,Lays/000002,test,1,1.0
+kfr-0240,Lays/000002,test,1,1.0
+kfr-0242,Lays/000002,test,1,1.0
+kfr-0243,Lays/000002,test,1,1.0
+kfr-0245,Lays/000002,test,1,1.0
+kfr-0262,Lipton/000001,test,1,1.0
+kfr-0265,Lipton/000005,test,1,1.0
+kfr-0266,Lipton/000001,test,1,0.9999956
+kfr-0269,Lipton/000005,test,1,1.0
+kfr-0315,MnM/000004,test,1,1.0
+kfr-0319,MnM/000004,test,1,1.0
+kfr-0320,Mtn/000001,test,1,1.0
+kfr-0321,Mtn/000001,test,1,1.0
+kfr-0322,Mtn/000004,test,1,1.0
+kfr-0324,Mtn/000001,test,1,0.98751897
+kfr-0325,Mtn/000001,test,1,0.9977896
+kfr-0326,Mtn/000004,test,1,0.9995925
+kfr-0330,Mtn dew/000003,test,1,0.99999964
+kfr-0331,Mtn dew/000003,test,1,0.99999976
+kfr-0335,Mtn dew/000003,test,1,1.0
+kfr-0336,Mtn dew/000003,test,1,1.0
+kfr-0388,Nutella/000001,test,1,1.0
+kfr-0389,Nutella/000001,test,1,1.0
+kfr-0391,Nutella/000001,test,1,1.0
+kfr-0392,Nutella/000001,test,1,0.9999999
+kfr-0393,Nutella/000001,test,1,0.99999905
+kfr-0395,Nutella/000001,test,1,0.99999785
+kfr-0420,Peak milk/000001,test,1,0.99999976
+kfr-0425,Peak milk/000001,test,1,1.0
+kfr-0431,Pepsi/000002,test,1,0.0044885
+kfr-0432,Pepsi/000004,test,1,1.0
+kfr-0435,Pepsi/000002,test,1,0.7345306
+kfr-0436,Pepsi/000004,test,1,1.0
+kfr-0457,Puma/000002,test,1,0.9999999
+kfr-0458,Puma/000005,test,1,1.0
+kfr-0460,Puma/000002,test,1,0.9999958
+kfr-0461,Puma/000005,test,1,0.9984187
+kfr-0462,Reebok/000002,test,1,1.0
+kfr-0466,Reebok/000002,test,1,1.0
+kfr-0473,Rolex/000004,test,1,0.9988167
+kfr-0477,Rolex/000004,test,1,0.99994195
+kfr-0480,Samsung/000004,test,1,1.0
+kfr-0484,Samsung/000004,test,1,0.4694152
+kfr-0504,Tesla/000001,test,1,1.0
+kfr-0507,Tesla/000004,test,1,0.9999999
+kfr-0509,Tesla/000001,test,1,0.9999987
+kfr-0512,Tesla/000004,test,1,0.999998
+kfr-0557,Amazon/000003,test,0,0.004628426
+kfr-0569,Apple/000005,test,0,2.295809e-11
+kfr-0574,Bic/000002,test,0,5.3450744e-20
+kfr-0575,Bic/000002,test,0,4.0813925e-20
+kfr-0577,Bic/000002,test,0,1.2507345e-17
+kfr-0580,BMW/000004,test,0,1.1708469e-05
+kfr-0588,Cadbury/000003,test,0,8.988904e-16
+kfr-0592,Chevrolet/000003,test,0,2.562466e-10
+kfr-0593,Chevrolet/000004,test,0,0.0075212265
+kfr-0594,Chevrolet/000005,test,0,1.69677e-19
+kfr-0599,Chrome/000005,test,0,0.0011952718
+kfr-0606,Cowbell/000003,test,0,1.4672256e-15
+kfr-0608,Dominos/000002,test,0,5.861908e-14
+kfr-0617,Gillette/000002,test,0,0.5749834
+kfr-0623,Google/000003,test,0,2.3743185e-10
+kfr-0639,Honda/000001,test,0,1.2481576e-22
+kfr-0664,Krisspy Kreme/000002,test,0,2.0093415e-08
+kfr-0669,Lays/000002,test,0,1.9937407e-10
+kfr-0670,Lays/000002,test,0,2.1009634e-10
+kfr-0672,Lays/000002,test,0,2.6084995e-10
+kfr-0681,Lipton/000001,test,0,7.1652677e-16
+kfr-0684,Lipton/000005,test,0,2.6812228e-11
+kfr-0709,MnM/000004,test,0,6.6551912e-15
+kfr-0710,Mtn/000001,test,0,1.11292475e-10
+kfr-0711,Mtn/000001,test,0,2.881734e-10
+kfr-0712,Mtn/000004,test,0,5.537181e-10
+kfr-0716,Mtn dew/000003,test,0,0.00051898323
+kfr-0717,Mtn dew/000003,test,0,0.12342756
+kfr-0744,Nutella/000001,test,0,1.1644646e-12
+kfr-0745,Nutella/000001,test,0,6.6707024e-13
+kfr-0747,Nutella/000001,test,0,3.0145192e-13
+kfr-0760,Peak milk/000001,test,0,9.1421454e-10
+kfr-0766,Pepsi/000002,test,0,6.711441e-20
+kfr-0767,Pepsi/000004,test,0,3.470467e-08
+kfr-0779,Puma/000002,test,0,0.032594323
+kfr-0780,Puma/000005,test,0,1.3217311e-22
+kfr-0781,Reebok/000002,test,0,1.3315227e-12
+kfr-0788,Rolex/000004,test,0,0.00013518908
+kfr-0791,Samsung/000004,test,0,3.0828204e-07
+kfr-0802,Tesla/000001,test,0,8.978998e-05
+kfr-0805,Tesla/000004,test,0,1.2933211e-05

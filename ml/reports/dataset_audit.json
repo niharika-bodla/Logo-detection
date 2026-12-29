@@ -1,0 +1,654 @@
+{
+  "dataset_id": "kaggle:prosperchuks/fakereal-logo-detection-dataset@v5",
+  "n_files": 825,
+  "n_valid": 825,
+  "validation_status_counts": {
+    "ok": 825
+  },
+  "file_mapping_rows": 825,
+  "file_mapping_duplicate_rows": 0,
+  "file_mapping_paths_without_file": [],
+  "folder_label_disagreements": 0,
+  "brand_name_differs_from_folder": [],
+  "label_mapping": {
+    "Genuine": "real",
+    "Fake": "fake",
+    "positive_class": "fake"
+  },
+  "class_counts": {
+    "fake": 550,
+    "real": 275
+  },
+  "fake_type_counts": {
+    "rotate_30": 275,
+    "scale_0.8": 275,
+    "none": 275
+  },
+  "imbalance_ratio_fake_to_real": 2.0,
+  "n_brands": 63,
+  "images_per_brand": {
+    "n": 63,
+    "min": 9.0,
+    "p5": 9.0,
+    "median": 12.0,
+    "p95": 15.0,
+    "max": 15.0,
+    "mean": 13.095
+  },
+  "genuine_images_per_brand": {
+    "n": 63,
+    "min": 3.0,
+    "p5": 3.0,
+    "median": 4.0,
+    "p95": 5.0,
+    "max": 5.0,
+    "mean": 4.365
+  },
+  "formats": {
+    "JPEG": 825
+  },
+  "modes": {
+    "RGB": 825
+  },
+  "with_alpha": 0,
+  "with_exif": 0,
+  "with_tagline_text": 813,
+  "sizes_by_fake_type": [
+    {
+      "fake_type": "none",
+      "width": 70,
+      "height": 70,
+      "count": 275
+    },
+    {
+      "fake_type": "rotate_30",
+      "width": 70,
+      "height": 70,
+      "count": 275
+    },
+    {
+      "fake_type": "scale_0.8",
+      "width": 56,
+      "height": 56,
+      "count": 275
+    }
+  ],
+  "aspect_ratios": {
+    "1.0": 825
+  },
+  "exact_duplicate_sets": [
+    [
+      "output/YouTube/000003.jpg",
+      "output/YouTube/000005.jpg"
+    ],
+    [
+      "genLogoOutput/YouTube/000003.jpg",
+      "genLogoOutput/YouTube/000005.jpg"
+    ],
+    [
+      "genLogoOutput/YouTube/scal_000003.jpg",
+      "genLogoOutput/YouTube/scal_000005.jpg"
+    ]
+  ],
+  "exact_duplicates_across_labels": [],
+  "duplicates": {
+    "thresholds": {
+      "phash_max": 10,
+      "dhash_max": 10,
+      "bits": 64
+    },
+    "hash_matches_across_sources_any_type": 233,
+    "genuine_near_duplicate_pairs": 46,
+    "genuine_near_duplicate_pairs_cross_brand": 0,
+    "genuine_near_duplicate_examples": [
+      {
+        "a": "output/Amazon/000001.jpg",
+        "b": "output/Amazon/000002.jpg",
+        "phash_dist": 10,
+        "dhash_dist": 5
+      },
+      {
+        "a": "output/Amazon/000001.jpg",
+        "b": "output/Amazon/000004.jpg",
+        "phash_dist": 8,
+        "dhash_dist": 7
+      },
+      {
+        "a": "output/Android/000001.jpg",
+        "b": "output/Android/000004.jpg",
+        "phash_dist": 10,
+        "dhash_dist": 8
+      },
+      {
+        "a": "output/Apple/000001.jpg",
+        "b": "output/Apple/000002.jpg",
+        "phash_dist": 10,
+        "dhash_dist": 8
+      },
+      {
+        "a": "output/Apple/000001.jpg",
+        "b": "output/Apple/000004.jpg",
+        "phash_dist": 10,
+        "dhash_dist": 5
+      },
+      {
+        "a": "output/Ariel/000002.jpg",
+        "b": "output/Ariel/000005.jpg",
+        "phash_dist": 2,
+        "dhash_dist": 0
+      },
+      {
+        "a": "output/Bic/000002.jpg",
+        "b": "output/Bic/000005.jpg",
+        "phash_dist": 10,
+        "dhash_dist": 10
+      },
+      {
+        "a": "output/Bic/000003.jpg",
+        "b": "output/Bic/000005.jpg",
+        "phash_dist": 10,
+        "dhash_dist": 9
+      },
+      {
+        "a": "output/Coca Cola/000003.jpg",
+        "b": "output/Coca Cola/000004.jpg",
+        "phash_dist": 4,
+        "dhash_dist": 7
+      },
+      {
+        "a": "output/Heinz/000001.jpg",
+        "b": "output/Heinz/000003.jpg",
+        "phash_dist": 2,
+        "dhash_dist": 3
+      },
+      {
+        "a": "output/Heinz/000001.jpg",
+        "b": "output/Heinz/000004.jpg",
+        "phash_dist": 2,
+        "dhash_dist": 4
+      },
+      {
+        "a": "output/Heinz/000001.jpg",
+        "b": "output/Heinz/000005.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 1
+      },
+      {
+        "a": "output/Heinz/000003.jpg",
+        "b": "output/Heinz/000004.jpg",
+        "phash_dist": 2,
+        "dhash_dist": 3
+      },
+      {
+        "a": "output/Heinz/000003.jpg",
+        "b": "output/Heinz/000005.jpg",
+        "phash_dist": 2,
+        "dhash_dist": 2
+      },
+      {
+        "a": "output/Heinz/000004.jpg",
+        "b": "output/Heinz/000005.jpg",
+        "phash_dist": 2,
+        "dhash_dist": 3
+      },
+      {
+        "a": "output/Hp/000003.jpg",
+        "b": "output/Hp/000005.jpg",
+        "phash_dist": 8,
+        "dhash_dist": 9
+      },
+      {
+        "a": "output/Huawei/000001.jpg",
+        "b": "output/Huawei/000005.jpg",
+        "phash_dist": 2,
+        "dhash_dist": 2
+      },
+      {
+        "a": "output/Huawei/000002.jpg",
+        "b": "output/Huawei/000003.jpg",
+        "phash_dist": 6,
+        "dhash_dist": 2
+      },
+      {
+        "a": "output/Instagram/000002.jpg",
+        "b": "output/Instagram/000003.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 0
+      },
+      {
+        "a": "output/Instagram/000002.jpg",
+        "b": "output/Instagram/000004.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 0
+      },
+      {
+        "a": "output/Instagram/000003.jpg",
+        "b": "output/Instagram/000004.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 0
+      },
+      {
+        "a": "output/Lays/000001.jpg",
+        "b": "output/Lays/000004.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 2
+      },
+      {
+        "a": "output/Lays/000002.jpg",
+        "b": "output/Lays/000003.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 3
+      },
+      {
+        "a": "output/Lays/000002.jpg",
+        "b": "output/Lays/000005.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 0
+      },
+      {
+        "a": "output/Lays/000003.jpg",
+        "b": "output/Lays/000005.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 3
+      },
+      {
+        "a": "output/Levis/000003.jpg",
+        "b": "output/Levis/000004.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 3
+      },
+      {
+        "a": "output/Marvel/000001.jpg",
+        "b": "output/Marvel/000002.jpg",
+        "phash_dist": 2,
+        "dhash_dist": 5
+      },
+      {
+        "a": "output/McDonald/000003.jpg",
+        "b": "output/McDonald/000005.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 1
+      },
+      {
+        "a": "output/Mtn/000001.jpg",
+        "b": "output/Mtn/000002.jpg",
+        "phash_dist": 4,
+        "dhash_dist": 3
+      },
+      {
+        "a": "output/Mtn dew/000002.jpg",
+        "b": "output/Mtn dew/000005.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 0
+      },
+      {
+        "a": "output/Mtn dew/000003.jpg",
+        "b": "output/Mtn dew/000004.jpg",
+        "phash_dist": 4,
+        "dhash_dist": 8
+      },
+      {
+        "a": "output/Nescafe/000001.jpg",
+        "b": "output/Nescafe/000003.jpg",
+        "phash_dist": 2,
+        "dhash_dist": 0
+      },
+      {
+        "a": "output/Nestle/000001.jpg",
+        "b": "output/Nestle/000005.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 2
+      },
+      {
+        "a": "output/Nestle milo/000003.jpg",
+        "b": "output/Nestle milo/000005.jpg",
+        "phash_dist": 10,
+        "dhash_dist": 4
+      },
+      {
+        "a": "output/Nike/000001.jpg",
+        "b": "output/Nike/000003.jpg",
+        "phash_dist": 6,
+        "dhash_dist": 2
+      },
+      {
+        "a": "output/Nike/000003.jpg",
+        "b": "output/Nike/000005.jpg",
+        "phash_dist": 10,
+        "dhash_dist": 6
+      },
+      {
+        "a": "output/Nutella/000001.jpg",
+        "b": "output/Nutella/000002.jpg",
+        "phash_dist": 8,
+        "dhash_dist": 9
+      },
+      {
+        "a": "output/Nutella/000001.jpg",
+        "b": "output/Nutella/000004.jpg",
+        "phash_dist": 8,
+        "dhash_dist": 9
+      },
+      {
+        "a": "output/Nutella/000002.jpg",
+        "b": "output/Nutella/000004.jpg",
+        "phash_dist": 0,
+        "dhash_dist": 2
+      },
+      {
+        "a": "output/Oral b/000001.jpg",
+        "b": "output/Oral b/000005.jpg",
+        "phash_dist": 8,
+        "dhash_dist": 9
+      }
+    ],
+    "rotated_fake_matches_excluded_as_corner_artifact": 58,
+    "phash_distance_genuine_to_own_scaled_fake": {
+      "n": 275,
+      "min": 0.0,
+      "p5": 0.0,
+      "median": 0.0,
+      "p95": 4.0,
+      "max": 6.0,
+      "mean": 1.098
+    },
+    "phash_distance_genuine_to_own_rotated_fake": {
+      "n": 275,
+      "min": 14.0,
+      "p5": 20.0,
+      "median": 28.0,
+      "p95": 36.0,
+      "max": 38.0,
+      "mean": 28.509
+    },
+    "phash_distance_unrelated_pairs": {
+      "n": 339075,
+      "min": 0.0,
+      "p5": 22.0,
+      "median": 32.0,
+      "p95": 38.0,
+      "max": 58.0,
+      "mean": 31.022
+    },
+    "n_derivation_groups": 275,
+    "n_final_groups": 235,
+    "group_size_distribution": {
+      "3": 204,
+      "6": 23,
+      "9": 7,
+      "12": 1
+    },
+    "groups_merged_by_near_duplicates": 40
+  },
+  "per_fake_type_stats": {
+    "none": {
+      "corner_darkness": {
+        "n": 275,
+        "min": 0.0,
+        "p5": 0.0,
+        "median": 243.01,
+        "p95": 255.0,
+        "max": 255.0,
+        "mean": 168.975
+      },
+      "edge_density": {
+        "n": 275,
+        "min": 0.01929,
+        "p5": 0.031032000000000004,
+        "median": 0.07825,
+        "p95": 0.172498,
+        "max": 0.34979,
+        "mean": 0.083
+      },
+      "log_laplacian_var": {
+        "n": 275,
+        "min": 2.9025,
+        "p5": 4.78507,
+        "median": 6.2603,
+        "p95": 7.2229,
+        "max": 8.2959,
+        "mean": 6.156
+      },
+      "colorfulness": {
+        "n": 275,
+        "min": 0.0,
+        "p5": 0.0,
+        "median": 63.449,
+        "p95": 136.7173,
+        "max": 181.823,
+        "mean": 65.898
+      },
+      "gray_mean": {
+        "n": 275,
+        "min": 10.37,
+        "p5": 21.826,
+        "median": 171.96,
+        "p95": 229.25900000000001,
+        "max": 245.36,
+        "mean": 150.686
+      },
+      "file_bytes": {
+        "n": 275,
+        "min": 1080.0,
+        "p5": 1246.5,
+        "median": 1859.0,
+        "p95": 2568.0,
+        "max": 3061.0,
+        "mean": 1865.484
+      }
+    },
+    "rotate_30": {
+      "corner_darkness": {
+        "n": 275,
+        "min": 0.0,
+        "p5": 0.0,
+        "median": 0.12,
+        "p95": 0.3730000000000001,
+        "max": 0.46,
+        "mean": 0.147
+      },
+      "edge_density": {
+        "n": 275,
+        "min": 0.01764,
+        "p5": 0.036626,
+        "median": 0.09485,
+        "p95": 0.168291,
+        "max": 0.23718,
+        "mean": 0.095
+      },
+      "log_laplacian_var": {
+        "n": 275,
+        "min": 2.4771,
+        "p5": 4.68698,
+        "median": 6.1804,
+        "p95": 6.91589,
+        "max": 7.5538,
+        "mean": 6.014
+      },
+      "colorfulness": {
+        "n": 275,
+        "min": 0.0,
+        "p5": 0.0,
+        "median": 59.886,
+        "p95": 128.32380000000003,
+        "max": 167.921,
+        "mean": 61.766
+      },
+      "gray_mean": {
+        "n": 275,
+        "min": 10.37,
+        "p5": 21.805000000000003,
+        "median": 139.66,
+        "p95": 190.108,
+        "max": 205.87,
+        "mean": 125.076
+      },
+      "file_bytes": {
+        "n": 275,
+        "min": 1512.0,
+        "p5": 2183.2,
+        "median": 3897.0,
+        "p95": 4955.3,
+        "max": 5381.0,
+        "mean": 3764.702
+      }
+    },
+    "scale_0.8": {
+      "corner_darkness": {
+        "n": 275,
+        "min": 0.0,
+        "p5": 0.01,
+        "median": 242.29,
+        "p95": 255.0,
+        "max": 255.0,
+        "mean": 168.845
+      },
+      "edge_density": {
+        "n": 275,
+        "min": 0.00623,
+        "p5": 0.027419,
+        "median": 0.07355,
+        "p95": 0.143568,
+        "max": 0.22693,
+        "mean": 0.076
+      },
+      "log_laplacian_var": {
+        "n": 275,
+        "min": 2.0573,
+        "p5": 3.97446,
+        "median": 5.3217,
+        "p95": 6.28168,
+        "max": 7.0697,
+        "mean": 5.238
+      },
+      "colorfulness": {
+        "n": 275,
+        "min": 0.0,
+        "p5": 0.0,
+        "median": 58.221,
+        "p95": 126.20430000000002,
+        "max": 174.71,
+        "mean": 60.971
+      },
+      "gray_mean": {
+        "n": 275,
+        "min": 10.54,
+        "p5": 21.930000000000003,
+        "median": 171.9,
+        "p95": 228.88,
+        "max": 245.33,
+        "mean": 150.492
+      },
+      "file_bytes": {
+        "n": 275,
+        "min": 1284.0,
+        "p5": 1548.6,
+        "median": 2324.0,
+        "p95": 3236.3,
+        "max": 3581.0,
+        "mean": 2363.229
+      }
+    }
+  },
+  "shortcut_probes_group_cv": {
+    "metadata_width_height_bytes/decision_tree_depth3": {
+      "accuracy": {
+        "mean": 0.9539,
+        "std": 0.0112
+      },
+      "balanced_accuracy": {
+        "mean": 0.9545,
+        "std": 0.0165
+      },
+      "f1_macro": {
+        "mean": 0.9487,
+        "std": 0.0128
+      }
+    },
+    "metadata_width_height_bytes/logistic_regression": {
+      "accuracy": {
+        "mean": 0.9527,
+        "std": 0.0071
+      },
+      "balanced_accuracy": {
+        "mean": 0.9582,
+        "std": 0.0093
+      },
+      "f1_macro": {
+        "mean": 0.9479,
+        "std": 0.0077
+      }
+    },
+    "corner_darkness_only/decision_tree_depth3": {
+      "accuracy": {
+        "mean": 0.6848,
+        "std": 0.0101
+      },
+      "balanced_accuracy": {
+        "mean": 0.7291,
+        "std": 0.0156
+      },
+      "f1_macro": {
+        "mean": 0.6803,
+        "std": 0.0093
+      }
+    },
+    "corner_darkness_only/logistic_regression": {
+      "accuracy": {
+        "mean": 0.6667,
+        "std": 0.0
+      },
+      "balanced_accuracy": {
+        "mean": 0.66,
+        "std": 0.0127
+      },
+      "f1_macro": {
+        "mean": 0.6457,
+        "std": 0.0067
+      }
+    },
+    "metadata_plus_corner_darkness/decision_tree_depth3": {
+      "accuracy": {
+        "mean": 0.9552,
+        "std": 0.0131
+      },
+      "balanced_accuracy": {
+        "mean": 0.9573,
+        "std": 0.0183
+      },
+      "f1_macro": {
+        "mean": 0.9502,
+        "std": 0.0148
+      }
+    },
+    "metadata_plus_corner_darkness/logistic_regression": {
+      "accuracy": {
+        "mean": 0.9733,
+        "std": 0.0125
+      },
+      "balanced_accuracy": {
+        "mean": 0.9773,
+        "std": 0.0111
+      },
+      "f1_macro": {
+        "mean": 0.9705,
+        "std": 0.0136
+      }
+    }
+  },
+  "logos_txt": {
+    "entries": 66,
+    "unique": 63,
+    "repeated": [
+      "Fila",
+      "Pepsi",
+      "Twitter"
+    ]
+  },
+  "notes": [
+    "Fake images are synthetic transforms of the Genuine images (upstream fake_logo_gen.py): 30-degree rotation with black fill and 0.8x downscale.",
+    "Scaled fakes are 56x56 while every genuine image is 70x70: raw image size alone identifies half of the fake class.",
+    "Taglines in file_mapping.csv are text metadata (synonym-perturbed for fakes); they are not used by any image model.",
+    "Labels come from the dataset author's generation process; no independent verification of 'genuine' logo provenance exists."
+  ]
+}

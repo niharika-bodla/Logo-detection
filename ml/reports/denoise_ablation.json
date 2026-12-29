@@ -1,0 +1,73 @@
+{
+  "rule": "use NLM denoising (h=3) only if validation macro-F1 improves by >= 0.01",
+  "models": {
+    "logistic_regression": {
+      "no_denoise": {
+        "val_macro_f1": 0.8804,
+        "cv_macro_f1": {
+          "mean": 0.9017,
+          "std": 0.0432
+        }
+      },
+      "denoise_nlm_h3": {
+        "val_macro_f1": 0.8454,
+        "cv_macro_f1": {
+          "mean": 0.8444,
+          "std": 0.0162
+        }
+      },
+      "selected": "no_denoise"
+    },
+    "svm_rbf": {
+      "no_denoise": {
+        "val_macro_f1": 0.8582,
+        "cv_macro_f1": {
+          "mean": 0.8796,
+          "std": 0.0419
+        }
+      },
+      "denoise_nlm_h3": {
+        "val_macro_f1": 0.831,
+        "cv_macro_f1": {
+          "mean": 0.854,
+          "std": 0.0381
+        }
+      },
+      "selected": "no_denoise"
+    },
+    "random_forest": {
+      "no_denoise": {
+        "val_macro_f1": 0.8393,
+        "cv_macro_f1": {
+          "mean": 0.8531,
+          "std": 0.0317
+        }
+      },
+      "denoise_nlm_h3": {
+        "val_macro_f1": 0.8537,
+        "cv_macro_f1": {
+          "mean": 0.8319,
+          "std": 0.0333
+        }
+      },
+      "selected": "denoise_nlm_h3"
+    },
+    "hist_gradient_boosting": {
+      "no_denoise": {
+        "val_macro_f1": 0.8974,
+        "cv_macro_f1": {
+          "mean": 0.9108,
+          "std": 0.0325
+        }
+      },
+      "denoise_nlm_h3": {
+        "val_macro_f1": 0.9268,
+        "cv_macro_f1": {
+          "mean": 0.8863,
+          "std": 0.0435
+        }
+      },
+      "selected": "denoise_nlm_h3"
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "model_family": "hist_gradient_boosting",
+  "params": {
+    "learning_rate": 0.1,
+    "max_depth": null
+  },
+  "use_denoise": true,
+  "main_split_reference": {
+    "test_macro_f1": 0.9259,
+    "test_balanced_accuracy": 0.9207,
+    "test_roc_auc": 0.9515
+  },
+  "brand_heldout_5fold": {
+    "folds": [
+      {
+        "fold": 0,
+        "n": 174,
+        "held_out_brands": [
+          "Amazon",
+          "Bic",
+          "Fila",
+          "Gillette",
+          "Goya oil",
+          "Hp",
+          "Huawei",
+          "Lg",
+          "Microsoft",
+          "Netflix",
+          "Pepsi",
+          "Pringles",
+          "Tesla"
+        ],
+        "accuracy": 0.8621,
+        "balanced_accuracy": 0.819,
+        "macro_f1": 0.8354,
+        "roc_auc": 0.9359,
+        "false_real_rate": 0.0517,
+        "false_fake_rate": 0.3103,
+        "by_fake_type": {
+          "none": 0.6897,
+          "rotate_30": 0.9483,
+          "scale_0.8": 0.9483
+        }
+      },
+      {
+        "fold": 1,
+        "n": 168,
+        "held_out_brands": [
+          "BMW",
+          "Dominos",
+          "Heinz",
+          "Levis",
+          "Mars",
+          "Marvel",
+          "McDonald",
+          "Mtn dew",
+          "NASA",
+          "Oral b",
+          "Starbucks",
+          "Tiktok",
+          "YouTube"
+        ],
+        "accuracy": 0.8631,
+        "balanced_accuracy": 0.8438,
+        "macro_f1": 0.8453,
+        "roc_auc": 0.957,
+        "false_real_rate": 0.0982,
+        "false_fake_rate": 0.2143,
+        "by_fake_type": {
+          "none": 0.7857,
+          "rotate_30": 0.9107,
+          "scale_0.8": 0.8929
+        }
+      },
+      {
+        "fold": 2,
+        "n": 168,
+        "held_out_brands": [
+          "Android",
+          "Cadbury",
+          "Chrome",
+          "Coca Cola",
+          "Cowbell",
+          "Guinness",
+          "Honda",
+          "Instagram",
+          "MnM",
+          "Peak milk",
+          "Puma",
+          "Rolex",
+          "Twitter"
+        ],
+        "accuracy": 0.875,
+        "balanced_accuracy": 0.8214,
+        "macro_f1": 0.8459,
+        "roc_auc": 0.941,
+        "false_real_rate": 0.0179,
+        "false_fake_rate": 0.3393,
+        "by_fake_type": {
+          "none": 0.6607,
+          "rotate_30": 1.0,
+          "scale_0.8": 0.9643
+        }
+      },
+      {
+        "fold": 3,
+        "n": 159,
+        "held_out_brands": [
+          "Adidas",
+          "Ariel",
+          "Google",
+          "Kfc",
+          "Krisspy Kreme",
+          "Mtn",
+          "Nescafe",
+          "Nutella",
+          "PlayStation",
+          "Reebok",
+          "Samsung",
+          "Zara"
+        ],
+        "accuracy": 0.9182,
+        "balanced_accuracy": 0.9104,
+        "macro_f1": 0.9084,
+        "roc_auc": 0.9692,
+        "false_real_rate": 0.066,
+        "false_fake_rate": 0.1132,
+        "by_fake_type": {
+          "none": 0.8868,
+          "rotate_30": 0.9434,
+          "scale_0.8": 0.9245
+        }
+      },
+      {
+        "fold": 4,
+        "n": 156,
+        "held_out_brands": [
+          "Apple",
+          "Burger King",
+          "Chevrolet",
+          "Lays",
+          "Lipton",
+          "Mercedes Benz",
+          "Nestle",
+          "Nestle milo",
+          "Nike",
+          "Oreo",
+          "Pay pal",
+          "Sprite"
+        ],
+        "accuracy": 0.9167,
+        "balanced_accuracy": 0.9038,
+        "macro_f1": 0.9058,
+        "roc_auc": 0.9743,
+        "false_real_rate": 0.0577,
+        "false_fake_rate": 0.1346,
+        "by_fake_type": {
+          "none": 0.8654,
+          "rotate_30": 0.9615,
+          "scale_0.8": 0.9231
+        }
+      }
+    ],
+    "summary": {
+      "accuracy": {
+        "mean": 0.887,
+        "std": 0.0253
+      },
+      "balanced_accuracy": {
+        "mean": 0.8597,
+        "std": 0.0397
+      },
+      "macro_f1": {
+        "mean": 0.8682,
+        "std": 0.032
+      },
+      "roc_auc": {
+        "mean": 0.9555,
+        "std": 0.0151
+      },
+      "false_real_rate": {
+        "mean": 0.0583,
+        "std": 0.0258
+      },
+      "false_fake_rate": {
+        "mean": 0.2223,
+        "std": 0.0907
+      }
+    }
+  },
+  "manipulation_heldout": {
+    "train_rotate_30__test_scale_0.8": {
+      "n_train": 386,
+      "n_test": 82,
+      "unseen_manipulation_detection_rate": 0.0,
+      "genuine_specificity": 1.0,
+      "macro_f1": 0.3333,
+      "roc_auc": 0.5277
+    },
+    "train_scale_0.8__test_rotate_30": {
+      "n_train": 386,
+      "n_test": 82,
+      "unseen_manipulation_detection_rate": 0.2195,
+      "genuine_specificity": 0.878,
+      "macro_f1": 0.4939,
+      "roc_auc": 0.7067
+    }
+  },
+  "feature_family_ablation_validation": {
+    "all_features": {
+      "n_features": 387,
+      "val_macro_f1": 0.9268,
+      "val_roc_auc": 0.9833,
+      "val_balanced_accuracy": 0.9268
+    },
+    "only_color": {
+      "n_features": 35,
+      "val_macro_f1": 0.7144,
+      "val_roc_auc": 0.8843,
+      "val_balanced_accuracy": 0.7073
+    },
+    "only_edge": {
+      "n_features": 5,
+      "val_macro_f1": 0.7482,
+      "val_roc_auc": 0.8244,
+      "val_balanced_accuracy": 0.7317
+    },
+    "only_hog": {
+      "n_features": 324,
+      "val_macro_f1": 0.6132,
+      "val_roc_auc": 0.7954,
+      "val_balanced_accuracy": 0.6098
+    },
+    "only_shape": {
+      "n_features": 13,
+      "val_macro_f1": 0.5199,
+      "val_roc_auc": 0.6694,
+      "val_balanced_accuracy": 0.5427
+    },
+    "only_texture": {
+      "n_features": 10,
+      "val_macro_f1": 0.7826,
+      "val_roc_auc": 0.8834,
+      "val_balanced_accuracy": 0.7744
+    },
+    "without_color": {
+      "n_features": 352,
+      "val_macro_f1": 0.8771,
+      "val_roc_auc": 0.9643,
+      "val_balanced_accuracy": 0.8659
+    },
+    "without_edge": {
+      "n_features": 382,
+      "val_macro_f1": 0.8771,
+      "val_roc_auc": 0.953,
+      "val_balanced_accuracy": 0.8659
+    },
+    "without_hog": {
+      "n_features": 63,
+      "val_macro_f1": 0.8874,
+      "val_roc_auc": 0.9628,
+      "val_balanced_accuracy": 0.878
+    },
+    "without_shape": {
+      "n_features": 374,
+      "val_macro_f1": 0.9259,
+      "val_roc_auc": 0.9836,
+      "val_balanced_accuracy": 0.9207
+    },
+    "without_texture": {
+      "n_features": 377,
+      "val_macro_f1": 0.9249,
+      "val_roc_auc": 0.983,
+      "val_balanced_accuracy": 0.9146
+    }
+  }
+}
